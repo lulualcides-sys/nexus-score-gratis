@@ -1,133 +1,133 @@
 {
   "schema": 1,
-  "checked_at": "2026-11-28T17:38:01.266004+00:00",
-  "bookmaker_snapshot_at": "2026-11-28T17:38:00.636092+00:00",
+  "checked_at": "2026-11-28T23:44:39.857490+00:00",
+  "bookmaker_snapshot_at": "2026-11-28T23:44:38.244559+00:00",
   "status": "fresh",
-  "matches_catalogued": 3,
-  "matches_with_priced_markets": 3,
-  "odds_eligible_for_quality": 332,
+  "matches_catalogued": 16,
+  "matches_with_priced_markets": 16,
+  "odds_eligible_for_quality": 1592,
   "invalid_quote_records": 0,
-  "complete_market_lines": 163,
+  "complete_market_lines": 780,
   "incomplete_market_lines": 0,
   "families": {
     "asian_handicap": {
-      "games": 3,
-      "odds": 68,
-      "complete_lines": 34,
+      "games": 16,
+      "odds": 342,
+      "complete_lines": 171,
       "incomplete_lines": 0,
-      "median_overround_pct": 3.54
+      "median_overround_pct": 3.46
     },
     "first_half_goals": {
-      "games": 3,
-      "odds": 48,
-      "complete_lines": 24,
+      "games": 16,
+      "odds": 252,
+      "complete_lines": 126,
       "incomplete_lines": 0,
-      "median_overround_pct": 4.99
+      "median_overround_pct": 5.01
     },
     "first_half_handicap": {
-      "games": 3,
-      "odds": 36,
-      "complete_lines": 18,
+      "games": 16,
+      "odds": 188,
+      "complete_lines": 94,
       "incomplete_lines": 0,
       "median_overround_pct": 3.98
     },
     "first_half_team_goals": {
-      "games": 3,
-      "odds": 12,
-      "complete_lines": 6,
+      "games": 16,
+      "odds": 64,
+      "complete_lines": 32,
       "incomplete_lines": 0,
-      "median_overround_pct": 5.24
+      "median_overround_pct": 4.92
     },
     "half_time": {
-      "games": 3,
-      "odds": 9,
-      "complete_lines": 3,
+      "games": 16,
+      "odds": 48,
+      "complete_lines": 16,
       "incomplete_lines": 0,
-      "median_overround_pct": 3.92
+      "median_overround_pct": 3.98
     },
     "match_odds": {
-      "games": 3,
-      "odds": 9,
-      "complete_lines": 3,
+      "games": 16,
+      "odds": 48,
+      "complete_lines": 16,
       "incomplete_lines": 0,
-      "median_overround_pct": 3.12
+      "median_overround_pct": 3.14
     },
     "team_goals": {
-      "games": 3,
-      "odds": 42,
-      "complete_lines": 21,
+      "games": 16,
+      "odds": 200,
+      "complete_lines": 100,
       "incomplete_lines": 0,
-      "median_overround_pct": 5.19
+      "median_overround_pct": 5.17
     },
     "total_goals": {
-      "games": 3,
-      "odds": 108,
-      "complete_lines": 54,
+      "games": 16,
+      "odds": 450,
+      "complete_lines": 225,
       "incomplete_lines": 0,
-      "median_overround_pct": 4.35
+      "median_overround_pct": 4.11
     }
   },
   "examples": [
     {
-      "fixture": "Udinese x Fiorentina",
+      "fixture": "Club America x Monterrey",
       "market_family": "match_odds",
       "raw_market_key": "s;0;m",
       "line_from_market_key": "s;0;m",
-      "observed_at": "2026-11-28T17:38:00.636092+00:00",
+      "observed_at": "2026-11-28T23:44:38.244559+00:00",
       "selections": {
-        "home": 3.2,
-        "away": 2.28,
-        "draw": 3.57
+        "home": 1.9901,
+        "away": 4.24,
+        "draw": 3.4
       },
-      "overround_pct": 3.12
+      "overround_pct": 3.25
     },
     {
-      "fixture": "Udinese x Fiorentina",
-      "market_family": "asian_handicap",
-      "raw_market_key": "s;0;s;0.25",
-      "line_from_market_key": "s;0;s;0.25",
-      "observed_at": "2026-11-28T17:38:00.636092+00:00",
-      "selections": {
-        "home": 1.9259,
-        "away": 1.9804
-      },
-      "overround_pct": 2.42
-    },
-    {
-      "fixture": "Udinese x Fiorentina",
-      "market_family": "asian_handicap",
-      "raw_market_key": "s;0;s;-0.75",
-      "line_from_market_key": "s;0;s;-0.75",
-      "observed_at": "2026-11-28T17:38:00.636092+00:00",
-      "selections": {
-        "home": 3.99,
-        "away": 1.274
-      },
-      "overround_pct": 3.56
-    },
-    {
-      "fixture": "Udinese x Fiorentina",
+      "fixture": "Club America x Monterrey",
       "market_family": "asian_handicap",
       "raw_market_key": "s;0;s;-0.5",
       "line_from_market_key": "s;0;s;-0.5",
-      "observed_at": "2026-11-28T17:38:00.636092+00:00",
+      "observed_at": "2026-11-28T23:44:38.244559+00:00",
       "selections": {
-        "home": 3.16,
-        "away": 1.3891
+        "home": 2.0,
+        "away": 1.9091
       },
-      "overround_pct": 3.63
+      "overround_pct": 2.38
     },
     {
-      "fixture": "Udinese x Fiorentina",
+      "fixture": "Club America x Monterrey",
       "market_family": "asian_handicap",
-      "raw_market_key": "s;0;s;-0.25",
-      "line_from_market_key": "s;0;s;-0.25",
-      "observed_at": "2026-11-28T17:38:00.636092+00:00",
+      "raw_market_key": "s;0;s;-1.5",
+      "line_from_market_key": "s;0;s;-1.5",
+      "observed_at": "2026-11-28T23:44:38.244559+00:00",
       "selections": {
-        "home": 2.76,
-        "away": 1.495
+        "home": 3.71,
+        "away": 1.3049
       },
-      "overround_pct": 3.12
+      "overround_pct": 3.59
+    },
+    {
+      "fixture": "Club America x Monterrey",
+      "market_family": "asian_handicap",
+      "raw_market_key": "s;0;s;-1.25",
+      "line_from_market_key": "s;0;s;-1.25",
+      "observed_at": "2026-11-28T23:44:38.244559+00:00",
+      "selections": {
+        "home": 3.3,
+        "away": 1.3636
+      },
+      "overround_pct": 3.64
+    },
+    {
+      "fixture": "Club America x Monterrey",
+      "market_family": "asian_handicap",
+      "raw_market_key": "s;0;s;-1.0",
+      "line_from_market_key": "s;0;s;-1.0",
+      "observed_at": "2026-11-28T23:44:38.244559+00:00",
+      "selections": {
+        "home": 2.89,
+        "away": 1.4587
+      },
+      "overround_pct": 3.16
     }
   ],
   "limits": "Sem mercados de cartões/escanteios comprovados, sem volume de bolsa negociado em BRL, sem margem positiva garantida e sem execução."
