@@ -1,21 +1,15 @@
 {
   "schema": 1,
-  "checked_at": "2026-11-28T09:30:32.438176+00:00",
+  "checked_at": "2026-11-28T17:45:28.415346+00:00",
   "boards_requested": 10,
   "boards_ok": 10,
-  "priority_fixtures_seen": 30,
-  "created_games": 8,
+  "priority_fixtures_seen": 33,
+  "created_games": 0,
   "new_quotes": 9,
   "summary_checks": 3,
   "summary_with_prices": 3,
   "errors": [],
   "missing_quote_fixtures": [
-    {
-      "fixture": "Real Madrid x Alavés",
-      "league": "esp.1",
-      "kickoff": 1795896000,
-      "reason": "no_verified_public_1x2"
-    },
     {
       "fixture": "FC Cologne x SV Elversberg",
       "league": "ger.1",
@@ -41,33 +35,21 @@
       "reason": "no_verified_public_1x2"
     },
     {
-      "fixture": "Académico de Viseu x Alverca",
-      "league": "por.1",
-      "kickoff": 1795888800,
-      "reason": "no_verified_public_1x2"
-    },
-    {
-      "fixture": "Vitória de Guimaraes x Estrela",
-      "league": "por.1",
-      "kickoff": 1795897800,
-      "reason": "no_verified_public_1x2"
-    },
-    {
       "fixture": "LAFC x St. Louis CITY SC",
       "league": "usa.1",
       "kickoff": 1795915800,
       "reason": "no_verified_public_1x2"
     },
     {
-      "fixture": "Palmeiras x Estudiantes de La Plata",
-      "league": "conmebol.libertadores",
-      "kickoff": 1795896000,
+      "fixture": "Internazionale x Genoa",
+      "league": "ita.1",
+      "kickoff": 1795895100,
       "reason": "no_verified_public_1x2"
     },
     {
-      "fixture": "Instituto (Córdoba) x River Plate",
-      "league": "arg.1",
-      "kickoff": 1795914000,
+      "fixture": "Real Madrid x Alavés",
+      "league": "esp.1",
+      "kickoff": 1795896000,
       "reason": "no_verified_public_1x2"
     }
   ],
