@@ -1,58 +1,15 @@
 {
   "schema": 1,
-  "checked_at": "2026-11-28T17:45:28.415346+00:00",
+  "checked_at": "2026-11-28T23:00:07.801183+00:00",
   "boards_requested": 10,
   "boards_ok": 10,
-  "priority_fixtures_seen": 33,
+  "priority_fixtures_seen": 14,
   "created_games": 0,
   "new_quotes": 9,
   "summary_checks": 3,
   "summary_with_prices": 3,
   "errors": [],
-  "missing_quote_fixtures": [
-    {
-      "fixture": "FC Cologne x SV Elversberg",
-      "league": "ger.1",
-      "kickoff": 1795876200,
-      "reason": "no_verified_public_1x2"
-    },
-    {
-      "fixture": "Hamburg SV x Bayern Munich",
-      "league": "ger.1",
-      "kickoff": 1795876200,
-      "reason": "no_verified_public_1x2"
-    },
-    {
-      "fixture": "Mainz x 1. FC Union Berlin",
-      "league": "ger.1",
-      "kickoff": 1795876200,
-      "reason": "no_verified_public_1x2"
-    },
-    {
-      "fixture": "SC Paderborn 07 x Schalke 04",
-      "league": "ger.1",
-      "kickoff": 1795876200,
-      "reason": "no_verified_public_1x2"
-    },
-    {
-      "fixture": "LAFC x St. Louis CITY SC",
-      "league": "usa.1",
-      "kickoff": 1795915800,
-      "reason": "no_verified_public_1x2"
-    },
-    {
-      "fixture": "Internazionale x Genoa",
-      "league": "ita.1",
-      "kickoff": 1795895100,
-      "reason": "no_verified_public_1x2"
-    },
-    {
-      "fixture": "Real Madrid x Alavés",
-      "league": "esp.1",
-      "kickoff": 1795896000,
-      "reason": "no_verified_public_1x2"
-    }
-  ],
+  "missing_quote_fixtures": [],
   "source": "ESPN public JSON scoreboard no key",
   "scope": "Independent source, no liquidity claim"
 }
