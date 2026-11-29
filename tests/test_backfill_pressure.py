@@ -82,6 +82,67 @@ class RetryWindow(unittest.TestCase):
         self.assertEqual(fb.retry_wait_hours(r, self.KICK, False), 3)
 
 
+class CompleteCurves(unittest.TestCase):
+    def test_all_partial_curves_fit_even_beyond_reserve(self):
+        # 19 curvas parciais (medido em 29/11) não podem ficar presas a 14 vagas.
+        partial = [((1, 1, -i), 'd', 'p%d' % i) for i in range(19)]
+        goals = [((0, 1, -i), 'd', 'g%d' % i) for i in range(60)]
+        keys = set(k for _, _, k in partial)
+        picked = fb.pick_choices(goals + partial, keys, 42, partial_keys=keys)
+        self.assertEqual(sum(k.startswith('p') for _, _, k in picked), 19)
+        self.assertEqual(len(picked), 42)
+
+    def test_partial_cap_keeps_room_for_other_work(self):
+        partial = [((1, 1, -i), 'd', 'p%d' % i) for i in range(80)]
+        goals = [((0, 1, -i), 'd', 'g%d' % i) for i in range(60)]
+        keys = set(k for _, _, k in partial)
+        picked = fb.pick_choices(goals + partial, keys, 42, partial_keys=keys)
+        self.assertEqual(sum(k.startswith('p') for _, _, k in picked), fb.PARTIAL_MAX)
+
+    def test_oldest_partial_not_starved(self):
+        # Ordem por recência deixava a curva mais antiga sempre fora.
+        partial = [((1, 1, -i), 'd', 'p%d' % i) for i in range(19)]
+        keys = set(k for _, _, k in partial)
+        picked = fb.pick_choices(partial, keys, 42, partial_keys=keys)
+        self.assertIn('p0', [k for _, _, k in picked])
+
+    def test_empty_curve_in_uncovered_league_is_not_a_gap(self):
+        r = row([])
+        r['fixture']['league'] = 'Sem cobertura'
+        self.assertFalse(fb.pressure_gap(r, {'Sem cobertura': 'uncovered'}))
+        self.assertTrue(fb.pressure_gap(r, {'Sem cobertura': None}))
+        self.assertTrue(fb.pressure_gap(r))
+
+    def test_partial_curve_in_uncovered_league_still_a_gap(self):
+        # Se a fonte já publicou pontos do jogo, completar sempre.
+        r = row([(m, 1) for m in range(1, 41)])
+        r['fixture']['league'] = 'X'
+        self.assertTrue(fb.pressure_gap(r, {'X': 'uncovered'}))
+
+    def test_empty_gaps_from_covered_leagues_first(self):
+        gaps = [((1, 1, -i), 'd', 'u%d' % i) for i in range(20)] + \
+               [((1, 1, 0), 'd', 'cov')]
+        keys = set(k for _, _, k in gaps)
+        picked = fb.pick_choices(gaps, keys, 5, covered_keys={'cov'})
+        self.assertIn('cov', [k for _, _, k in picked])
+
+
+class SingleRequestPerMatch(unittest.TestCase):
+    def test_dedupe_keeps_best_priority_once(self):
+        c = [((2, 1, 0), '2026-11-28', 'k'), ((1, 1, 0), '2026-11-29', 'k'), ((3, 1, 0), 'd', 'z')]
+        out = fb.dedupe(c)
+        self.assertEqual(sorted(k for _, _, k in out), ['k', 'z'])
+        self.assertIn(((1, 1, 0), '2026-11-29', 'k'), out)
+
+    def test_apply_packet_completes_curve(self):
+        r = row([(m, 1) for m in range(1, 46)])
+        info = {'scout_fields_added': 0, 'matches_with_stats': 0, 'events_added': 0,
+                'lineups_added': 0, 'pressure_points_added': 0}
+        fb.apply_packet(r, packet([(m, 3) for m in range(1, 91)]), info)
+        self.assertEqual(len(r['thermometer']['points']), 90)
+        self.assertEqual(info['pressure_points_added'], 45)
+
+
 class ReservedSlots(unittest.TestCase):
     def test_pressure_gaps_get_reserved_slots(self):
         goals = [((0, 1, -i), 'd', 'g%d' % i) for i in range(60)]
