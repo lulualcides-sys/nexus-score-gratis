@@ -1,15 +1,64 @@
 {
   "schema": 1,
-  "checked_at": "2026-11-28T23:00:07.801183+00:00",
+  "checked_at": "2026-11-29T03:44:53.747969+00:00",
   "boards_requested": 10,
   "boards_ok": 10,
-  "priority_fixtures_seen": 14,
-  "created_games": 0,
-  "new_quotes": 9,
-  "summary_checks": 3,
-  "summary_with_prices": 3,
+  "priority_fixtures_seen": 20,
+  "created_games": 8,
+  "new_quotes": 3,
+  "summary_checks": 1,
+  "summary_with_prices": 1,
   "errors": [],
-  "missing_quote_fixtures": [],
+  "missing_quote_fixtures": [
+    {
+      "fixture": "Feyenoord Rotterdam x Ajax Amsterdam",
+      "league": "ned.1",
+      "kickoff": 1795959000,
+      "reason": "no_verified_public_1x2"
+    },
+    {
+      "fixture": "Deportivo x Barcelona",
+      "league": "esp.1",
+      "kickoff": 1795965300,
+      "reason": "no_verified_public_1x2"
+    },
+    {
+      "fixture": "TSG Hoffenheim x FC Augsburg",
+      "league": "ger.1",
+      "kickoff": 1795969800,
+      "reason": "no_verified_public_1x2"
+    },
+    {
+      "fixture": "AJ Auxerre x Marseille",
+      "league": "fra.1",
+      "kickoff": 1795960800,
+      "reason": "no_verified_public_1x2"
+    },
+    {
+      "fixture": "Toulouse x Stade Rennais",
+      "league": "fra.1",
+      "kickoff": 1795968900,
+      "reason": "no_verified_public_1x2"
+    },
+    {
+      "fixture": "Lyon x AS Monaco",
+      "league": "fra.1",
+      "kickoff": 1795981500,
+      "reason": "no_verified_public_1x2"
+    },
+    {
+      "fixture": "Guadalajara x Pachuca",
+      "league": "mex.1",
+      "kickoff": 1796000820,
+      "reason": "no_verified_public_1x2"
+    },
+    {
+      "fixture": "Boca Juniors x Gimnasia La Plata",
+      "league": "arg.1",
+      "kickoff": 1795995000,
+      "reason": "no_verified_public_1x2"
+    }
+  ],
   "source": "ESPN public JSON scoreboard no key",
   "scope": "Independent source, no liquidity claim"
 }
