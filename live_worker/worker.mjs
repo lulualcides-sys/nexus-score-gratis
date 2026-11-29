@@ -85,6 +85,15 @@ export function prioritize(games) {
   return [...games].sort((a, b) => (MAIN.has(b.league_id) - MAIN.has(a.league_id)) || ((b.minute || 0) - (a.minute || 0)));
 }
 
+/* Rodízio: com mais jogos ao vivo que MAX_DETAILS, consulta primeiro os nunca
+ * consultados e depois os consultados há mais tempo. Empate: ligas principais.
+ * Em poucas execuções todos os jogos ao vivo recebem leitura da fonte. */
+export function chooseDetails(games, prevGames, limit) {
+  const last = g => Date.parse(prevGames?.[g.id]?.detail_checked_at || 0) || 0;
+  const rank = new Map(prioritize(games).map((g, i) => [g.id, i]));
+  return [...games].sort((a, b) => (last(a) - last(b)) || (rank.get(a.id) - rank.get(b.id))).slice(0, limit);
+}
+
 export function mergeGame(prev, live, det, nowIso) {
   const old = prev?.points || [];
   const byMin = new Map(old.map(p => [p.m, p]));
@@ -96,7 +105,8 @@ export function mergeGame(prev, live, det, nowIso) {
     pressure_observed_at: det?.points?.length ? nowIso : (prev?.pressure_observed_at || null),
     momentum_state: det ? det.state : (prev?.momentum_state || 'not_checked'),
     stats: hasStats ? s : (prev?.stats || null),
-    stats_observed_at: hasStats ? nowIso : (prev?.stats_observed_at || null), phase: 'live'};
+    stats_observed_at: hasStats ? nowIso : (prev?.stats_observed_at || null),
+    detail_checked_at: det ? nowIso : (prev?.detail_checked_at || null), phase: 'live'};
 }
 
 async function getJson(url) {
@@ -108,14 +118,14 @@ async function getJson(url) {
 export async function collect(env, now = Date.now(), fetcher = getJson, opts = {}) {
   const nowIso = new Date(now).toISOString();
   const prev = opts.prev || (await env.LIVE.get('live', 'json')) || {games: {}};
-  const status = {updated_at: nowIso, live_found: 0, details: 0, with_pressure: 0, errors: []};
+  const status = {updated_at: nowIso, live_found: 0, details: 0, with_pressure: 0, rotation_pending: 0, errors: []};
   let games;
   try { games = liveGames(await fetcher(FM + 'matches?date=' + brDate(now))); }
   catch (e) { status.errors.push('lista: ' + String(e.message).slice(0, 80)); games = null; }
   const next = {};
   if (games) {
     status.live_found = games.length;
-    const chosen = prioritize(games).slice(0, MAX_DETAILS);
+    const chosen = chooseDetails(games, prev.games || {}, MAX_DETAILS);
     const results = await Promise.allSettled(chosen.map(g => fetcher(FM + 'matchDetails?matchId=' + g.mid)));
     const byId = new Map(games.map(g => [g.id, null]));
     chosen.forEach((g, i) => {
@@ -127,6 +137,7 @@ export async function collect(env, now = Date.now(), fetcher = getJson, opts = {
       next[g.id] = mergeGame(prev.games[g.id], g, byId.get(g.id), nowIso);
       if (next[g.id].points.length) status.with_pressure++;
     }
+    status.rotation_pending = games.filter(g => !next[g.id].detail_checked_at).length;
   }
   // Jogos que saíram da lista ao vivo: mantidos como encerrados por 3 h (sem novos dados).
   for (const [id, g] of Object.entries(prev.games || {})) {
