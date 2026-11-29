@@ -93,3 +93,16 @@ console.log('NEXUS live worker: OK');
   assert.deepEqual(only.map(x => x.id), ['a']);
   console.log('NEXUS live rodízio: OK');
 }
+// fonte que negou momentum (estável por jogo) espera 10 min antes de nova consulta
+{
+  const {chooseDetails, NOT_PROVIDED_RECHECK_MS} = await import('../live_worker/worker.mjs');
+  const now = Date.parse('2026-11-29T20:10:00Z');
+  const at = ms => new Date(now - ms).toISOString();
+  const games = [{id: 'neg', league_id: '47', minute: 50}, {id: 'obs', league_id: '9', minute: 50}];
+  const prev = {neg: {detail_checked_at: at(4 * 60e3), momentum_state: 'not_provided'},
+                obs: {detail_checked_at: at(2 * 60e3), momentum_state: 'observed'}};
+  assert.deepEqual(chooseDetails(games, prev, 1).map(g => g.id), ['obs'], 'jogo com curva tem a vaga');
+  prev.neg.detail_checked_at = at(NOT_PROVIDED_RECHECK_MS + 3 * 60e3);
+  assert.deepEqual(chooseDetails(games, prev, 1).map(g => g.id), ['neg'], 'depois de 10 min volta ao rodízio');
+  console.log('NEXUS live sem momentum espera: OK');
+}

@@ -88,8 +88,13 @@ export function prioritize(games) {
 /* Rodízio: com mais jogos ao vivo que MAX_DETAILS, consulta primeiro os nunca
  * consultados e depois os consultados há mais tempo. Empate: ligas principais.
  * Em poucas execuções todos os jogos ao vivo recebem leitura da fonte. */
+export const NOT_PROVIDED_RECHECK_MS = 10 * 60e3;  // FotMob: momentum=false é estável por jogo
 export function chooseDetails(games, prevGames, limit) {
-  const last = g => Date.parse(prevGames?.[g.id]?.detail_checked_at || 0) || 0;
+  const last = g => {
+    const p = prevGames?.[g.id];
+    const t = Date.parse(p?.detail_checked_at || 0) || 0;
+    return t && p?.momentum_state === 'not_provided' ? t + NOT_PROVIDED_RECHECK_MS : t;
+  };
   const rank = new Map(prioritize(games).map((g, i) => [g.id, i]));
   return [...games].sort((a, b) => (last(a) - last(b)) || (rank.get(a.id) - rank.get(b.id))).slice(0, limit);
 }
