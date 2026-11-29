@@ -64,3 +64,32 @@ console.log('NEXUS live worker: OK');
   assert.equal(calls, 0); assert.ok(FRESH_MS <= 30000);
   console.log('NEXUS live sob demanda: OK');
 }
+// rodízio: com mais jogos ao vivo que MAX_DETAILS, todos são consultados em poucas execuções
+{
+  const {chooseDetails} = await import('../live_worker/worker.mjs');
+  assert.equal(typeof chooseDetails, 'function', 'chooseDetails exportado');
+  const N = 90;
+  const big = {leagues: [{primaryId: 47, matches: Array.from({length: N}, (_, i) =>
+    ({id: 1000 + i, status: {started: true, liveTime: {short: (i % 90 + 1) + "'"}}, home: {score: 0}, away: {score: 0}}))}]};
+  const kv = new Map();
+  const env3 = {LIVE: {get: async (k, t) => kv.has(k) ? JSON.parse(kv.get(k)) : null, put: async (k, v) => kv.set(k, v)}};
+  const asked = [];
+  const f3 = async url => { if (url.includes('matches?date=')) return big; asked.push(url.split('matchId=')[1]);
+    return {content: {matchFacts: {momentum: {main: {data: [{minute: 10, value: 5}]}}}}}; };
+  const t0 = Date.parse('2026-11-29T20:00:00Z');
+  const r1 = await collect(env3, t0, f3);
+  assert.equal(r1.status.details, MAX_DETAILS);
+  const first = new Set(asked.splice(0));
+  await collect(env3, t0 + 120e3, f3);
+  const second = new Set(asked.splice(0));
+  assert.equal([...second].filter(id => first.has(id)).length, 0, '2ª execução consulta jogos ainda não vistos');
+  const r3 = await collect(env3, t0 + 240e3, f3);
+  const checked = Object.values(r3.games).filter(x => x.detail_checked_at).length;
+  assert.equal(checked, N, 'após 3 execuções todos os 90 jogos foram consultados');
+  assert.equal(r3.status.with_pressure, N);
+  assert.equal(r3.status.rotation_pending, 0, 'nenhum jogo ao vivo ficou sem consulta');
+  // sem dados da fonte não vira pressão
+  const only = chooseDetails([{id: 'a', league_id: '1', minute: 5}], {}, 5);
+  assert.deepEqual(only.map(x => x.id), ['a']);
+  console.log('NEXUS live rodízio: OK');
+}
