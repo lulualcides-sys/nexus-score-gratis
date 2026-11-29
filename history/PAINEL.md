@@ -2,9 +2,9 @@
 
 **CONFIDENCIAL:** este painel inclui dados financeiros. Mantenha o repositório GitHub privado.
 
-Atualizado pelo GitHub Actions. Último status da coleta: **2026-11-28T18:55:55.013316+00:00**.
+Atualizado pelo GitHub Actions. Último status da coleta: **2026-11-29T00:35:59.854744+00:00**.
 
-Fontes da última execução: **FotMob**. Jogos ao vivo encontrados: **39**.
+Fontes da última execução: **FotMob**. Jogos ao vivo encontrados: **12**.
 
 **Importante:** odds 1X2 reais podem ser salvas por outro módulo; sinais EV+ só existem quando há modelo com dados anteriores ao jogo. P/L da Bolsa é histórico independente, não resultado dos sinais.
 
@@ -38,9 +38,9 @@ Fontes da última execução: **FotMob**. Jogos ao vivo encontrados: **39**.
 | 2026-11-29 | Brighton & Hove Albion U21 × Southampton U21 | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2026-11-29 | Manchester United U21 × Crystal Palace U21 | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2026-11-29 | Chungnam Asan FC × Busan I'Park | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-11-29 | Cheonan City × Daegu FC | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-11-29 | Cheonan City × Daegu FC | 0-0 | 0 | Match Odds 1X2: Casa 4,00, Empate 3,80, Fora 1,67 |
 | 2026-11-29 | Gimpo FC × Hwaseong FC | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-11-29 | Gyeongnam FC × Seoul E-Land FC | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-11-29 | Gyeongnam FC × Seoul E-Land FC | 0-0 | 0 | Match Odds 1X2: Casa 4,50, Empate 3,80, Fora 1,60 |
 | 2026-11-29 | Jeonnam Dragons × Suwon Samsung Bluewings | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2026-11-29 | Suwon FC × Cheongju FC | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2026-11-29 | Aurora × The Strongest | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
@@ -51,17 +51,19 @@ Fontes da última execução: **FotMob**. Jogos ao vivo encontrados: **39**.
 | 2026-11-29 | Shillong Lajong × Rajasthan United FC | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2026-11-29 | Al-Ain × Shabab Al-Ahli Dubai FC | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2026-11-29 | Chivas × Pachuca | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-11-29 | CF América × Monterrey | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-11-29 | CF América × Monterrey | 0-0 | 0 | Match Odds 1X2: Casa 1,91, Empate 3,10, Fora 3,50 |
 | 2026-11-29 | Al Ahly SC × Primeiro de Agosto | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2026-11-29 | Maniema Union × Singida Black Stars | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2026-11-29 | USM Alger × AS Réal Bamako | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2026-11-29 | CS Sfaxien × Black Bulls Maputo | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2026-11-29 | Deportivo Táchira × Carabobo FC | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2026-11-29 | Atlético La Paz × Atlético Morelia | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-11-29 | Santa Fe × Atlético Nacional | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2026-11-29 | Independiente Medellín × Once Caldas | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2026-11-29 | Rosario Central × Barracas Central | 0-0 | 0 | Match Odds 1X2: Casa 1,47, Empate 4,10, Fora 7,00 |
 | 2026-11-29 | Sport Huancayo × Universitario de Deportes | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2026-11-29 | Boca Juniors × Gimnasia LP | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-11-29 | Botafogo × Bahia | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2026-11-29 | Corinthians × Grêmio | 0-0 | 0 | Match Odds 1X2: Casa 1,62, Empate 3,85, Fora 5,00 |
 | 2026-11-29 | Mirassol × Athletico Paranaense | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2026-11-29 | Atlético-MG × Vasco da Gama | 0-0 | 0 | Match Odds 1X2: Casa 2,60, Empate 3,35, Fora 2,60 |
@@ -70,7 +72,7 @@ Fontes da última execução: **FotMob**. Jogos ao vivo encontrados: **39**.
 | 2026-11-29 | Vitória × Santos | 0-0 | 0 | Match Odds 1X2: Casa 3,05, Empate 3,40, Fora 2,25 |
 | 2026-11-29 | Viking × Vålerenga | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2026-11-29 | Brann × Kristiansund | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-11-29 | Fredrikstad × Aalesund | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-11-29 | Fredrikstad × Aalesund | 0-0 | 0 | Match Odds 1X2: Casa 2,00, Empate 3,85, Fora 3,35 |
 | 2026-11-29 | Sandefjord × Tromsø | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2026-11-29 | Start × Sarpsborg 08 | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2026-11-29 | Djurgården × Häcken | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
@@ -122,11 +124,11 @@ Fontes da última execução: **FotMob**. Jogos ao vivo encontrados: **39**.
 | 2026-11-29 | Auxerre × Marseille | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2026-11-29 | Lyon × Monaco | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2026-11-29 | Toulouse × Rennes | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-11-29 | Kawasaki Frontale × Gamba Osaka | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-11-29 | Kawasaki Frontale × Gamba Osaka | 0-0 | 0 | Match Odds 1X2: Casa 1,95, Empate 4,00, Fora 3,40 |
 | 2026-11-29 | Machida Zelvia × Tokyo Verdy | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-11-29 | Mito Hollyhock × V-Varen Nagasaki | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-11-29 | Nagoya Grampus × Avispa Fukuoka | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-11-29 | Yokohama F.Marinos × FC Tokyo | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-11-29 | Mito Hollyhock × V-Varen Nagasaki | 0-0 | 0 | Match Odds 1X2: Casa 2,70, Empate 3,25, Fora 2,65 |
+| 2026-11-29 | Nagoya Grampus × Avispa Fukuoka | 0-0 | 0 | Match Odds 1X2: Casa 1,80, Empate 3,60, Fora 4,50 |
+| 2026-11-29 | Yokohama F.Marinos × FC Tokyo | 0-0 | 0 | Match Odds 1X2: Casa 4,70, Empate 3,95, Fora 1,69 |
 | 2026-11-29 | Jagiellonia Białystok × Radomiak Radom | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2026-11-29 | Lech Poznań × Pogoń Szczecin | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2026-11-29 | Legia Warszawa × Wieczysta Kraków | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
@@ -138,8 +140,6 @@ Fontes da última execução: **FotMob**. Jogos ao vivo encontrados: **39**.
 | 2026-11-29 | Standard Liège × Club Brugge | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2026-11-29 | St.Truiden × Genk | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2026-11-29 | FC Zbrojovka Brno × Viktoria Plzeň | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-11-29 | Jablonec × Pardubice | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-11-29 | Slavia Prague × Baník Ostrava | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 
 ## P/L real por mercado — Bolsa de Aposta
 
@@ -168,20 +168,20 @@ Ainda sem snapshot de operacoes importadas. Nenhum resultado inferido.
 
 ## Análise descritiva de alertas — janela de 10 minutos
 
-**Observações:** 11850 | **Jogos distintos:** 3704 | **Resultados verificáveis:** 6515 | **Com gol:** 2547 | **Sem gol:** 3968 | **Taxa observada:** 39.1%.
-**Evolução da amostra:** 51 datas com coletas | 135 pendentes | 2226 indeterminados | 2974 incompletos.
+**Observações:** 11862 | **Jogos distintos:** 3711 | **Resultados verificáveis:** 6533 | **Com gol:** 2548 | **Sem gol:** 3985 | **Taxa observada:** 39.0%.
+**Evolução da amostra:** 51 datas com coletas | 113 pendentes | 2239 indeterminados | 2977 incompletos.
 Taxa descritiva de observações; sinais dentro da mesma partida podem ser correlacionados. Sem odds de entrada e resultados individuais, não calcular lucro real em unidades.
 
 ### Tipo de sinal
 
 | Grupo | Observações | Verificáveis | Gol | Sem gol | Taxa |
 |---|---:|---:|---:|---:|---:|
-| 🥶 jogo_frio | 2262 | 1508 | 606 | 902 | 40.2% |
-| ⚡ pressao_ofensiva_18 | 1832 | 1218 | 456 | 762 | 37.4% |
-| 🎯 chutes_no_alvo_5 | 2047 | 951 | 360 | 591 | 37.9% |
-| 🟥 expulsao_confirmada | 1749 | 778 | 266 | 512 | 34.2% |
-| 🚩 escanteios_6 | 1487 | 671 | 282 | 389 | 42.0% |
-| 💣 grandes_chances_3 | 1214 | 628 | 274 | 354 | 43.6% |
+| 🥶 jogo_frio | 2263 | 1511 | 607 | 904 | 40.2% |
+| ⚡ pressao_ofensiva_18 | 1833 | 1220 | 456 | 764 | 37.4% |
+| 🎯 chutes_no_alvo_5 | 2052 | 956 | 360 | 596 | 37.7% |
+| 🟥 expulsao_confirmada | 1749 | 779 | 266 | 513 | 34.1% |
+| 🚩 escanteios_6 | 1490 | 675 | 282 | 393 | 41.8% |
+| 💣 grandes_chances_3 | 1216 | 631 | 274 | 357 | 43.4% |
 | 🔥 pressao_forte_10min | 627 | 403 | 157 | 246 | 39.0% |
 | 🧨 pressao_total_5_10min | 344 | 216 | 88 | 128 | 40.7% |
 | ⏱️ tensao_tardia_70 | 187 | 79 | 32 | 47 | 40.5% |
@@ -221,20 +221,20 @@ Taxa descritiva de observações; sinais dentro da mesma partida podem ser corre
 
 | Grupo | Observações | Verificáveis | Gol | Sem gol | Taxa |
 |---|---:|---:|---:|---:|---:|
-| Premier League | 538 | 321 | 95 | 226 | 29.6% |
+| Premier League | 538 | 325 | 95 | 230 | 29.2% |
 | Major League Soccer | 401 | 211 | 100 | 111 | 47.4% |
 | Serie A | 276 | 193 | 91 | 102 | 47.2% |
 | J. League | 313 | 188 | 84 | 104 | 44.7% |
 | Liga Profesional | 298 | 187 | 53 | 134 | 28.3% |
 | Super League | 300 | 163 | 56 | 107 | 34.4% |
-| Serie B | 233 | 160 | 56 | 104 | 35.0% |
-| Bundesliga | 264 | 149 | 59 | 90 | 39.6% |
-| Série A | 246 | 146 | 51 | 95 | 34.9% |
+| Serie B | 233 | 161 | 57 | 104 | 35.4% |
+| Bundesliga | 264 | 152 | 59 | 93 | 38.8% |
+| Série A | 247 | 146 | 51 | 95 | 34.9% |
 | Ligue 1 | 206 | 143 | 60 | 83 | 42.0% |
+| LaLiga2 | 251 | 140 | 58 | 82 | 41.4% |
 | Conference League | 208 | 138 | 54 | 84 | 39.1% |
-| LaLiga2 | 251 | 137 | 58 | 79 | 42.3% |
+| LaLiga | 207 | 131 | 48 | 83 | 36.6% |
 | Champions League | 227 | 130 | 81 | 49 | 62.3% |
-| LaLiga | 207 | 130 | 48 | 82 | 36.9% |
 | League One | 227 | 125 | 42 | 83 | 33.6% |
 | Primera A | 225 | 125 | 41 | 84 | 32.8% |
 | 2. Bundesliga | 188 | 119 | 43 | 76 | 36.1% |
@@ -252,55 +252,67 @@ Taxa descritiva de observações; sinais dentro da mesma partida podem ser corre
 | Grupo | Observações | Verificáveis | Gol | Sem gol | Taxa |
 |---|---:|---:|---:|---:|---:|
 | 1–15′ | 304 | 219 | 75 | 144 | 34.2% |
-| 16–30′ | 751 | 554 | 189 | 365 | 34.1% |
-| 31–45′ | 2492 | 1883 | 792 | 1091 | 42.1% |
-| 46–60′ | 1545 | 1075 | 426 | 649 | 39.6% |
-| 61–75′ | 2487 | 1739 | 667 | 1072 | 38.4% |
-| 76–90′ | 3117 | 1035 | 394 | 641 | 38.1% |
+| 16–30′ | 751 | 555 | 190 | 365 | 34.2% |
+| 31–45′ | 2497 | 1884 | 792 | 1092 | 42.0% |
+| 46–60′ | 1546 | 1075 | 426 | 649 | 39.6% |
+| 61–75′ | 2487 | 1752 | 667 | 1085 | 38.1% |
+| 76–90′ | 3123 | 1038 | 394 | 644 | 38.0% |
 | 91+′ | 1154 | 10 | 4 | 6 | 40.0% |
 
 
 ## Alertas automáticos do NEXUS Original 5.29 — execução na nuvem
 
-**Registros:** 11850 | **Jogos monitorados:** 1057 | **Ao vivo:** 47 | **Termômetros recentes:** 13.
+**Registros:** 11862 | **Jogos monitorados:** 1057 | **Ao vivo:** 22 | **Termômetros recentes:** 4.
 
 Regra proveniente do motor 5.29; scouts acumulados são fotografias, não o minuto real de um lance. Nenhuma odd ao vivo ou EV+ é deduzida de pressão. Registro com PC desligado: GitHub Actions.
 
 | Momento UTC | Partida | Equipe | Regra / origem | Gol 5min | Gol 10min | Gol 15min | EV+ |
 |---|---|---|---|---|---|---|---|
-| 2026-11-28T18:56:19.933243+00:00 | Ipswich Town × Aston Villa | Aston Villa (67') | 🎯 chutes_no_alvo_5 · scout acumulado | pendente | pendente | pendente | indisponível |
-| 2026-11-28T18:56:19.933243+00:00 | VfB Stuttgart × Eintracht Frankfurt | Eintracht Frankfurt (65') | 🎯 chutes_no_alvo_5 · scout acumulado | pendente | pendente | pendente | indisponível |
-| 2026-11-28T18:56:19.933243+00:00 | Al Ahli × Al Taawoun | Al Ahli (65') | 🎯 chutes_no_alvo_5 · scout acumulado | pendente | pendente | pendente | indisponível |
-| 2026-11-28T18:56:19.933243+00:00 | Al Ahli × Al-Taawoun | Al Ahli (65') | 🥶 jogo_frio · pressão observada | pendente | pendente | pendente | indisponível |
-| 2026-11-28T18:56:19.933243+00:00 | Al Ahli × Al-Taawoun | Al Ahli (65') | 🎯 chutes_no_alvo_5 · scout acumulado | pendente | pendente | pendente | indisponível |
-| 2026-11-28T18:56:19.933243+00:00 | Al Ahli × Al-Taawoun | Al Ahli (65') | 🚩 escanteios_6 · scout acumulado | pendente | pendente | pendente | indisponível |
-| 2026-11-28T18:56:19.933243+00:00 | PSV Eindhoven × Go Ahead Eagles | PSV Eindhoven (53') | ⚡ pressao_ofensiva_18 · pressão observada | pendente | pendente | pendente | indisponível |
-| 2026-11-28T18:56:19.933243+00:00 | Ipswich Town × Aston Villa | Aston Villa (68') | ⚡ pressao_ofensiva_18 · pressão observada | pendente | pendente | pendente | indisponível |
-| 2026-11-28T18:56:19.933243+00:00 | Ipswich Town × Aston Villa | Aston Villa (68') | 🎯 chutes_no_alvo_5 · scout acumulado | pendente | pendente | pendente | indisponível |
-| 2026-11-28T18:56:19.933243+00:00 | Ipswich Town × Aston Villa | Aston Villa (68') | 🚩 escanteios_6 · scout acumulado | pendente | pendente | pendente | indisponível |
-| 2026-11-28T18:56:19.933243+00:00 | Ipswich Town × Aston Villa | Aston Villa (68') | 💣 grandes_chances_3 · scout acumulado | pendente | pendente | pendente | indisponível |
-| 2026-11-28T18:56:19.933243+00:00 | Cercle Brugge × KV Mechelen | Cercle Brugge (78') | 🥶 jogo_frio · pressão observada | pendente | pendente | pendente | indisponível |
-| 2026-11-28T18:56:19.933243+00:00 | Cercle Brugge × KV Mechelen | Cercle Brugge (78') | 🚩 escanteios_6 · scout acumulado | pendente | pendente | pendente | indisponível |
-| 2026-11-28T18:56:19.933243+00:00 | Cercle Brugge × KV Mechelen | Cercle Brugge (78') | 💣 grandes_chances_3 · scout acumulado | pendente | pendente | pendente | indisponível |
-| 2026-11-28T18:56:19.933243+00:00 | Hradec Králové × Bohemians 1905 | Bohemians 1905 (95') | 🎯 chutes_no_alvo_5 · scout acumulado | pendente | pendente | pendente | indisponível |
-| 2026-11-28T18:56:19.933243+00:00 | Hradec Králové × Bohemians 1905 | Bohemians 1905 (95') | 🚩 escanteios_6 · scout acumulado | pendente | pendente | pendente | indisponível |
-| 2026-11-28T18:56:19.933243+00:00 | Hradec Králové × Bohemians 1905 | Hradec Králové (95') | 💣 grandes_chances_3 · scout acumulado | pendente | pendente | pendente | indisponível |
-| 2026-11-28T18:56:19.933243+00:00 | Elche × Atlético Madrid | Elche (66') | 🥶 jogo_frio · pressão observada | pendente | pendente | pendente | indisponível |
-| 2026-11-28T18:56:19.933243+00:00 | Eibar × Burgos CF | Eibar (68') | 🎯 chutes_no_alvo_5 · scout acumulado | pendente | pendente | pendente | indisponível |
-| 2026-11-28T18:56:19.933243+00:00 | Eibar × Burgos CF | Eibar (68') | 💣 grandes_chances_3 · scout acumulado | pendente | pendente | pendente | indisponível |
-| 2026-11-28T18:56:19.933243+00:00 | Eibar × Burgos CF | Burgos CF (68') | 🟥 expulsao_confirmada · evento confirmado | pendente | pendente | pendente | indisponível |
-| 2026-11-28T18:56:19.933243+00:00 | VfB Stuttgart × Eintracht Frankfurt | Eintracht Frankfurt (65') | ⚡ pressao_ofensiva_18 · pressão observada | pendente | pendente | pendente | indisponível |
-| 2026-11-28T18:56:19.933243+00:00 | VfB Stuttgart × Eintracht Frankfurt | Eintracht Frankfurt (65') | 🎯 chutes_no_alvo_5 · scout acumulado | pendente | pendente | pendente | indisponível |
-| 2026-11-28T18:56:19.933243+00:00 | VfB Stuttgart × Eintracht Frankfurt | Eintracht Frankfurt (65') | 🚩 escanteios_6 · scout acumulado | pendente | pendente | pendente | indisponível |
-| 2026-11-28T18:56:19.933243+00:00 | Peña Sport × Osasuna B | Osasuna B (67') | 🟥 expulsao_confirmada · evento confirmado | pendente | pendente | pendente | indisponível |
-| 2026-11-28T18:56:19.933243+00:00 | Académico Viseu × Alverca | Alverca (45') | 🔥 pressao_forte_10min · pressão observada | pendente | pendente | pendente | indisponível |
-| 2026-11-28T18:56:19.933243+00:00 | Académico Viseu × Alverca | Alverca (45') | 🧨 pressao_total_5_10min · pressão observada | pendente | pendente | pendente | indisponível |
-| 2026-11-28T18:56:19.933243+00:00 | Académico Viseu × Alverca | Alverca (45') | ⚡ pressao_ofensiva_18 · pressão observada | pendente | pendente | pendente | indisponível |
-| 2026-11-28T18:56:19.933243+00:00 | Kifisia FC × Kalamata | Kalamata (45') | 🥶 jogo_frio · pressão observada | pendente | pendente | pendente | indisponível |
-| 2026-11-28T18:56:19.933243+00:00 | Palermo × Benevento | Palermo (24') | 🥶 jogo_frio · pressão observada | pendente | pendente | pendente | indisponível |
-| 2026-11-28T18:56:19.933243+00:00 | Charlotte FC × Chicago Fire FC | Chicago Fire FC (57') | 🔥 pressao_forte_10min · pressão observada | pendente | pendente | pendente | indisponível |
-| 2026-11-28T18:56:19.933243+00:00 | Charlotte FC × Chicago Fire FC | Chicago Fire FC (57') | 🧨 pressao_total_5_10min · pressão observada | pendente | pendente | pendente | indisponível |
-| 2026-11-28T18:56:19.933243+00:00 | Charlotte FC × Chicago Fire FC | Chicago Fire FC (57') | ⚡ pressao_ofensiva_18 · pressão observada | pendente | pendente | pendente | indisponível |
+| 2026-11-29T00:36:27.644771+00:00 | Vélez Sarsfield × Independiente | Independiente (77') | 🎯 chutes_no_alvo_5 · scout acumulado | pendente | pendente | pendente | indisponível |
+| 2026-11-29T00:36:27.644771+00:00 | Colo Colo × La Serena | La Serena (45') | 🎯 chutes_no_alvo_5 · scout acumulado | pendente | pendente | pendente | indisponível |
+| 2026-11-29T00:36:27.644771+00:00 | Colo Colo × La Serena | Colo Colo (45') | 🚩 escanteios_6 · scout acumulado | pendente | pendente | pendente | indisponível |
+| 2026-11-29T00:36:27.644771+00:00 | Sportivo Trinidense × Recoleta | Sportivo Trinidense (78') | 🎯 chutes_no_alvo_5 · scout acumulado | pendente | pendente | pendente | indisponível |
+| 2026-11-29T00:36:27.644771+00:00 | Sportivo Trinidense × Recoleta | Sportivo Trinidense (78') | 🚩 escanteios_6 · scout acumulado | pendente | pendente | pendente | indisponível |
+| 2026-11-29T00:36:27.644771+00:00 | Sportivo Trinidense × Recoleta | Sportivo Trinidense (78') | 💣 grandes_chances_3 · scout acumulado | pendente | pendente | pendente | indisponível |
+| 2026-11-29T00:36:27.644771+00:00 | Nacional Potosí × Oriente Petrolero | Nacional Potosí (48') | 🎯 chutes_no_alvo_5 · scout acumulado | pendente | pendente | pendente | indisponível |
+| 2026-11-29T00:36:27.644771+00:00 | Vélez Sarsfield × Independiente | Independiente (78') | 🎯 chutes_no_alvo_5 · scout acumulado | pendente | pendente | pendente | indisponível |
+| 2026-11-29T00:36:27.644771+00:00 | Vélez Sarsfield × Independiente | Independiente (78') | 💣 grandes_chances_3 · scout acumulado | pendente | pendente | pendente | indisponível |
+| 2026-11-29T00:36:27.644771+00:00 | Botafogo × Bahia | Botafogo (36') | ⚡ pressao_ofensiva_18 · pressão observada | pendente | pendente | pendente | indisponível |
+| 2026-11-29T00:36:27.644771+00:00 | FC Cincinnati × Nashville SC | Nashville SC (45') | 🥶 jogo_frio · pressão observada | pendente | pendente | pendente | indisponível |
+| 2026-11-28T23:40:34.674768+00:00 | Vélez Sarsfield × Independiente | Independiente (40') | 🚩 escanteios_6 · scout acumulado | sem_gol_confirmado | sem_gol_confirmado | sem_gol_confirmado | indisponível |
+| 2026-11-28T18:56:19.933243+00:00 | Ipswich Town × Aston Villa | Aston Villa (67') | 🎯 chutes_no_alvo_5 · scout acumulado | sem_gol_confirmado | sem_gol_confirmado | sem_gol_confirmado | indisponível |
+| 2026-11-28T18:56:19.933243+00:00 | VfB Stuttgart × Eintracht Frankfurt | Eintracht Frankfurt (65') | 🎯 chutes_no_alvo_5 · scout acumulado | sem_gol_confirmado | sem_gol_confirmado | sem_gol_confirmado | indisponível |
+| 2026-11-28T18:56:19.933243+00:00 | Al Ahli × Al Taawoun | Al Ahli (65') | 🎯 chutes_no_alvo_5 · scout acumulado | indeterminado | indeterminado | indeterminado | indisponível |
+| 2026-11-28T18:56:19.933243+00:00 | Al Ahli × Al-Taawoun | Al Ahli (65') | 🥶 jogo_frio · pressão observada | indeterminado | indeterminado | indeterminado | indisponível |
+| 2026-11-28T18:56:19.933243+00:00 | Al Ahli × Al-Taawoun | Al Ahli (65') | 🎯 chutes_no_alvo_5 · scout acumulado | indeterminado | indeterminado | indeterminado | indisponível |
+| 2026-11-28T18:56:19.933243+00:00 | Al Ahli × Al-Taawoun | Al Ahli (65') | 🚩 escanteios_6 · scout acumulado | indeterminado | indeterminado | indeterminado | indisponível |
+| 2026-11-28T18:56:19.933243+00:00 | PSV Eindhoven × Go Ahead Eagles | PSV Eindhoven (53') | ⚡ pressao_ofensiva_18 · pressão observada | indeterminado | indeterminado | indeterminado | indisponível |
+| 2026-11-28T18:56:19.933243+00:00 | Ipswich Town × Aston Villa | Aston Villa (68') | ⚡ pressao_ofensiva_18 · pressão observada | sem_gol_confirmado | sem_gol_confirmado | sem_gol_confirmado | indisponível |
+| 2026-11-28T18:56:19.933243+00:00 | Ipswich Town × Aston Villa | Aston Villa (68') | 🎯 chutes_no_alvo_5 · scout acumulado | sem_gol_confirmado | sem_gol_confirmado | sem_gol_confirmado | indisponível |
+| 2026-11-28T18:56:19.933243+00:00 | Ipswich Town × Aston Villa | Aston Villa (68') | 🚩 escanteios_6 · scout acumulado | sem_gol_confirmado | sem_gol_confirmado | sem_gol_confirmado | indisponível |
+| 2026-11-28T18:56:19.933243+00:00 | Ipswich Town × Aston Villa | Aston Villa (68') | 💣 grandes_chances_3 · scout acumulado | sem_gol_confirmado | sem_gol_confirmado | sem_gol_confirmado | indisponível |
+| 2026-11-28T18:56:19.933243+00:00 | Cercle Brugge × KV Mechelen | Cercle Brugge (78') | 🥶 jogo_frio · pressão observada | sem_gol_confirmado | sem_gol_confirmado | janela_incompleta | indisponível |
+| 2026-11-28T18:56:19.933243+00:00 | Cercle Brugge × KV Mechelen | Cercle Brugge (78') | 🚩 escanteios_6 · scout acumulado | sem_gol_confirmado | sem_gol_confirmado | janela_incompleta | indisponível |
+| 2026-11-28T18:56:19.933243+00:00 | Cercle Brugge × KV Mechelen | Cercle Brugge (78') | 💣 grandes_chances_3 · scout acumulado | sem_gol_confirmado | sem_gol_confirmado | janela_incompleta | indisponível |
+| 2026-11-28T18:56:19.933243+00:00 | Hradec Králové × Bohemians 1905 | Bohemians 1905 (95') | 🎯 chutes_no_alvo_5 · scout acumulado | janela_incompleta | janela_incompleta | janela_incompleta | indisponível |
+| 2026-11-28T18:56:19.933243+00:00 | Hradec Králové × Bohemians 1905 | Bohemians 1905 (95') | 🚩 escanteios_6 · scout acumulado | janela_incompleta | janela_incompleta | janela_incompleta | indisponível |
+| 2026-11-28T18:56:19.933243+00:00 | Hradec Králové × Bohemians 1905 | Hradec Králové (95') | 💣 grandes_chances_3 · scout acumulado | janela_incompleta | janela_incompleta | janela_incompleta | indisponível |
+| 2026-11-28T18:56:19.933243+00:00 | Elche × Atlético Madrid | Elche (66') | 🥶 jogo_frio · pressão observada | sem_gol_confirmado | sem_gol_confirmado | sem_gol_confirmado | indisponível |
+| 2026-11-28T18:56:19.933243+00:00 | Eibar × Burgos CF | Eibar (68') | 🎯 chutes_no_alvo_5 · scout acumulado | sem_gol_confirmado | sem_gol_confirmado | sem_gol_confirmado | indisponível |
+| 2026-11-28T18:56:19.933243+00:00 | Eibar × Burgos CF | Eibar (68') | 💣 grandes_chances_3 · scout acumulado | sem_gol_confirmado | sem_gol_confirmado | sem_gol_confirmado | indisponível |
+| 2026-11-28T18:56:19.933243+00:00 | Eibar × Burgos CF | Burgos CF (68') | 🟥 expulsao_confirmada · evento confirmado | sem_gol_confirmado | sem_gol_confirmado | sem_gol_confirmado | indisponível |
+| 2026-11-28T18:56:19.933243+00:00 | VfB Stuttgart × Eintracht Frankfurt | Eintracht Frankfurt (65') | ⚡ pressao_ofensiva_18 · pressão observada | sem_gol_confirmado | sem_gol_confirmado | sem_gol_confirmado | indisponível |
+| 2026-11-28T18:56:19.933243+00:00 | VfB Stuttgart × Eintracht Frankfurt | Eintracht Frankfurt (65') | 🎯 chutes_no_alvo_5 · scout acumulado | sem_gol_confirmado | sem_gol_confirmado | sem_gol_confirmado | indisponível |
+| 2026-11-28T18:56:19.933243+00:00 | VfB Stuttgart × Eintracht Frankfurt | Eintracht Frankfurt (65') | 🚩 escanteios_6 · scout acumulado | sem_gol_confirmado | sem_gol_confirmado | sem_gol_confirmado | indisponível |
+| 2026-11-28T18:56:19.933243+00:00 | Peña Sport × Osasuna B | Osasuna B (67') | 🟥 expulsao_confirmada · evento confirmado | indeterminado | indeterminado | indeterminado | indisponível |
+| 2026-11-28T18:56:19.933243+00:00 | Académico Viseu × Alverca | Alverca (45') | 🔥 pressao_forte_10min · pressão observada | indeterminado | indeterminado | indeterminado | indisponível |
+| 2026-11-28T18:56:19.933243+00:00 | Académico Viseu × Alverca | Alverca (45') | 🧨 pressao_total_5_10min · pressão observada | indeterminado | indeterminado | indeterminado | indisponível |
+| 2026-11-28T18:56:19.933243+00:00 | Académico Viseu × Alverca | Alverca (45') | ⚡ pressao_ofensiva_18 · pressão observada | indeterminado | indeterminado | indeterminado | indisponível |
+| 2026-11-28T18:56:19.933243+00:00 | Kifisia FC × Kalamata | Kalamata (45') | 🥶 jogo_frio · pressão observada | indeterminado | indeterminado | indeterminado | indisponível |
+| 2026-11-28T18:56:19.933243+00:00 | Palermo × Benevento | Palermo (24') | 🥶 jogo_frio · pressão observada | gol_confirmado | gol_confirmado | gol_confirmado | indisponível |
+| 2026-11-28T18:56:19.933243+00:00 | Charlotte FC × Chicago Fire FC | Chicago Fire FC (57') | 🔥 pressao_forte_10min · pressão observada | indeterminado | indeterminado | indeterminado | indisponível |
+| 2026-11-28T18:56:19.933243+00:00 | Charlotte FC × Chicago Fire FC | Chicago Fire FC (57') | 🧨 pressao_total_5_10min · pressão observada | indeterminado | indeterminado | indeterminado | indisponível |
+| 2026-11-28T18:56:19.933243+00:00 | Charlotte FC × Chicago Fire FC | Chicago Fire FC (57') | ⚡ pressao_ofensiva_18 · pressão observada | indeterminado | indeterminado | indeterminado | indisponível |
 | 2026-11-28T18:14:13.782376+00:00 | Rosenborg × Molde | Rosenborg (56') | 🚩 escanteios_6 · scout acumulado | indeterminado | indeterminado | indeterminado | indisponível |
 | 2026-11-28T18:14:13.782376+00:00 | Śląsk Wrocław × GKS Katowice | Śląsk Wrocław (85') | ⚡ pressao_ofensiva_18 · pressão observada | sem_gol_confirmado | janela_incompleta | janela_incompleta | indisponível |
 | 2026-11-28T18:14:13.782376+00:00 | Śląsk Wrocław × GKS Katowice | GKS Katowice (85') | 🎯 chutes_no_alvo_5 · scout acumulado | sem_gol_confirmado | janela_incompleta | janela_incompleta | indisponível |
@@ -356,22 +368,10 @@ Regra proveniente do motor 5.29; scouts acumulados são fotografias, não o minu
 | 2026-11-26T18:22:52.540379+00:00 | Al-Faisaly × Al Diriyah | Equipe não definida (45') | 🥶 jogo_frio · pressão observada | indeterminado | indeterminado | indeterminado | indisponível |
 | 2026-11-26T18:22:52.540379+00:00 | Al-Faisaly × Al Diriyah | Al Diriyah (45') | 💣 grandes_chances_3 · scout acumulado | indeterminado | indeterminado | indeterminado | indisponível |
 | 2026-11-26T18:22:52.540379+00:00 | Olympiacos × Milan | Olympiacos (37') | 🥶 jogo_frio · pressão observada | indeterminado | indeterminado | gol_confirmado | indisponível |
-| 2026-11-26T18:22:52.540379+00:00 | Marseille × Levski Sofia | Marseille (37') | 🥶 jogo_frio · pressão observada | sem_gol_confirmado | sem_gol_confirmado | sem_gol_confirmado | indisponível |
-| 2026-11-26T18:22:52.540379+00:00 | Viktoria Plzeň × Benfica | Viktoria Plzeň (37') | ⚡ pressao_ofensiva_18 · pressão observada | indeterminado | gol_confirmado | gol_confirmado | indisponível |
-| 2026-11-26T18:22:52.540379+00:00 | Viktoria Plzeň × Benfica | Benfica (37') | 🚩 escanteios_6 · scout acumulado | indeterminado | gol_confirmado | gol_confirmado | indisponível |
-| 2026-11-26T18:22:52.540379+00:00 | Union St.Gilloise × Lech Poznań | Union St.Gilloise (37') | ⚡ pressao_ofensiva_18 · pressão observada | indeterminado | indeterminado | indeterminado | indisponível |
-| 2026-11-26T18:22:52.540379+00:00 | Union St.Gilloise × Lech Poznań | Union St.Gilloise (37') | 🎯 chutes_no_alvo_5 · scout acumulado | indeterminado | indeterminado | indeterminado | indisponível |
-| 2026-11-26T18:22:52.540379+00:00 | Dinamo Zagreb × Bayer Leverkusen | Bayer Leverkusen (37') | ⚡ pressao_ofensiva_18 · pressão observada | indeterminado | gol_confirmado | gol_confirmado | indisponível |
-| 2026-11-26T18:22:52.540379+00:00 | Salzburg × Ararat Armenia | Salzburg (37') | ⚡ pressao_ofensiva_18 · pressão observada | indeterminado | gol_confirmado | gol_confirmado | indisponível |
-| 2026-11-26T18:22:52.540379+00:00 | Salzburg × Ararat Armenia | Salzburg (37') | 💣 grandes_chances_3 · scout acumulado | indeterminado | gol_confirmado | gol_confirmado | indisponível |
-| 2026-11-26T18:22:52.540379+00:00 | Celta Vigo × AFC Bournemouth | AFC Bournemouth (38') | 🟥 expulsao_confirmada · evento confirmado | indeterminado | gol_confirmado | gol_confirmado | indisponível |
-| 2026-11-26T18:22:52.540379+00:00 | Ajax × Thun | Ajax (37') | 🔥 pressao_forte_10min · pressão observada | gol_confirmado | gol_confirmado | gol_confirmado | indisponível |
-| 2026-11-26T18:22:52.540379+00:00 | Ajax × Thun | Ajax (37') | ⚡ pressao_ofensiva_18 · pressão observada | gol_confirmado | gol_confirmado | gol_confirmado | indisponível |
-| 2026-11-26T18:22:52.540379+00:00 | Brighton & Hove Albion × Universitatea Craiova | Brighton & Hove Albion (38') | 🥶 jogo_frio · pressão observada | indeterminado | indeterminado | indeterminado | indisponível |
 
 ## Odds verificadas e EV+ experimental
 
-Jogos com odds registradas nos ultimos dias: **219**.
+Jogos com odds registradas nos ultimos dias: **230**.
 Novas cotacoes capturadas na ultima execucao: **6**.
 Sinais pendentes: **0**. Sinais liquidados: **0**. Acertos entre liquidados: **0**.
 Um EV+ estimado nao garante lucro; sem odds e probabilidade validas nenhum sinal e fabricado.
