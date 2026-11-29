@@ -12,12 +12,31 @@ from datetime import date, timedelta
 from urllib.parse import urlencode
 from coletar import DAY, HISTORY, NOW, read, write, fetch, stats, momentum, fotmob_events, fotmob_lineups, fotmob_match_stars, merge_verified_events, merge
 from scout_snapshots import append_snapshot
+from live_momentum import momentum_diagnostic
 
 LIMIT = 42
 RETRY_HOURS = 12
 STATUS = HISTORY/'details_backfill_status.json'
 TRIED = HISTORY/'details_backfill_attempts.json'
 MAX_SECONDS = 85
+
+FULL_CURVE = 85  # FotMob publica 1 ponto/minuto (90 no jogo encerrado)
+
+def pressure_gap(row):
+    """Jogo encerrado com curva vazia/parcial e fonte que não negou momentum."""
+    if (row.get('fixture') or {}).get('phase')!='finished':return False
+    if (row.get('momentum_diagnostic') or {}).get('state')=='not_provided':return False
+    return len((row.get('thermometer') or {}).get('points') or [])<FULL_CURVE
+
+def fill_pressure(row, packet):
+    """Completa a curva com o que a fonte publica; mantém pontos antigos; nunca inventa."""
+    diag=momentum_diagnostic(packet)
+    old=(row.get('thermometer') or {}).get('points') or []
+    merged=merge(old,diag['points'])
+    row['thermometer']={'points':merged}
+    row['momentum_diagnostic']={'state':diag['state'],'source_path':diag['source_path'],
+                                'checked_at':NOW.isoformat()}
+    return len(merged)-len(old)
 
 def updated_stats(existing, verified):
     target={side:{**(existing.get(side) or {})} for side in ('home','away')}
@@ -51,8 +70,9 @@ def run():
             incidents=len(row.get('events') or [])
             lineup_count=len(row.get('lineups') or {})
             points=len((row.get('thermometer') or {}).get('points') or [])
-            if n>=7 and incidents>=3 and lineup_count>=2 and not missing_goals and row.get('match_stars'):continue
-            priority=(0 if missing_goals else 1 if points and (n<5 or incidents<3) else 2 if n<3 else 3,
+            gap=pressure_gap(row)
+            if n>=7 and incidents>=3 and lineup_count>=2 and not missing_goals and row.get('match_stars') and not gap:continue
+            priority=(0 if missing_goals else 1 if gap or (points and (n<5 or incidents<3)) else 2 if n<3 else 3,
                       0 if f.get('phase')=='live' else 1,
                       -int(f.get('start_timestamp') or 0))
             choices.append((priority,d,key))
@@ -101,11 +121,8 @@ def run():
                     old=row.get('lineups') or {}
                     row['lineups']={**old,**lineups}
                     info['lineups_added']+=len(lineups)
-                if not (row.get('thermometer') or {}).get('points'):
-                    pts=momentum(packet)
-                    if pts:
-                        row['thermometer']={'points':merge([],pts)}
-                        info['pressure_points_added']+=len(pts)
+                if pressure_gap(row) or not (row.get('thermometer') or {}).get('points'):
+                    info['pressure_points_added']+=fill_pressure(row,packet)
                 row.setdefault('sources',[])
                 if 'FotMob' not in row['sources']:row['sources'].append('FotMob')
             except Exception as exc:
