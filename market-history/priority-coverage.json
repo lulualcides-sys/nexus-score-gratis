@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "checked_at": "2026-11-29T03:45:00.091525+00:00",
+  "checked_at": "2026-11-29T12:43:55.506952+00:00",
   "horizon_hours": 48,
-  "important_games": 37,
-  "verified_bookmaker_games": 13,
-  "indicative_only_games": 5,
-  "missing_bookmaker_price_games": 19,
+  "important_games": 50,
+  "verified_bookmaker_games": 23,
+  "indicative_only_games": 3,
+  "missing_bookmaker_price_games": 24,
   "games_with_corners_stats": 0,
   "games_with_yellow_cards_stats": 0,
   "games_with_shots_on_target_stats": 0,
   "tipsaudit": {
     "status": "checked",
-    "matched": 13,
-    "indicative": 11,
+    "matched": 12,
+    "indicative": 6,
     "new_priority": 5
   },
   "pinnacle_guest": {
@@ -38,6 +38,280 @@
   },
   "priority_fixtures": [
     {
+      "home": "Coritiba",
+      "away": "Flamengo",
+      "league": "bra.1",
+      "league_code": "bra.1",
+      "kickoff_unix": 1795978800.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "ESPN",
+        "FotMob"
+      ],
+      "verified_quotes": 4,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
+      "indicative_bookmaker_quotes": [],
+      "fair_odds_modelled": null,
+      "tipsaudit_source_url": null,
+      "tipsaudit_id": null,
+      "source_confirmed": "NEXUS or ESPN",
+      "coverage": "verified_price"
+    },
+    {
+      "home": "Vitória",
+      "away": "Santos",
+      "league": "bra.1",
+      "league_code": "bra.1",
+      "kickoff_unix": 1795978800.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "ESPN",
+        "FotMob"
+      ],
+      "verified_quotes": 3,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
+      "indicative_bookmaker_quotes": [],
+      "fair_odds_modelled": null,
+      "tipsaudit_source_url": null,
+      "tipsaudit_id": null,
+      "source_confirmed": "NEXUS or ESPN",
+      "coverage": "verified_price"
+    },
+    {
+      "home": "Corinthians",
+      "away": "Grêmio",
+      "league": "bra.1",
+      "league_code": "bra.1",
+      "kickoff_unix": 1795987800.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "ESPN",
+        "FotMob"
+      ],
+      "verified_quotes": 3,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
+      "indicative_bookmaker_quotes": [],
+      "fair_odds_modelled": null,
+      "tipsaudit_source_url": null,
+      "tipsaudit_id": null,
+      "source_confirmed": "NEXUS or ESPN",
+      "coverage": "verified_price"
+    },
+    {
+      "home": "Internacional",
+      "away": "Red Bull Bragantino",
+      "league": "bra.1",
+      "league_code": "bra.1",
+      "kickoff_unix": 1795987800.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "ESPN"
+      ],
+      "verified_quotes": 4,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
+      "indicative_bookmaker_quotes": [],
+      "fair_odds_modelled": null,
+      "tipsaudit_source_url": null,
+      "tipsaudit_id": null,
+      "source_confirmed": "NEXUS or ESPN",
+      "coverage": "verified_price"
+    },
+    {
+      "home": "Mirassol",
+      "away": "Athletico-PR",
+      "league": "bra.1",
+      "league_code": "bra.1",
+      "kickoff_unix": 1795987800.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "ESPN"
+      ],
+      "verified_quotes": 4,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
+      "indicative_bookmaker_quotes": [],
+      "fair_odds_modelled": null,
+      "tipsaudit_source_url": null,
+      "tipsaudit_id": null,
+      "source_confirmed": "NEXUS or ESPN",
+      "coverage": "verified_price"
+    },
+    {
+      "home": "Atlético-MG",
+      "away": "Vasco da Gama",
+      "league": "bra.1",
+      "league_code": "bra.1",
+      "kickoff_unix": 1795991400.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "ESPN",
+        "FotMob"
+      ],
+      "verified_quotes": 3,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
+      "indicative_bookmaker_quotes": [],
+      "fair_odds_modelled": null,
+      "tipsaudit_source_url": null,
+      "tipsaudit_id": null,
+      "source_confirmed": "NEXUS or ESPN",
+      "coverage": "verified_price"
+    },
+    {
+      "home": "Everton",
+      "away": "Liverpool",
+      "league": "eng.1",
+      "league_code": "eng.1",
+      "kickoff_unix": 1795953600.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "ESPN",
+        "FotMob"
+      ],
+      "verified_quotes": 0,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
+      "indicative_bookmaker_quotes": [],
+      "fair_odds_modelled": null,
+      "tipsaudit_source_url": null,
+      "tipsaudit_id": null,
+      "source_confirmed": "NEXUS or ESPN",
+      "coverage": "no_bookmaker_price"
+    },
+    {
+      "home": "Brighton & Hove Albion",
+      "away": "Newcastle United",
+      "league": "eng.1",
+      "league_code": "eng.1",
+      "kickoff_unix": 1795961100.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "ESPN",
+        "FotMob"
+      ],
+      "verified_quotes": 0,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
+      "indicative_bookmaker_quotes": [],
+      "fair_odds_modelled": null,
+      "tipsaudit_source_url": null,
+      "tipsaudit_id": null,
+      "source_confirmed": "NEXUS or ESPN",
+      "coverage": "no_bookmaker_price"
+    },
+    {
+      "home": "Crystal Palace",
+      "away": "Hull City",
+      "league": "eng.1",
+      "league_code": "eng.1",
+      "kickoff_unix": 1795961100.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "ESPN",
+        "FotMob"
+      ],
+      "verified_quotes": 0,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
+      "indicative_bookmaker_quotes": [],
+      "fair_odds_modelled": null,
+      "tipsaudit_source_url": null,
+      "tipsaudit_id": null,
+      "source_confirmed": "NEXUS or ESPN",
+      "coverage": "no_bookmaker_price"
+    },
+    {
+      "home": "Fulham",
+      "away": "AFC Bournemouth",
+      "league": "eng.1",
+      "league_code": "eng.1",
+      "kickoff_unix": 1795961100.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "ESPN",
+        "FotMob"
+      ],
+      "verified_quotes": 3,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
+      "indicative_bookmaker_quotes": [],
+      "fair_odds_modelled": null,
+      "tipsaudit_source_url": null,
+      "tipsaudit_id": null,
+      "source_confirmed": "NEXUS or ESPN",
+      "coverage": "verified_price"
+    },
+    {
+      "home": "Sunderland",
+      "away": "Tottenham Hotspur",
+      "league": "eng.1",
+      "league_code": "eng.1",
+      "kickoff_unix": 1795961100.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "ESPN",
+        "FotMob"
+      ],
+      "verified_quotes": 4,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
+      "indicative_bookmaker_quotes": [],
+      "fair_odds_modelled": null,
+      "tipsaudit_source_url": null,
+      "tipsaudit_id": null,
+      "source_confirmed": "NEXUS or ESPN",
+      "coverage": "verified_price"
+    },
+    {
+      "home": "Arsenal",
+      "away": "Manchester City",
+      "league": "eng.1",
+      "league_code": "eng.1",
+      "kickoff_unix": 1795969800.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "ESPN",
+        "FotMob"
+      ],
+      "verified_quotes": 3,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
+      "indicative_bookmaker_quotes": [],
+      "fair_odds_modelled": null,
+      "tipsaudit_source_url": null,
+      "tipsaudit_id": null,
+      "source_confirmed": "NEXUS or ESPN",
+      "coverage": "verified_price"
+    },
+    {
       "home": "Valencia",
       "away": "Osasuna",
       "league": "LaLiga",
@@ -45,18 +319,27 @@
       "kickoff_unix": 1795957200.0,
       "phase": "scheduled",
       "data_sources": [
-        "FotMob"
+        "FotMob",
+        "ESPN"
       ],
-      "verified_quotes": 6,
+      "verified_quotes": 12,
       "observed_corner_counts": false,
       "observed_card_counts": false,
       "observed_shots_on_counts": false,
       "boxscore_stats_source": "",
-      "indicative_bookmaker_quotes": [],
+      "indicative_bookmaker_quotes": [
+        {
+          "selection": "draw",
+          "price": 3.45,
+          "bookmaker": "1xBet",
+          "source": "TipsAudit",
+          "status": "indicative_unverified_timestamp"
+        }
+      ],
       "fair_odds_modelled": {
-        "home": 2.22,
-        "draw": 3.37,
-        "away": 3.95
+        "home": 2.24,
+        "draw": 3.3,
+        "away": 3.99
       },
       "tipsaudit_source_url": "https://tipsaudit.com/match/20316/valencia-vs-osasuna-2026-11-29",
       "tipsaudit_id": "20316",
@@ -73,7 +356,7 @@
       "data_sources": [
         "ESPN"
       ],
-      "verified_quotes": 0,
+      "verified_quotes": 3,
       "observed_corner_counts": false,
       "observed_card_counts": false,
       "observed_shots_on_counts": false,
@@ -83,7 +366,7 @@
       "tipsaudit_source_url": null,
       "tipsaudit_id": null,
       "source_confirmed": "NEXUS or ESPN",
-      "coverage": "no_bookmaker_price"
+      "coverage": "verified_price"
     },
     {
       "home": "Deportivo A Coruña",
@@ -115,19 +398,11 @@
       "league_code": "esp.1",
       "phase": "unknown",
       "verified_quotes": 0,
-      "indicative_bookmaker_quotes": [
-        {
-          "selection": "away",
-          "price": 1.28,
-          "bookmaker": "1xBet",
-          "source": "TipsAudit",
-          "status": "indicative_unverified_timestamp"
-        }
-      ],
+      "indicative_bookmaker_quotes": [],
       "fair_odds_modelled": {
-        "home": 13.45,
-        "draw": 9.66,
-        "away": 1.22
+        "home": 11.89,
+        "draw": 7.97,
+        "away": 1.27
       },
       "tipsaudit_source_url": "https://tipsaudit.com/match/20351/deportivo-la-coruna-vs-barcelona-2026-11-29",
       "tipsaudit_id": "20351",
@@ -135,7 +410,7 @@
       "data_sources": [
         "TipsAudit"
       ],
-      "coverage": "indicative_only"
+      "coverage": "no_bookmaker_price"
     },
     {
       "home": "Celta Vigo",
@@ -145,18 +420,27 @@
       "kickoff_unix": 1795973400.0,
       "phase": "scheduled",
       "data_sources": [
-        "FotMob"
+        "FotMob",
+        "ESPN"
       ],
-      "verified_quotes": 6,
+      "verified_quotes": 12,
       "observed_corner_counts": false,
       "observed_card_counts": false,
       "observed_shots_on_counts": false,
       "boxscore_stats_source": "",
-      "indicative_bookmaker_quotes": [],
+      "indicative_bookmaker_quotes": [
+        {
+          "selection": "home",
+          "price": 2.7,
+          "bookmaker": "Unibet (NL)",
+          "source": "TipsAudit",
+          "status": "indicative_unverified_timestamp"
+        }
+      ],
       "fair_odds_modelled": {
-        "home": 2.83,
-        "draw": 3.72,
-        "away": 2.65
+        "home": 2.61,
+        "draw": 3.62,
+        "away": 2.94
       },
       "tipsaudit_source_url": "https://tipsaudit.com/match/20389/celta-vigo-vs-villarreal-2026-11-29",
       "tipsaudit_id": "20389",
@@ -171,26 +455,19 @@
       "kickoff_unix": 1795982400.0,
       "phase": "scheduled",
       "data_sources": [
-        "FotMob"
+        "FotMob",
+        "ESPN"
       ],
-      "verified_quotes": 6,
+      "verified_quotes": 9,
       "observed_corner_counts": false,
       "observed_card_counts": false,
       "observed_shots_on_counts": false,
       "boxscore_stats_source": "",
-      "indicative_bookmaker_quotes": [
-        {
-          "selection": "home",
-          "price": 2.22,
-          "bookmaker": "1xBet",
-          "source": "TipsAudit",
-          "status": "indicative_unverified_timestamp"
-        }
-      ],
+      "indicative_bookmaker_quotes": [],
       "fair_odds_modelled": {
-        "home": 2.18,
-        "draw": 3.91,
-        "away": 3.51
+        "home": 2.21,
+        "draw": 3.76,
+        "away": 3.56
       },
       "tipsaudit_source_url": "https://tipsaudit.com/match/20403/real-sociedad-vs-sevilla-2026-11-29",
       "tipsaudit_id": "20403",
@@ -205,11 +482,19 @@
       "league_code": "esp.1",
       "phase": "unknown",
       "verified_quotes": 0,
-      "indicative_bookmaker_quotes": [],
+      "indicative_bookmaker_quotes": [
+        {
+          "selection": "home",
+          "price": 2.1,
+          "bookmaker": "1xBet",
+          "source": "TipsAudit",
+          "status": "indicative_unverified_timestamp"
+        }
+      ],
       "fair_odds_modelled": {
-        "home": 2.11,
-        "draw": 3.36,
-        "away": 4.41
+        "home": 2.04,
+        "draw": 3.32,
+        "away": 4.76
       },
       "tipsaudit_source_url": "https://tipsaudit.com/match/20715/espanyol-vs-getafe-2026-11-30",
       "tipsaudit_id": "20715",
@@ -217,6 +502,74 @@
       "data_sources": [
         "TipsAudit"
       ],
+      "coverage": "indicative_only"
+    },
+    {
+      "home": "Sassuolo",
+      "away": "Napoli",
+      "league": "ita.1",
+      "league_code": "ita.1",
+      "kickoff_unix": 1795960800.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "ESPN",
+        "FotMob"
+      ],
+      "verified_quotes": 0,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
+      "indicative_bookmaker_quotes": [],
+      "fair_odds_modelled": null,
+      "tipsaudit_source_url": null,
+      "tipsaudit_id": null,
+      "source_confirmed": "NEXUS or ESPN",
+      "coverage": "no_bookmaker_price"
+    },
+    {
+      "home": "AS Roma",
+      "away": "Monza",
+      "league": "ita.1",
+      "league_code": "ita.1",
+      "kickoff_unix": 1795971600.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "ESPN"
+      ],
+      "verified_quotes": 0,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
+      "indicative_bookmaker_quotes": [],
+      "fair_odds_modelled": null,
+      "tipsaudit_source_url": null,
+      "tipsaudit_id": null,
+      "source_confirmed": "NEXUS or ESPN",
+      "coverage": "no_bookmaker_price"
+    },
+    {
+      "home": "Como",
+      "away": "Juventus",
+      "league": "ita.1",
+      "league_code": "ita.1",
+      "kickoff_unix": 1795981500.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "ESPN",
+        "FotMob"
+      ],
+      "verified_quotes": 0,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
+      "indicative_bookmaker_quotes": [],
+      "fair_odds_modelled": null,
+      "tipsaudit_source_url": null,
+      "tipsaudit_id": null,
+      "source_confirmed": "NEXUS or ESPN",
       "coverage": "no_bookmaker_price"
     },
     {
@@ -271,26 +624,20 @@
       "kickoff_unix": 1795962600.0,
       "phase": "scheduled",
       "data_sources": [
-        "FotMob"
+        "FotMob",
+        "ESPN",
+        "OpenLigaDB"
       ],
-      "verified_quotes": 6,
+      "verified_quotes": 9,
       "observed_corner_counts": false,
       "observed_card_counts": false,
       "observed_shots_on_counts": false,
       "boxscore_stats_source": "",
-      "indicative_bookmaker_quotes": [
-        {
-          "selection": "away",
-          "price": 2.5,
-          "bookmaker": "Unibet (SE)",
-          "source": "TipsAudit",
-          "status": "indicative_unverified_timestamp"
-        }
-      ],
+      "indicative_bookmaker_quotes": [],
       "fair_odds_modelled": {
-        "home": 2.92,
-        "draw": 4.09,
-        "away": 2.42
+        "home": 2.71,
+        "draw": 3.87,
+        "away": 2.69
       },
       "tipsaudit_source_url": "https://tipsaudit.com/match/20346/sc-freiburg-vs-rb-leipzig-2026-11-29",
       "tipsaudit_id": "20346",
@@ -329,9 +676,9 @@
       "verified_quotes": 0,
       "indicative_bookmaker_quotes": [],
       "fair_odds_modelled": {
-        "home": 1.75,
-        "draw": 4.93,
-        "away": 4.41
+        "home": 1.88,
+        "draw": 4.81,
+        "away": 3.84
       },
       "tipsaudit_source_url": "https://tipsaudit.com/match/20380/1899-hoffenheim-vs-fc-augsburg-2026-11-29",
       "tipsaudit_id": "20380",
@@ -393,9 +740,10 @@
       "kickoff_unix": 1795977000.0,
       "phase": "scheduled",
       "data_sources": [
-        "FotMob"
+        "FotMob",
+        "ESPN"
       ],
-      "verified_quotes": 6,
+      "verified_quotes": 9,
       "observed_corner_counts": false,
       "observed_card_counts": false,
       "observed_shots_on_counts": false,
@@ -410,9 +758,9 @@
         }
       ],
       "fair_odds_modelled": {
-        "home": 2.22,
-        "draw": 4.26,
-        "away": 3.18
+        "home": 2.18,
+        "draw": 4.23,
+        "away": 3.28
       },
       "tipsaudit_source_url": "https://tipsaudit.com/match/20395/borussia-dortmund-vs-bayer-leverkusen-2026-11-29",
       "tipsaudit_id": "20395",
@@ -456,16 +804,24 @@
       "observed_card_counts": false,
       "observed_shots_on_counts": false,
       "boxscore_stats_source": "",
-      "indicative_bookmaker_quotes": [],
+      "indicative_bookmaker_quotes": [
+        {
+          "selection": "away",
+          "price": 2.0,
+          "bookmaker": "1xBet",
+          "source": "TipsAudit",
+          "status": "indicative_unverified_timestamp"
+        }
+      ],
       "fair_odds_modelled": {
-        "home": 3.75,
-        "draw": 3.91,
-        "away": 2.09
+        "home": 4.19,
+        "draw": 3.97,
+        "away": 1.96
       },
       "tipsaudit_source_url": "https://tipsaudit.com/match/20340/auxerre-vs-marseille-2026-11-29",
       "tipsaudit_id": "20340",
       "source_confirmed": "NEXUS or ESPN",
-      "coverage": "no_bookmaker_price"
+      "coverage": "indicative_only"
     },
     {
       "home": "Toulouse",
@@ -482,24 +838,16 @@
       "observed_card_counts": false,
       "observed_shots_on_counts": false,
       "boxscore_stats_source": "",
-      "indicative_bookmaker_quotes": [
-        {
-          "selection": "home",
-          "price": 2.38,
-          "bookmaker": "LeoVegas (SE)",
-          "source": "TipsAudit",
-          "status": "indicative_unverified_timestamp"
-        }
-      ],
+      "indicative_bookmaker_quotes": [],
       "fair_odds_modelled": {
-        "home": 2.35,
-        "draw": 3.87,
-        "away": 3.17
+        "home": 2.31,
+        "draw": 3.93,
+        "away": 3.19
       },
       "tipsaudit_source_url": "https://tipsaudit.com/match/20377/toulouse-vs-rennes-2026-11-29",
       "tipsaudit_id": "20377",
       "source_confirmed": "NEXUS or ESPN",
-      "coverage": "indicative_only"
+      "coverage": "no_bookmaker_price"
     },
     {
       "home": "Toulouse",
@@ -538,16 +886,24 @@
       "observed_card_counts": false,
       "observed_shots_on_counts": false,
       "boxscore_stats_source": "",
-      "indicative_bookmaker_quotes": [],
+      "indicative_bookmaker_quotes": [
+        {
+          "selection": "home",
+          "price": 2.36,
+          "bookmaker": "Coolbet",
+          "source": "TipsAudit",
+          "status": "indicative_unverified_timestamp"
+        }
+      ],
       "fair_odds_modelled": {
-        "home": 2.46,
-        "draw": 3.48,
-        "away": 3.27
+        "home": 2.34,
+        "draw": 3.69,
+        "away": 3.31
       },
       "tipsaudit_source_url": "https://tipsaudit.com/match/20402/lyon-vs-monaco-2026-11-29",
       "tipsaudit_id": "20402",
       "source_confirmed": "NEXUS or ESPN",
-      "coverage": "no_bookmaker_price"
+      "coverage": "indicative_only"
     },
     {
       "home": "Lyon",
@@ -570,28 +926,6 @@
       "tipsaudit_id": null,
       "source_confirmed": "NEXUS or ESPN",
       "coverage": "no_bookmaker_price"
-    },
-    {
-      "home": "CF América",
-      "away": "Monterrey",
-      "league": "Liga MX - Apertura - Quarter-finals",
-      "league_code": "mex.1",
-      "kickoff_unix": 1795921800.0,
-      "phase": "scheduled",
-      "data_sources": [
-        "FotMob"
-      ],
-      "verified_quotes": 7,
-      "observed_corner_counts": false,
-      "observed_card_counts": false,
-      "observed_shots_on_counts": false,
-      "boxscore_stats_source": "",
-      "indicative_bookmaker_quotes": [],
-      "fair_odds_modelled": null,
-      "tipsaudit_source_url": null,
-      "tipsaudit_id": null,
-      "source_confirmed": "NEXUS or ESPN",
-      "coverage": "verified_price"
     },
     {
       "home": "Chivas",
@@ -645,19 +979,11 @@
       "league_code": "mex.1",
       "phase": "unknown",
       "verified_quotes": 0,
-      "indicative_bookmaker_quotes": [
-        {
-          "selection": "home",
-          "price": 1.69,
-          "bookmaker": "GTbets",
-          "source": "TipsAudit",
-          "status": "indicative_unverified_timestamp"
-        }
-      ],
+      "indicative_bookmaker_quotes": [],
       "fair_odds_modelled": {
-        "home": 1.67,
-        "draw": 4.34,
-        "away": 5.8
+        "home": 1.73,
+        "draw": 4.16,
+        "away": 5.53
       },
       "tipsaudit_source_url": "https://tipsaudit.com/match/20825/guadalajara-chivas-vs-cf-pachuca-2026-11-30",
       "tipsaudit_id": "20825",
@@ -665,7 +991,7 @@
       "data_sources": [
         "TipsAudit"
       ],
-      "coverage": "indicative_only"
+      "coverage": "no_bookmaker_price"
     },
     {
       "home": "Cruz Azul",
@@ -675,19 +1001,11 @@
       "league_code": "mex.1",
       "phase": "unknown",
       "verified_quotes": 0,
-      "indicative_bookmaker_quotes": [
-        {
-          "selection": "home",
-          "price": 1.79,
-          "bookmaker": "GTbets",
-          "source": "TipsAudit",
-          "status": "indicative_unverified_timestamp"
-        }
-      ],
+      "indicative_bookmaker_quotes": [],
       "fair_odds_modelled": {
-        "home": 1.72,
-        "draw": 4.63,
-        "away": 4.95
+        "home": 1.79,
+        "draw": 4.48,
+        "away": 4.59
       },
       "tipsaudit_source_url": "https://tipsaudit.com/match/20824/cruz-azul-vs-leon-2026-11-30",
       "tipsaudit_id": "20824",
@@ -695,41 +1013,20 @@
       "data_sources": [
         "TipsAudit"
       ],
-      "coverage": "indicative_only"
-    },
-    {
-      "home": "Boca Juniors",
-      "away": "Gimnasia La Plata",
-      "league": "Liga Profesional Argentina",
-      "league_code": "arg.1",
-      "kickoff_unix": 1795995000.0,
-      "phase": "scheduled",
-      "data_sources": [
-        "ESPN"
-      ],
-      "verified_quotes": 0,
-      "observed_corner_counts": false,
-      "observed_card_counts": false,
-      "observed_shots_on_counts": false,
-      "boxscore_stats_source": "",
-      "indicative_bookmaker_quotes": [],
-      "fair_odds_modelled": null,
-      "tipsaudit_source_url": null,
-      "tipsaudit_id": null,
-      "source_confirmed": "NEXUS or ESPN",
       "coverage": "no_bookmaker_price"
     },
     {
-      "home": "Portland Timbers",
-      "away": "FC Dallas",
-      "league": "usa.1",
-      "league_code": "usa.1",
-      "kickoff_unix": 1795923000.0,
+      "home": "Rosario Central",
+      "away": "Barracas Central",
+      "league": "arg.1",
+      "league_code": "arg.1",
+      "kickoff_unix": 1795982400.0,
       "phase": "scheduled",
       "data_sources": [
-        "ESPN"
+        "ESPN",
+        "FotMob"
       ],
-      "verified_quotes": 3,
+      "verified_quotes": 4,
       "observed_corner_counts": false,
       "observed_card_counts": false,
       "observed_shots_on_counts": false,
@@ -742,16 +1039,16 @@
       "coverage": "verified_price"
     },
     {
-      "home": "Portland Timbers",
-      "away": "FC Dallas",
-      "league": "Major League Soccer Playoff",
-      "league_code": "usa.1",
-      "kickoff_unix": 1795923900.0,
+      "home": "Boca Juniors",
+      "away": "Gimnasia La Plata",
+      "league": "Liga Profesional Argentina",
+      "league_code": "arg.1",
+      "kickoff_unix": 1795995000.0,
       "phase": "scheduled",
       "data_sources": [
-        "FotMob"
+        "ESPN"
       ],
-      "verified_quotes": 0,
+      "verified_quotes": 4,
       "observed_corner_counts": false,
       "observed_card_counts": false,
       "observed_shots_on_counts": false,
@@ -761,7 +1058,7 @@
       "tipsaudit_source_url": null,
       "tipsaudit_id": null,
       "source_confirmed": "NEXUS or ESPN",
-      "coverage": "no_bookmaker_price"
+      "coverage": "verified_price"
     },
     {
       "home": "Gil Vicente",
@@ -773,7 +1070,7 @@
       "data_sources": [
         "FotMob"
       ],
-      "verified_quotes": 6,
+      "verified_quotes": 9,
       "observed_corner_counts": false,
       "observed_card_counts": false,
       "observed_shots_on_counts": false,
@@ -795,7 +1092,7 @@
       "data_sources": [
         "FotMob"
       ],
-      "verified_quotes": 6,
+      "verified_quotes": 10,
       "observed_corner_counts": false,
       "observed_card_counts": false,
       "observed_shots_on_counts": false,
@@ -804,40 +1101,6 @@
       "fair_odds_modelled": null,
       "tipsaudit_source_url": null,
       "tipsaudit_id": null,
-      "source_confirmed": "NEXUS or ESPN",
-      "coverage": "verified_price"
-    },
-    {
-      "home": "ADO Den Haag",
-      "away": "FC Utrecht",
-      "league": "Eredivisie",
-      "league_code": "ned.1",
-      "kickoff_unix": 1795950900.0,
-      "phase": "scheduled",
-      "data_sources": [
-        "FotMob"
-      ],
-      "verified_quotes": 9,
-      "observed_corner_counts": false,
-      "observed_card_counts": false,
-      "observed_shots_on_counts": false,
-      "boxscore_stats_source": "",
-      "indicative_bookmaker_quotes": [
-        {
-          "selection": "home",
-          "price": 2.9,
-          "bookmaker": "Unibet (NL)",
-          "source": "TipsAudit",
-          "status": "indicative_unverified_timestamp"
-        }
-      ],
-      "fair_odds_modelled": {
-        "home": 2.83,
-        "draw": 3.92,
-        "away": 2.55
-      },
-      "tipsaudit_source_url": "https://tipsaudit.com/match/20295/ado-den-haag-vs-utrecht-2026-11-29",
-      "tipsaudit_id": "20295",
       "source_confirmed": "NEXUS or ESPN",
       "coverage": "verified_price"
     },
@@ -856,24 +1119,16 @@
       "observed_card_counts": false,
       "observed_shots_on_counts": false,
       "boxscore_stats_source": "",
-      "indicative_bookmaker_quotes": [
-        {
-          "selection": "home",
-          "price": 2.33,
-          "bookmaker": "Unibet (NL)",
-          "source": "TipsAudit",
-          "status": "indicative_unverified_timestamp"
-        }
-      ],
+      "indicative_bookmaker_quotes": [],
       "fair_odds_modelled": {
-        "home": 2.31,
-        "draw": 4.26,
-        "away": 3.0
+        "home": 2.26,
+        "draw": 4.3,
+        "away": 3.07
       },
       "tipsaudit_source_url": "https://tipsaudit.com/match/20323/feyenoord-vs-ajax-2026-11-29",
       "tipsaudit_id": "20323",
       "source_confirmed": "NEXUS or ESPN",
-      "coverage": "indicative_only"
+      "coverage": "no_bookmaker_price"
     },
     {
       "home": "Feyenoord Rotterdam",
@@ -907,23 +1162,15 @@
       "data_sources": [
         "FotMob"
       ],
-      "verified_quotes": 6,
+      "verified_quotes": 10,
       "observed_corner_counts": false,
       "observed_card_counts": false,
       "observed_shots_on_counts": false,
       "boxscore_stats_source": "",
-      "indicative_bookmaker_quotes": [
-        {
-          "selection": "away",
-          "price": 2.0,
-          "bookmaker": "Unibet (NL)",
-          "source": "TipsAudit",
-          "status": "indicative_unverified_timestamp"
-        }
-      ],
+      "indicative_bookmaker_quotes": [],
       "fair_odds_modelled": {
-        "home": 4.0,
-        "draw": 4.07,
+        "home": 3.94,
+        "draw": 4.14,
         "away": 1.98
       },
       "tipsaudit_source_url": "https://tipsaudit.com/match/20324/fortuna-sittard-vs-heerenveen-2026-11-29",
@@ -941,16 +1188,16 @@
       "data_sources": [
         "FotMob"
       ],
-      "verified_quotes": 6,
+      "verified_quotes": 10,
       "observed_corner_counts": false,
       "observed_card_counts": false,
       "observed_shots_on_counts": false,
       "boxscore_stats_source": "",
       "indicative_bookmaker_quotes": [],
       "fair_odds_modelled": {
-        "home": 5.96,
-        "draw": 5.11,
-        "away": 1.57
+        "home": 6.17,
+        "draw": 5.12,
+        "away": 1.56
       },
       "tipsaudit_source_url": "https://tipsaudit.com/match/20358/pec-zwolle-vs-az-alkmaar-2026-11-29",
       "tipsaudit_id": "20358",
@@ -967,41 +1214,101 @@
       "data_sources": [
         "FotMob"
       ],
-      "verified_quotes": 6,
+      "verified_quotes": 10,
       "observed_corner_counts": false,
       "observed_card_counts": false,
       "observed_shots_on_counts": false,
       "boxscore_stats_source": "",
-      "indicative_bookmaker_quotes": [
-        {
-          "selection": "away",
-          "price": 1.82,
-          "bookmaker": "1xBet",
-          "source": "TipsAudit",
-          "status": "indicative_unverified_timestamp"
-        }
-      ],
+      "indicative_bookmaker_quotes": [],
       "fair_odds_modelled": {
-        "home": 4.44,
-        "draw": 4.72,
-        "away": 1.78
+        "home": 4.09,
+        "draw": 4.49,
+        "away": 1.88
       },
       "tipsaudit_source_url": "https://tipsaudit.com/match/20399/nec-nijmegen-vs-twente-2026-11-29",
       "tipsaudit_id": "20399",
+      "source_confirmed": "NEXUS or ESPN",
+      "coverage": "verified_price"
+    },
+    {
+      "home": "Independiente Medellín",
+      "away": "Once Caldas",
+      "league": "col.1",
+      "league_code": "col.1",
+      "kickoff_unix": 1795995000.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "ESPN",
+        "FotMob"
+      ],
+      "verified_quotes": 3,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
+      "indicative_bookmaker_quotes": [],
+      "fair_odds_modelled": null,
+      "tipsaudit_source_url": null,
+      "tipsaudit_id": null,
       "source_confirmed": "NEXUS or ESPN",
       "coverage": "verified_price"
     }
   ],
   "top_missing": [
     {
-      "home": "Deportivo",
-      "away": "Barcelona",
-      "league": "La Liga",
-      "league_code": "esp.1",
-      "kickoff_unix": 1795965300.0,
+      "home": "Everton",
+      "away": "Liverpool",
+      "league": "eng.1",
+      "league_code": "eng.1",
+      "kickoff_unix": 1795953600.0,
       "phase": "scheduled",
       "data_sources": [
-        "ESPN"
+        "ESPN",
+        "FotMob"
+      ],
+      "verified_quotes": 0,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
+      "indicative_bookmaker_quotes": [],
+      "tipsaudit_source_url": null,
+      "tipsaudit_id": null,
+      "source_confirmed": "NEXUS or ESPN",
+      "coverage": "no_bookmaker_price"
+    },
+    {
+      "home": "Brighton & Hove Albion",
+      "away": "Newcastle United",
+      "league": "eng.1",
+      "league_code": "eng.1",
+      "kickoff_unix": 1795961100.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "ESPN",
+        "FotMob"
+      ],
+      "verified_quotes": 0,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
+      "indicative_bookmaker_quotes": [],
+      "tipsaudit_source_url": null,
+      "tipsaudit_id": null,
+      "source_confirmed": "NEXUS or ESPN",
+      "coverage": "no_bookmaker_price"
+    },
+    {
+      "home": "Crystal Palace",
+      "away": "Hull City",
+      "league": "eng.1",
+      "league_code": "eng.1",
+      "kickoff_unix": 1795961100.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "ESPN",
+        "FotMob"
       ],
       "verified_quotes": 0,
       "observed_corner_counts": false,
@@ -1036,20 +1343,85 @@
       "coverage": "no_bookmaker_price"
     },
     {
-      "home": "Espanyol",
-      "away": "Getafe",
-      "kickoff_unix": 1796068800.0,
+      "home": "Deportivo La Coruna",
+      "away": "Barcelona",
+      "kickoff_unix": 1795965300.0,
       "league": "La Liga",
       "league_code": "esp.1",
       "phase": "unknown",
       "verified_quotes": 0,
       "indicative_bookmaker_quotes": [],
-      "tipsaudit_source_url": "https://tipsaudit.com/match/20715/espanyol-vs-getafe-2026-11-30",
-      "tipsaudit_id": "20715",
+      "tipsaudit_source_url": "https://tipsaudit.com/match/20351/deportivo-la-coruna-vs-barcelona-2026-11-29",
+      "tipsaudit_id": "20351",
       "source_confirmed": "TipsAudit schedule only",
       "data_sources": [
         "TipsAudit"
       ],
+      "coverage": "no_bookmaker_price"
+    },
+    {
+      "home": "Sassuolo",
+      "away": "Napoli",
+      "league": "ita.1",
+      "league_code": "ita.1",
+      "kickoff_unix": 1795960800.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "ESPN",
+        "FotMob"
+      ],
+      "verified_quotes": 0,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
+      "indicative_bookmaker_quotes": [],
+      "tipsaudit_source_url": null,
+      "tipsaudit_id": null,
+      "source_confirmed": "NEXUS or ESPN",
+      "coverage": "no_bookmaker_price"
+    },
+    {
+      "home": "AS Roma",
+      "away": "Monza",
+      "league": "ita.1",
+      "league_code": "ita.1",
+      "kickoff_unix": 1795971600.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "ESPN"
+      ],
+      "verified_quotes": 0,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
+      "indicative_bookmaker_quotes": [],
+      "tipsaudit_source_url": null,
+      "tipsaudit_id": null,
+      "source_confirmed": "NEXUS or ESPN",
+      "coverage": "no_bookmaker_price"
+    },
+    {
+      "home": "Como",
+      "away": "Juventus",
+      "league": "ita.1",
+      "league_code": "ita.1",
+      "kickoff_unix": 1795981500.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "ESPN",
+        "FotMob"
+      ],
+      "verified_quotes": 0,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
+      "indicative_bookmaker_quotes": [],
+      "tipsaudit_source_url": null,
+      "tipsaudit_id": null,
+      "source_confirmed": "NEXUS or ESPN",
       "coverage": "no_bookmaker_price"
     },
     {
@@ -1196,11 +1568,11 @@
       "coverage": "no_bookmaker_price"
     },
     {
-      "home": "Auxerre",
-      "away": "Marseille",
+      "home": "Toulouse",
+      "away": "Rennes",
       "league": "Ligue 1",
       "league_code": "fra.1",
-      "kickoff_unix": 1795960800.0,
+      "kickoff_unix": 1795968900.0,
       "phase": "scheduled",
       "data_sources": [
         "FotMob"
@@ -1211,8 +1583,8 @@
       "observed_shots_on_counts": false,
       "boxscore_stats_source": "",
       "indicative_bookmaker_quotes": [],
-      "tipsaudit_source_url": "https://tipsaudit.com/match/20340/auxerre-vs-marseille-2026-11-29",
-      "tipsaudit_id": "20340",
+      "tipsaudit_source_url": "https://tipsaudit.com/match/20377/toulouse-vs-rennes-2026-11-29",
+      "tipsaudit_id": "20377",
       "source_confirmed": "NEXUS or ESPN",
       "coverage": "no_bookmaker_price"
     },
@@ -1234,27 +1606,6 @@
       "indicative_bookmaker_quotes": [],
       "tipsaudit_source_url": null,
       "tipsaudit_id": null,
-      "source_confirmed": "NEXUS or ESPN",
-      "coverage": "no_bookmaker_price"
-    },
-    {
-      "home": "Lyon",
-      "away": "Monaco",
-      "league": "Ligue 1",
-      "league_code": "fra.1",
-      "kickoff_unix": 1795981500.0,
-      "phase": "scheduled",
-      "data_sources": [
-        "FotMob"
-      ],
-      "verified_quotes": 0,
-      "observed_corner_counts": false,
-      "observed_card_counts": false,
-      "observed_shots_on_counts": false,
-      "boxscore_stats_source": "",
-      "indicative_bookmaker_quotes": [],
-      "tipsaudit_source_url": "https://tipsaudit.com/match/20402/lyon-vs-monaco-2026-11-29",
-      "tipsaudit_id": "20402",
       "source_confirmed": "NEXUS or ESPN",
       "coverage": "no_bookmaker_price"
     },
@@ -1322,32 +1673,45 @@
       "coverage": "no_bookmaker_price"
     },
     {
-      "home": "Boca Juniors",
-      "away": "Gimnasia La Plata",
-      "league": "Liga Profesional Argentina",
-      "league_code": "arg.1",
-      "kickoff_unix": 1795995000.0,
-      "phase": "scheduled",
-      "data_sources": [
-        "ESPN"
-      ],
+      "home": "Guadalajara Chivas",
+      "away": "CF Pachuca",
+      "kickoff_unix": 1796000820.0,
+      "league": "Liga MX",
+      "league_code": "mex.1",
+      "phase": "unknown",
       "verified_quotes": 0,
-      "observed_corner_counts": false,
-      "observed_card_counts": false,
-      "observed_shots_on_counts": false,
-      "boxscore_stats_source": "",
       "indicative_bookmaker_quotes": [],
-      "tipsaudit_source_url": null,
-      "tipsaudit_id": null,
-      "source_confirmed": "NEXUS or ESPN",
+      "tipsaudit_source_url": "https://tipsaudit.com/match/20825/guadalajara-chivas-vs-cf-pachuca-2026-11-30",
+      "tipsaudit_id": "20825",
+      "source_confirmed": "TipsAudit schedule only",
+      "data_sources": [
+        "TipsAudit"
+      ],
       "coverage": "no_bookmaker_price"
     },
     {
-      "home": "Portland Timbers",
-      "away": "FC Dallas",
-      "league": "Major League Soccer Playoff",
-      "league_code": "usa.1",
-      "kickoff_unix": 1795923900.0,
+      "home": "Cruz Azul",
+      "away": "Leon",
+      "kickoff_unix": 1796007600.0,
+      "league": "Liga MX",
+      "league_code": "mex.1",
+      "phase": "unknown",
+      "verified_quotes": 0,
+      "indicative_bookmaker_quotes": [],
+      "tipsaudit_source_url": "https://tipsaudit.com/match/20824/cruz-azul-vs-leon-2026-11-30",
+      "tipsaudit_id": "20824",
+      "source_confirmed": "TipsAudit schedule only",
+      "data_sources": [
+        "TipsAudit"
+      ],
+      "coverage": "no_bookmaker_price"
+    },
+    {
+      "home": "Feyenoord",
+      "away": "Ajax",
+      "league": "Eredivisie",
+      "league_code": "ned.1",
+      "kickoff_unix": 1795959000.0,
       "phase": "scheduled",
       "data_sources": [
         "FotMob"
@@ -1358,8 +1722,8 @@
       "observed_shots_on_counts": false,
       "boxscore_stats_source": "",
       "indicative_bookmaker_quotes": [],
-      "tipsaudit_source_url": null,
-      "tipsaudit_id": null,
+      "tipsaudit_source_url": "https://tipsaudit.com/match/20323/feyenoord-vs-ajax-2026-11-29",
+      "tipsaudit_id": "20323",
       "source_confirmed": "NEXUS or ESPN",
       "coverage": "no_bookmaker_price"
     },

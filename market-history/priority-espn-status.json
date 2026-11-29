@@ -1,15 +1,21 @@
 {
   "schema": 1,
-  "checked_at": "2026-11-29T03:44:53.747969+00:00",
+  "checked_at": "2026-11-29T12:43:52.989285+00:00",
   "boards_requested": 10,
   "boards_ok": 10,
-  "priority_fixtures_seen": 20,
-  "created_games": 8,
-  "new_quotes": 3,
-  "summary_checks": 1,
-  "summary_with_prices": 1,
+  "priority_fixtures_seen": 36,
+  "created_games": 0,
+  "new_quotes": 9,
+  "summary_checks": 3,
+  "summary_with_prices": 3,
   "errors": [],
   "missing_quote_fixtures": [
+    {
+      "fixture": "TSG Hoffenheim x FC Augsburg",
+      "league": "ger.1",
+      "kickoff": 1795969800,
+      "reason": "no_verified_public_1x2"
+    },
     {
       "fixture": "Feyenoord Rotterdam x Ajax Amsterdam",
       "league": "ned.1",
@@ -17,15 +23,9 @@
       "reason": "no_verified_public_1x2"
     },
     {
-      "fixture": "Deportivo x Barcelona",
-      "league": "esp.1",
-      "kickoff": 1795965300,
-      "reason": "no_verified_public_1x2"
-    },
-    {
-      "fixture": "TSG Hoffenheim x FC Augsburg",
-      "league": "ger.1",
-      "kickoff": 1795969800,
+      "fixture": "AS Roma x Monza",
+      "league": "ita.1",
+      "kickoff": 1795971600,
       "reason": "no_verified_public_1x2"
     },
     {
@@ -47,14 +47,8 @@
       "reason": "no_verified_public_1x2"
     },
     {
-      "fixture": "Guadalajara x Pachuca",
-      "league": "mex.1",
-      "kickoff": 1796000820,
-      "reason": "no_verified_public_1x2"
-    },
-    {
-      "fixture": "Boca Juniors x Gimnasia La Plata",
-      "league": "arg.1",
+      "fixture": "Independiente Medellín x Once Caldas",
+      "league": "col.1",
       "kickoff": 1795995000,
       "reason": "no_verified_public_1x2"
     }
