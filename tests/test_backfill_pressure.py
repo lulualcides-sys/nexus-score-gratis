@@ -60,5 +60,12 @@ class ReservedSlots(unittest.TestCase):
         self.assertEqual(len(fb.pick_choices(goals, set(), 42)), 42)
 
 
+    def test_partial_curves_first_within_reserve(self):
+        gaps = [((0, 1, -i), 'd', 'e%d' % i) for i in range(30)] + [((2, 1, 0), 'd', 'partial')]
+        keys = set(k for _, _, k in gaps)
+        picked = fb.pick_choices(gaps, keys, 5, partial_keys={'partial'})
+        self.assertIn('partial', [k for _, _, k in picked])
+
+
 if __name__ == '__main__':
     unittest.main()
