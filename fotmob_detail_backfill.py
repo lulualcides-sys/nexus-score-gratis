@@ -20,6 +20,16 @@ STATUS = HISTORY/'details_backfill_status.json'
 TRIED = HISTORY/'details_backfill_attempts.json'
 MAX_SECONDS = 85
 
+PRESSURE_SLOTS = 14  # vagas reservadas por execução para completar curvas pós-jogo
+
+def pick_choices(choices, gap_keys, limit):
+    """Ordem por prioridade, mas com vagas garantidas para curvas incompletas."""
+    ordered=sorted(choices,key=lambda t:t[0])
+    reserved=[c for c in ordered if c[2] in gap_keys][:PRESSURE_SLOTS]
+    taken={c[2] for c in reserved}
+    rest=[c for c in ordered if c[2] not in taken][:max(0,limit-len(reserved))]
+    return sorted(reserved+rest,key=lambda t:t[0])
+
 FULL_CURVE = 85  # FotMob publica 1 ponto/minuto (90 no jogo encerrado)
 
 def pressure_gap(row):
@@ -55,6 +65,7 @@ def run():
     attempts=read(TRIED).get('matches') or {}
     current=NOW.timestamp()
     choices=[]
+    gap_keys=set()
     for d,doc in docs.items():
         for key,row in (doc.get('matches') or {}).items():
             if not re.fullmatch(r'fotmob-\d{1,14}',key):continue
@@ -71,16 +82,16 @@ def run():
             lineup_count=len(row.get('lineups') or {})
             points=len((row.get('thermometer') or {}).get('points') or [])
             gap=pressure_gap(row)
+            if gap:gap_keys.add(key)
             if n>=7 and incidents>=3 and lineup_count>=2 and not missing_goals and row.get('match_stars') and not gap:continue
             priority=(0 if missing_goals else 1 if gap or (points and (n<5 or incidents<3)) else 2 if n<3 else 3,
                       0 if f.get('phase')=='live' else 1,
                       -int(f.get('start_timestamp') or 0))
             choices.append((priority,d,key))
-    choices.sort(key=lambda t:t[0])
-    choices=choices[:LIMIT]
+    choices=pick_choices(choices,gap_keys,LIMIT)
     info={'updated_at':NOW.isoformat(),'days':days,'eligible':len(choices),
           'requests':0,'scout_fields_added':0,'matches_with_stats':0,'events_added':0,
-          'lineups_added':0,'pressure_points_added':0,'missing_goal_priority':sum(p[0][0]==0 for p in choices),
+          'lineups_added':0,'pressure_points_added':0,'missing_goal_priority':sum(p[0][0]==0 for p in choices),'pressure_gap_selected':sum(p[2] in gap_keys for p in choices),
           'errors':[]}
     begun=time.monotonic()
     def read_match(day,key):

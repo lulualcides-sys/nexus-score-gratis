@@ -46,5 +46,19 @@ class PressureBackfill(unittest.TestCase):
         self.assertEqual(r['momentum_diagnostic']['state'], 'not_provided')
 
 
+
+class ReservedSlots(unittest.TestCase):
+    def test_pressure_gaps_get_reserved_slots(self):
+        goals = [((0, 1, -i), 'd', 'g%d' % i) for i in range(60)]
+        gaps = [((1, 1, -i), 'd', 'p%d' % i) for i in range(30)]
+        picked = fb.pick_choices(goals + gaps, set(k for _, _, k in gaps), 42)
+        self.assertEqual(len(picked), 42)
+        self.assertGreaterEqual(sum(k.startswith('p') for _, _, k in picked), fb.PRESSURE_SLOTS)
+
+    def test_unused_reserve_goes_back_to_others(self):
+        goals = [((0, 1, -i), 'd', 'g%d' % i) for i in range(60)]
+        self.assertEqual(len(fb.pick_choices(goals, set(), 42)), 42)
+
+
 if __name__ == '__main__':
     unittest.main()
