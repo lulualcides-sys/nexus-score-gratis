@@ -47,6 +47,41 @@ class PressureBackfill(unittest.TestCase):
 
 
 
+class RetryWindow(unittest.TestCase):
+    KICK = 1_795_969_800
+
+    def finished(self, points):
+        r = row([(m, 1) for m in range(1, points + 1)])
+        r['fixture']['start_timestamp'] = self.KICK
+        return r
+
+    def test_partial_curve_tried_during_match_is_retried_now(self):
+        # Tentativa feita aos ~60' (jogo ainda ao vivo): não esperar 12 h.
+        r = self.finished(59)
+        self.assertEqual(fb.retry_wait_hours(r, self.KICK + 3600, False), 0)
+
+    def test_partial_curve_tried_after_match_waits_short(self):
+        r = self.finished(59)
+        self.assertEqual(fb.retry_wait_hours(r, self.KICK + 4 * 3600, False), 3)
+
+    def test_complete_curve_keeps_long_window(self):
+        r = self.finished(90)
+        self.assertEqual(fb.retry_wait_hours(r, self.KICK + 3600, False), fb.RETRY_HOURS)
+
+    def test_source_without_momentum_keeps_long_window(self):
+        r = self.finished(0)
+        r['momentum_diagnostic'] = {'state': 'not_provided'}
+        self.assertEqual(fb.retry_wait_hours(r, self.KICK + 3600, False), fb.RETRY_HOURS)
+
+    def test_missing_goals_rule_preserved(self):
+        self.assertEqual(fb.retry_wait_hours(self.finished(90), self.KICK, True), 3)
+
+    def test_without_kickoff_uses_short_window(self):
+        r = self.finished(59)
+        del r['fixture']['start_timestamp']
+        self.assertEqual(fb.retry_wait_hours(r, self.KICK, False), 3)
+
+
 class ReservedSlots(unittest.TestCase):
     def test_pressure_gaps_get_reserved_slots(self):
         goals = [((0, 1, -i), 'd', 'g%d' % i) for i in range(60)]

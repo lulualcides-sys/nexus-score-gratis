@@ -51,6 +51,21 @@ def fill_pressure(row, packet):
                                 'checked_at':NOW.isoformat()}
     return len(merged)-len(old)
 
+MATCH_SECONDS = 2*3600  # tentativa antes disso = feita com o jogo ainda em andamento
+
+def retry_wait_hours(row, last_attempt, missing_goals):
+    """Intervalo até reconsultar. Curva pós-jogo incompleta não espera 12 h:
+    se a última tentativa foi durante o jogo, a curva final ainda não existia."""
+    if pressure_gap(row):
+        kickoff=safe_ts((row.get('fixture') or {}).get('start_timestamp'))
+        if kickoff and last_attempt<kickoff+MATCH_SECONDS:return 0
+        return 3
+    return 3 if missing_goals else RETRY_HOURS
+
+def safe_ts(value):
+    try:return float(value) if value is not None and not isinstance(value,bool) else 0
+    except (TypeError,ValueError):return 0
+
 def updated_stats(existing, verified):
     target={side:{**(existing.get(side) or {})} for side in ('home','away')}
     gained=0
@@ -79,7 +94,7 @@ def run():
             goals=sum(1 for e in row.get('events') or [] if e.get('type')=='goal')
             score=re.fullmatch(r'(\d+)\s*[-–:]\s*(\d+)',str(f.get('score') or ''))
             missing_goals=bool(score) and int(score[1])+int(score[2])>goals
-            if current-last<(3 if missing_goals else RETRY_HOURS)*3600:continue
+            if current-last<retry_wait_hours(row,last,missing_goals)*3600:continue
             s=row.get('stats') or {}
             n=len(s.get('home') or {})+len(s.get('away') or {})
             incidents=len(row.get('events') or [])

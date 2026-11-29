@@ -425,7 +425,27 @@ def merge(old,new):
         if isinstance(p,dict) and safe_int(p.get('minute')):observed[int(p['minute'])]=p
     return [observed[k] for k in sorted(observed)]
 
-def scout_priority(game,old):
+def league_coverage(fixtures):
+    """Cobertura de momentum por liga observada no próprio dia (sem chute).
+
+    'covered': a fonte publicou momentum em ao menos um jogo da liga.
+    'uncovered': a fonte negou (momentum=false) em 2+ jogos e nunca publicou.
+    Medido em 29/11/2026: a negativa do FotMob é estável por jogo/liga.
+    """
+    seen={}
+    for row in (fixtures or {}).values():
+        if not isinstance(row,dict):continue
+        league=str((row.get('fixture') or {}).get('league') or '')
+        state=(row.get('momentum_diagnostic') or {}).get('state')
+        if not league or state not in ('observed','not_provided'):continue
+        item=seen.setdefault(league,{'observed':0,'not_provided':0})
+        item[state]+=1
+    return {lg:('covered' if c['observed'] else 'uncovered' if c['not_provided']>=2 else None)
+            for lg,c in seen.items()}
+
+LEAGUE_RANK={'covered':0,None:1,'uncovered':2}
+
+def scout_priority(game,old,coverage=None):
     """Preferir scouts realmente observados sem inventar pressao ou ignorar jogos novos.
 
     Jogos que nunca foram consultados tem prioridade inicial. Fontes com scouts
@@ -449,7 +469,10 @@ def scout_priority(game,old):
     elif measured or snapshots:group=2
     elif diagnosis=='not_provided':group=4
     else:group=3
-    return (group,last,-minute)
+    # Na primeira consulta, ligas com momentum comprovado vêm antes; só reordena.
+    league=str(game.get('league') or (old.get('fixture') or {}).get('league') or '')
+    rank=LEAGUE_RANK.get((coverage or {}).get(league),1) if group==1 else 1
+    return (group,rank,last,-minute)
 
 def choose_scout_games(live,fixtures,limit):
     """Reservar vagas para rechecagem de jogos sem dados mesmo sob alta demanda.
@@ -457,8 +480,9 @@ def choose_scout_games(live,fixtures,limit):
     Nao muda nem inventa scouts: escolhe apenas quais detalhes consultar.
     """
     if limit<=0:return []
+    coverage=league_coverage(fixtures)
     def priority(game):
-        return scout_priority(game,fixtures.get(game['id']) or {})
+        return scout_priority(game,fixtures.get(game['id']) or {},coverage)
     ordered=sorted(live,key=priority)
     if len(ordered)<=limit:return ordered
     without=[g for g in ordered if priority(g)[0]==4]
@@ -514,7 +538,7 @@ def run():
     status['live_detail_selected']=len(chosen)
     status['missing_momentum_rechecks_planned']=sum(
         scout_priority(g,fixtures.get(g['id']) or {})[0]==4 for g in chosen)
-    status['coverage_policy']='Priorizar scouts observados e partidas novas; reservar até 1/6 das consultas para verificar novamente fontes sem momentum. Sem interpolar pressão.'
+    status['coverage_policy']='Priorizar scouts observados e partidas novas (ligas com momentum comprovado no dia primeiro); reservar até 1/6 das consultas para verificar novamente fontes sem momentum. Sem interpolar pressão.'
     for match in details_to_check:
         if time.monotonic()>DEADLINE:break
         if not match['id'].startswith('fotmob-'):continue

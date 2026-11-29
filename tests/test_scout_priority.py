@@ -44,6 +44,28 @@ class ScoutPriorityTests(unittest.TestCase):
     matches.append({'id':'fotmob-new','minute':40})
     chosen=choose_scout_games(matches,fixtures,12)
     self.assertIn('fotmob-new',{g['id'] for g in chosen})
+ def test_first_look_prefers_league_with_observed_momentum(self):
+    # Liga com momentum comprovado no dia vem antes de liga onde a fonte só negou.
+    fixtures={
+      'fotmob-a1':{'fixture':{'league':'Covered'},'momentum_diagnostic':{'state':'observed'}},
+      'fotmob-b1':{'fixture':{'league':'Uncovered'},'momentum_diagnostic':{'state':'not_provided'}},
+      'fotmob-b2':{'fixture':{'league':'Uncovered'},'momentum_diagnostic':{'state':'not_provided'}},
+      'fotmob-new-b':{'fixture':{'league':'Uncovered'}},
+      'fotmob-new-a':{'fixture':{'league':'Covered'}},
+      'fotmob-new-x':{'fixture':{'league':'Unknown'}}}
+    games=[{'id':i,'minute':30} for i in ('fotmob-new-b','fotmob-new-x','fotmob-new-a')]
+    chosen=[g['id'] for g in choose_scout_games(games,fixtures,1)]
+    self.assertEqual(chosen,['fotmob-new-a'])
+    chosen=[g['id'] for g in choose_scout_games(games,fixtures,2)]
+    self.assertEqual(chosen,['fotmob-new-a','fotmob-new-x'])
+ def test_uncovered_league_new_game_still_first_looked(self):
+    # Prior de liga só reordena primeira consulta; não exclui o jogo (scouts dele importam).
+    fixtures={'fotmob-b1':{'fixture':{'league':'U'},'momentum_diagnostic':{'state':'not_provided'}},
+              'fotmob-b2':{'fixture':{'league':'U'},'momentum_diagnostic':{'state':'not_provided'}},
+              'fotmob-new':{'fixture':{'league':'U'}}}
+    measured={**self.old(),'stats':{'home':{'shots_on':2}},'momentum_diagnostic':{'state':'observed'}}
+    self.assertLess(scout_priority({'id':'fotmob-new','minute':20},fixtures['fotmob-new'],{'U':'uncovered'})[0],
+                    scout_priority(self.game(),measured)[0])
  def test_empty_and_no_mutation(self):
     games=[{'id':'fotmob-a','minute':53}]
     self.assertEqual(choose_scout_games(games,{},0),[])
