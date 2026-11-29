@@ -2,9 +2,9 @@
 
 **CONFIDENCIAL:** este painel inclui dados financeiros. Mantenha o repositório GitHub privado.
 
-Atualizado pelo GitHub Actions. Último status da coleta: **2026-11-29T18:53:59.656512+00:00**.
+Atualizado pelo GitHub Actions. Último status da coleta: **2026-11-29T18:55:39.328008+00:00**.
 
-Fontes da última execução: **FotMob**. Jogos ao vivo encontrados: **18**.
+Fontes da última execução: **FotMob**. Jogos ao vivo encontrados: **16**.
 
 **Importante:** odds 1X2 reais podem ser salvas por outro módulo; sinais EV+ só existem quando há modelo com dados anteriores ao jogo. P/L da Bolsa é histórico independente, não resultado dos sinais.
 
@@ -123,7 +123,7 @@ Fontes da última execução: **FotMob**. Jogos ao vivo encontrados: **18**.
 | 2026-11-29 | AJ Auxerre × Marseille | 0-2 | 0 | Chutes no alvo: 4.0×5.0 |
 | 2026-11-29 | SC Freiburg × RB Leipzig | 2-2 | 0 | Chutes no alvo: 3.0×6.0; Match Odds 1X2: Casa 2,50, Empate 3,50, Fora 2,45 |
 | 2026-11-29 | TSG Hoffenheim × FC Augsburg | 0-4 | 0 | Chutes no alvo: 4.0×8.0 |
-| 2026-11-29 | Borussia Dortmund × Bayer Leverkusen | 1-0 | 0 | Chutes no alvo: 1.0×0.0; Match Odds 1X2: Casa 2,05, Empate 3,80, Fora 3,05 |
+| 2026-11-29 | Borussia Dortmund × Bayer Leverkusen | 1-0 | 0 | Chutes no alvo: 1.0×1.0; Match Odds 1X2: Casa 2,05, Empate 3,80, Fora 3,05 |
 | 2026-11-29 | AS Roma × Monza | 4-0 | 0 | Chutes no alvo: 8.0×3.0 |
 | 2026-11-29 | Sassuolo × Napoli | 0-0 | 0 | Chutes no alvo: 1.0×8.0 |
 | 2026-11-29 | Como × Juventus | 0-0 | 0 | Match Odds 1X2: Casa 1,87, Empate 3,40, Fora 3,90 |
@@ -139,7 +139,7 @@ Fontes da última execução: **FotMob**. Jogos ao vivo encontrados: **18**.
 | 2026-11-29 | Železničar Pančevo × OFK Beograd | 2-0 | 0 | Chutes no alvo: 5.0×1.0, Chutes para fora: 5.0×1.0, Escanteios: 4.0×2.0, Grandes chances: 1.0×0.0 |
 | 2026-11-29 | Novi Pazar × FK Crvena Zvezda | 0-3 | 0 | Chutes no alvo: 1.0×7.0, Chutes para fora: 3.0×10.0, Escanteios: 4.0×4.0, Grandes chances: 1.0×2.0 |
 | 2026-11-29 | Virton × FCV Dender EH | 0-2 | 90 | Chutes no alvo: 4.0×4.0, Chutes para fora: 1.0×9.0, Escanteios: 5.0×4.0, Grandes chances: 0.0×2.0 |
-| 2026-11-29 | Sporting Hasselt × FC Liège | 2-0 | 38 | Chutes no alvo: 4.0×0.0, Chutes para fora: 0.0×3.0, Escanteios: 1.0×1.0, Grandes chances: 3.0×0.0 |
+| 2026-11-29 | Sporting Hasselt × FC Liège | 3-0 | 39 | Chutes no alvo: 4.0×0.0, Chutes para fora: 0.0×3.0, Escanteios: 1.0×1.0, Grandes chances: 3.0×0.0 |
 
 ## P/L real por mercado — Bolsa de Aposta
 
@@ -168,21 +168,21 @@ Ainda sem snapshot de operacoes importadas. Nenhum resultado inferido.
 
 ## Análise descritiva de alertas — janela de 10 minutos
 
-**Observações:** 11943 | **Jogos distintos:** 3757 | **Resultados verificáveis:** 6540 | **Com gol:** 2548 | **Sem gol:** 3992 | **Taxa observada:** 39.0%.
-**Evolução da amostra:** 52 datas com coletas | 125 pendentes | 2267 indeterminados | 3011 incompletos.
+**Observações:** 11947 | **Jogos distintos:** 3758 | **Resultados verificáveis:** 6546 | **Com gol:** 2554 | **Sem gol:** 3992 | **Taxa observada:** 39.0%.
+**Evolução da amostra:** 52 datas com coletas | 122 pendentes | 2267 indeterminados | 3012 incompletos.
 Taxa descritiva de observações; sinais dentro da mesma partida podem ser correlacionados. Sem odds de entrada e resultados individuais, não calcular lucro real em unidades.
 
 ### Tipo de sinal
 
 | Grupo | Observações | Verificáveis | Gol | Sem gol | Taxa |
 |---|---:|---:|---:|---:|---:|
-| 🥶 jogo_frio | 2267 | 1511 | 607 | 904 | 40.2% |
-| ⚡ pressao_ofensiva_18 | 1844 | 1220 | 456 | 764 | 37.4% |
+| 🥶 jogo_frio | 2269 | 1511 | 607 | 904 | 40.2% |
+| ⚡ pressao_ofensiva_18 | 1845 | 1222 | 458 | 764 | 37.5% |
 | 🎯 chutes_no_alvo_5 | 2077 | 960 | 360 | 600 | 37.5% |
-| 🟥 expulsao_confirmada | 1761 | 781 | 266 | 515 | 34.1% |
-| 🚩 escanteios_6 | 1503 | 675 | 282 | 393 | 41.8% |
-| 💣 grandes_chances_3 | 1228 | 632 | 274 | 358 | 43.4% |
-| 🔥 pressao_forte_10min | 629 | 403 | 157 | 246 | 39.0% |
+| 🟥 expulsao_confirmada | 1761 | 782 | 267 | 515 | 34.1% |
+| 🚩 escanteios_6 | 1503 | 676 | 283 | 393 | 41.9% |
+| 💣 grandes_chances_3 | 1228 | 634 | 276 | 358 | 43.5% |
+| 🔥 pressao_forte_10min | 630 | 403 | 157 | 246 | 39.0% |
 | 🧨 pressao_total_5_10min | 344 | 216 | 88 | 128 | 40.7% |
 | ⏱️ tensao_tardia_70 | 189 | 79 | 32 | 47 | 40.5% |
 | 🚨 alerta_cruzado_gol | 101 | 63 | 26 | 37 | 41.3% |
@@ -231,9 +231,9 @@ Taxa descritiva de observações; sinais dentro da mesma partida podem ser corre
 | Bundesliga | 268 | 154 | 59 | 95 | 38.3% |
 | Série A | 247 | 146 | 51 | 95 | 34.9% |
 | Ligue 1 | 208 | 143 | 60 | 83 | 42.0% |
-| LaLiga2 | 253 | 140 | 58 | 82 | 41.4% |
+| LaLiga2 | 254 | 140 | 58 | 82 | 41.4% |
 | Conference League | 208 | 138 | 54 | 84 | 39.1% |
-| LaLiga | 208 | 131 | 48 | 83 | 36.6% |
+| LaLiga | 209 | 131 | 48 | 83 | 36.6% |
 | Champions League | 227 | 130 | 81 | 49 | 62.3% |
 | League One | 227 | 125 | 42 | 83 | 33.6% |
 | Primera A | 225 | 125 | 41 | 84 | 32.8% |
@@ -243,9 +243,9 @@ Taxa descritiva de observações; sinais dentro da mesma partida podem ser corre
 | Ekstraklasa | 192 | 113 | 54 | 59 | 47.8% |
 | Eliteserien | 182 | 112 | 36 | 76 | 32.1% |
 | Championship | 196 | 111 | 43 | 68 | 38.7% |
+| Belgian Pro League | 192 | 111 | 65 | 46 | 58.6% |
 | Europa League | 190 | 111 | 36 | 75 | 32.4% |
 | Allsvenskan | 169 | 111 | 33 | 78 | 29.7% |
-| Liga MX | 225 | 109 | 43 | 66 | 39.4% |
 
 ### Faixa de minuto
 
@@ -253,36 +253,40 @@ Taxa descritiva de observações; sinais dentro da mesma partida podem ser corre
 |---|---:|---:|---:|---:|---:|
 | 1–15′ | 304 | 219 | 75 | 144 | 34.2% |
 | 16–30′ | 752 | 555 | 190 | 365 | 34.2% |
-| 31–45′ | 2509 | 1884 | 792 | 1092 | 42.0% |
-| 46–60′ | 1560 | 1080 | 426 | 654 | 39.4% |
-| 61–75′ | 2498 | 1754 | 667 | 1087 | 38.0% |
-| 76–90′ | 3154 | 1038 | 394 | 644 | 38.0% |
+| 31–45′ | 2511 | 1886 | 794 | 1092 | 42.1% |
+| 46–60′ | 1560 | 1083 | 429 | 654 | 39.6% |
+| 61–75′ | 2500 | 1754 | 667 | 1087 | 38.0% |
+| 76–90′ | 3154 | 1039 | 395 | 644 | 38.0% |
 | 91+′ | 1166 | 10 | 4 | 6 | 40.0% |
 
 
 ## Alertas automáticos do NEXUS Original 5.29 — execução na nuvem
 
-**Registros:** 11943 | **Jogos monitorados:** 1280 | **Ao vivo:** 24 | **Termômetros recentes:** 9.
+**Registros:** 11947 | **Jogos monitorados:** 1280 | **Ao vivo:** 22 | **Termômetros recentes:** 9.
 
 Regra proveniente do motor 5.29; scouts acumulados são fotografias, não o minuto real de um lance. Nenhuma odd ao vivo ou EV+ é deduzida de pressão. Registro com PC desligado: GitHub Actions.
 
 | Momento UTC | Partida | Equipe | Regra / origem | Gol 5min | Gol 10min | Gol 15min | EV+ |
 |---|---|---|---|---|---|---|---|
-| 2026-11-29T18:54:32.860440+00:00 | Sporting Hasselt × FC Liège | Sporting Hasselt (38') | ⚡ pressao_ofensiva_18 · pressão observada | pendente | pendente | pendente | indisponível |
-| 2026-11-29T18:54:32.860440+00:00 | Sporting Hasselt × FC Liège | Sporting Hasselt (38') | 💣 grandes_chances_3 · scout acumulado | pendente | pendente | pendente | indisponível |
+| 2026-11-29T18:56:09.093825+00:00 | Union St.Gilloise × Gent | Union St.Gilloise (38') | 🔥 pressao_forte_10min · pressão observada | pendente | pendente | pendente | indisponível |
+| 2026-11-29T18:56:09.093825+00:00 | Union St.Gilloise × Gent | Union St.Gilloise (38') | ⚡ pressao_ofensiva_18 · pressão observada | pendente | pendente | pendente | indisponível |
+| 2026-11-29T18:56:09.093825+00:00 | Celta Vigo × Villarreal | Villarreal (66') | 🥶 jogo_frio · pressão observada | pendente | pendente | pendente | indisponível |
+| 2026-11-29T18:56:09.093825+00:00 | Cádiz × Córdoba | Córdoba (65') | 🥶 jogo_frio · pressão observada | pendente | pendente | pendente | indisponível |
+| 2026-11-29T18:54:32.860440+00:00 | Sporting Hasselt × FC Liège | Sporting Hasselt (38') | ⚡ pressao_ofensiva_18 · pressão observada | gol_confirmado | gol_confirmado | gol_confirmado | indisponível |
+| 2026-11-29T18:54:32.860440+00:00 | Sporting Hasselt × FC Liège | Sporting Hasselt (38') | 💣 grandes_chances_3 · scout acumulado | gol_confirmado | gol_confirmado | gol_confirmado | indisponível |
 | 2026-11-29T18:54:32.860440+00:00 | Viking × Vålerenga | Viking (39') | ⚡ pressao_ofensiva_18 · pressão observada | pendente | pendente | pendente | indisponível |
 | 2026-11-29T18:54:32.860440+00:00 | Viking × Vålerenga | Viking (39') | 🚩 escanteios_6 · scout acumulado | pendente | pendente | pendente | indisponível |
 | 2026-11-29T18:54:32.860440+00:00 | Roma × Monza | Roma (93') | 💣 grandes_chances_3 · scout acumulado | pendente | pendente | pendente | indisponível |
-| 2026-11-29T18:54:32.860440+00:00 | Spartak Trnava × Trenčín | Spartak Trnava (96') | 🎯 chutes_no_alvo_5 · scout acumulado | pendente | pendente | pendente | indisponível |
-| 2026-11-29T18:54:32.860440+00:00 | Standard Liège × Club Brugge | Club Brugge (46') | ⚡ pressao_ofensiva_18 · pressão observada | pendente | pendente | pendente | indisponível |
-| 2026-11-29T18:54:32.860440+00:00 | Standard Liège × Club Brugge | Club Brugge (46') | 🚩 escanteios_6 · scout acumulado | pendente | pendente | pendente | indisponível |
-| 2026-11-29T18:54:32.860440+00:00 | Standard Liège × Club Brugge | Club Brugge (46') | 💣 grandes_chances_3 · scout acumulado | pendente | pendente | pendente | indisponível |
+| 2026-11-29T18:54:32.860440+00:00 | Spartak Trnava × Trenčín | Spartak Trnava (96') | 🎯 chutes_no_alvo_5 · scout acumulado | janela_incompleta | janela_incompleta | janela_incompleta | indisponível |
+| 2026-11-29T18:54:32.860440+00:00 | Standard Liège × Club Brugge | Club Brugge (46') | ⚡ pressao_ofensiva_18 · pressão observada | gol_confirmado | gol_confirmado | gol_confirmado | indisponível |
+| 2026-11-29T18:54:32.860440+00:00 | Standard Liège × Club Brugge | Club Brugge (46') | 🚩 escanteios_6 · scout acumulado | gol_confirmado | gol_confirmado | gol_confirmado | indisponível |
+| 2026-11-29T18:54:32.860440+00:00 | Standard Liège × Club Brugge | Club Brugge (46') | 💣 grandes_chances_3 · scout acumulado | gol_confirmado | gol_confirmado | gol_confirmado | indisponível |
 | 2026-11-29T18:54:32.860440+00:00 | Rapid București × Botoșani | Rapid București (45') | 🎯 chutes_no_alvo_5 · scout acumulado | pendente | pendente | pendente | indisponível |
 | 2026-11-29T18:54:32.860440+00:00 | Rapid București × Botoșani | Rapid București (45') | 💣 grandes_chances_3 · scout acumulado | pendente | pendente | pendente | indisponível |
 | 2026-11-29T18:54:32.860440+00:00 | Celta Vigo × Villarreal | Villarreal (64') | ⚡ pressao_ofensiva_18 · pressão observada | pendente | pendente | pendente | indisponível |
 | 2026-11-29T18:54:32.860440+00:00 | Cádiz × Córdoba | Córdoba (63') | 🎯 chutes_no_alvo_5 · scout acumulado | pendente | pendente | pendente | indisponível |
 | 2026-11-29T18:54:32.860440+00:00 | Cádiz × Córdoba | Cádiz (63') | 💣 grandes_chances_3 · scout acumulado | pendente | pendente | pendente | indisponível |
-| 2026-11-29T18:54:32.860440+00:00 | Real Avilés CF × CD Mirandés | CD Mirandés (77') | 🟥 expulsao_confirmada · evento confirmado | pendente | pendente | pendente | indisponível |
+| 2026-11-29T18:54:32.860440+00:00 | Real Avilés CF × CD Mirandés | CD Mirandés (77') | 🟥 expulsao_confirmada · evento confirmado | gol_confirmado | gol_confirmado | gol_confirmado | indisponível |
 | 2026-11-29T18:54:32.860440+00:00 | Gil Vicente × Estoril | Estoril (45') | ⚡ pressao_ofensiva_18 · pressão observada | pendente | pendente | pendente | indisponível |
 | 2026-11-29T18:54:32.860440+00:00 | Aris Thessaloniki × Olympiacos | Olympiacos (85') | 🔥 pressao_forte_10min · pressão observada | pendente | pendente | pendente | indisponível |
 | 2026-11-29T18:54:32.860440+00:00 | Aris Thessaloniki × Olympiacos | Olympiacos (85') | ⚡ pressao_ofensiva_18 · pressão observada | pendente | pendente | pendente | indisponível |
@@ -364,15 +368,11 @@ Regra proveniente do motor 5.29; scouts acumulados são fotografias, não o minu
 | 2026-11-28T18:56:19.933243+00:00 | Ipswich Town × Aston Villa | Aston Villa (67') | 🎯 chutes_no_alvo_5 · scout acumulado | sem_gol_confirmado | sem_gol_confirmado | sem_gol_confirmado | indisponível |
 | 2026-11-28T18:56:19.933243+00:00 | VfB Stuttgart × Eintracht Frankfurt | Eintracht Frankfurt (65') | 🎯 chutes_no_alvo_5 · scout acumulado | sem_gol_confirmado | sem_gol_confirmado | sem_gol_confirmado | indisponível |
 | 2026-11-28T18:56:19.933243+00:00 | Al Ahli × Al Taawoun | Al Ahli (65') | 🎯 chutes_no_alvo_5 · scout acumulado | indeterminado | indeterminado | indeterminado | indisponível |
-| 2026-11-28T18:56:19.933243+00:00 | Al Ahli × Al-Taawoun | Al Ahli (65') | 🥶 jogo_frio · pressão observada | indeterminado | indeterminado | indeterminado | indisponível |
-| 2026-11-28T18:56:19.933243+00:00 | Al Ahli × Al-Taawoun | Al Ahli (65') | 🎯 chutes_no_alvo_5 · scout acumulado | indeterminado | indeterminado | indeterminado | indisponível |
-| 2026-11-28T18:56:19.933243+00:00 | Al Ahli × Al-Taawoun | Al Ahli (65') | 🚩 escanteios_6 · scout acumulado | indeterminado | indeterminado | indeterminado | indisponível |
-| 2026-11-28T18:56:19.933243+00:00 | PSV Eindhoven × Go Ahead Eagles | PSV Eindhoven (53') | ⚡ pressao_ofensiva_18 · pressão observada | indeterminado | indeterminado | indeterminado | indisponível |
 
 ## Odds verificadas e EV+ experimental
 
 Jogos com odds registradas nos ultimos dias: **222**.
-Novas cotacoes capturadas na ultima execucao: **3**.
+Novas cotacoes capturadas na ultima execucao: **0**.
 Sinais pendentes: **0**. Sinais liquidados: **0**. Acertos entre liquidados: **0**.
 Um EV+ estimado nao garante lucro; sem odds e probabilidade validas nenhum sinal e fabricado.
 
