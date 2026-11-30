@@ -1,37 +1,25 @@
 {
   "schema": 1,
-  "checked_at": "2026-11-30T02:43:21.050562+00:00",
+  "checked_at": "2026-11-30T12:27:26.420321+00:00",
   "boards_requested": 10,
   "boards_ok": 10,
-  "priority_fixtures_seen": 11,
-  "created_games": 0,
-  "new_quotes": 0,
-  "summary_checks": 0,
-  "summary_with_prices": 0,
+  "priority_fixtures_seen": 7,
+  "created_games": 2,
+  "new_quotes": 9,
+  "summary_checks": 3,
+  "summary_with_prices": 3,
   "errors": [],
   "missing_quote_fixtures": [
     {
-      "fixture": "Lecce x Atalanta",
-      "league": "ita.1",
-      "kickoff": 1796059800,
+      "fixture": "Atlético Bucaramanga x Deportivo Cali",
+      "league": "col.1",
+      "kickoff": 1796167200,
       "reason": "no_verified_public_1x2"
     },
     {
-      "fixture": "Cagliari x AC Milan",
-      "league": "ita.1",
-      "kickoff": 1796067900,
-      "reason": "no_verified_public_1x2"
-    },
-    {
-      "fixture": "Espanyol x Getafe",
-      "league": "esp.1",
-      "kickoff": 1796068800,
-      "reason": "no_verified_public_1x2"
-    },
-    {
-      "fixture": "Feyenoord Rotterdam x Ajax Amsterdam",
-      "league": "ned.1",
-      "kickoff": 1795959000,
+      "fixture": "América de Cali x Millonarios",
+      "league": "col.1",
+      "kickoff": 1796175000,
       "reason": "no_verified_public_1x2"
     }
   ],
