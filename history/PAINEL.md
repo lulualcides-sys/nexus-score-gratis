@@ -2,9 +2,9 @@
 
 **CONFIDENCIAL:** este painel inclui dados financeiros. Mantenha o repositório GitHub privado.
 
-Atualizado pelo GitHub Actions. Último status da coleta: **2026-11-29T23:05:40.663088+00:00**.
+Atualizado pelo GitHub Actions. Último status da coleta: **2026-11-30T00:10:42.563089+00:00**.
 
-Fontes da última execução: **FotMob**. Jogos ao vivo encontrados: **9**.
+Fontes da última execução: **FotMob**. Jogos ao vivo encontrados: **13**.
 
 **Importante:** odds 1X2 reais podem ser salvas por outro módulo; sinais EV+ só existem quando há modelo com dados anteriores ao jogo. P/L da Bolsa é histórico independente, não resultado dos sinais.
 
@@ -99,14 +99,14 @@ Fontes da última execução: **FotMob**. Jogos ao vivo encontrados: **9**.
 | 2026-11-30 | Spain U17 × Uzbekistan U17 | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2026-11-30 | Chile U17 × Morocco U17 | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2026-11-29 | Rosario Central × Barracas Central | 2-2 | 0 | Chutes no alvo: 3.0×6.0; Match Odds 1X2: Casa 1,48, Empate 4,10, Fora 7,50 |
-| 2026-11-29 | Boca Juniors × Gimnasia La Plata | 0-0 | 0 | Match Odds 1X2: Casa 1,43, Empate 4,50, Fora 7,50 |
-| 2026-11-29 | Atlético-MG × Vasco da Gama | 0-1 | 0 | Chutes no alvo: 1.0×1.0; Match Odds 1X2: Casa 2,45, Empate 3,45, Fora 2,80 |
-| 2026-11-29 | Mirassol × Athletico-PR | 3-0 | 0 | Chutes no alvo: 5.0×4.0; Match Odds 1X2: Casa 1,95, Empate 3,40, Fora 4,10 |
-| 2026-11-29 | Internacional × Red Bull Bragantino | 1-0 | 0 | Chutes no alvo: 2.0×3.0; Match Odds 1X2: Casa 1,95, Empate 3,65, Fora 3,65 |
+| 2026-11-29 | Boca Juniors × Gimnasia La Plata | 0-0 | 0 | Chutes no alvo: 0.0×1.0; Match Odds 1X2: Casa 1,43, Empate 4,50, Fora 7,50 |
+| 2026-11-29 | Atlético-MG × Vasco da Gama | 0-1 | 0 | Chutes no alvo: 7.0×1.0; Match Odds 1X2: Casa 2,45, Empate 3,45, Fora 2,80 |
+| 2026-11-29 | Mirassol × Athletico-PR | 3-0 | 0 | Chutes no alvo: 5.0×5.0; Match Odds 1X2: Casa 1,95, Empate 3,40, Fora 4,10 |
+| 2026-11-29 | Internacional × Red Bull Bragantino | 1-0 | 0 | Chutes no alvo: 3.0×3.0; Match Odds 1X2: Casa 1,95, Empate 3,65, Fora 3,65 |
 | 2026-11-29 | Vitória × Santos | 2-3 | 0 | Chutes no alvo: 6.0×5.0; Match Odds 1X2: Casa 2,90, Empate 3,55, Fora 2,30 |
 | 2026-11-29 | Coritiba × Flamengo | 2-2 | 0 | Chutes no alvo: 7.0×7.0; Match Odds 1X2: Casa 4,70, Empate 4,20, Fora 1,65 |
 | 2026-11-29 | Corinthians × Grêmio | 3-1 | 0 | Chutes no alvo: 4.0×2.0; Match Odds 1X2: Casa 1,62, Empate 3,95, Fora 5,25 |
-| 2026-11-29 | Independiente Medellín × Once Caldas | 0-0 | 0 | Match Odds 1X2: Casa 2,20, Empate 3,00, Fora 3,25 |
+| 2026-11-29 | Independiente Medellín × Once Caldas | 0-0 | 0 | Chutes no alvo: 0.0×2.0; Match Odds 1X2: Casa 2,20, Empate 3,00, Fora 3,25 |
 | 2026-11-29 | Arsenal × Manchester City | 2-2 | 0 | Chutes no alvo: 5.0×5.0; Match Odds 1X2: Casa 2,00, Empate 3,75, Fora 3,55 |
 | 2026-11-29 | Sunderland × Tottenham Hotspur | 0-2 | 0 | Chutes no alvo: 1.0×4.0; Match Odds 1X2: Casa 4,10, Empate 3,50, Fora 1,91 |
 | 2026-11-29 | Fulham × AFC Bournemouth | 1-2 | 0 | Chutes no alvo: 3.0×6.0; Match Odds 1X2: Casa 2,85, Empate 3,40, Fora 2,50 |
@@ -131,10 +131,10 @@ Fontes da última execução: **FotMob**. Jogos ao vivo encontrados: **9**.
 | 2026-11-29 | FC Volendam × FC Eindhoven | 0-0 | 0 | Chutes no alvo: 0.0×0.0 |
 | 2026-11-29 | Roda JC Kerkrade × De Graafschap | 1-2 | 0 | Chutes no alvo: 4.0×7.0 |
 | 2026-11-29 | Universidad Católica × Huachipato | 2-1 | 0 | Chutes no alvo: 7.0×3.0, Chutes para fora: 8.0×6.0, Escanteios: 6.0×3.0, Grandes chances: 1.0×1.0; Match Odds 1X2: Casa 1,42, Empate 4,80, F |
-| 2026-11-29 | Unión La Calera × Universidad de Concepción | 0-0 | 0 | Match Odds 1X2: Casa 1,80, Empate 3,55, Fora 4,10 |
-| 2026-11-29 | Everton CD × O'Higgins | 0-0 | 0 | Match Odds 1X2: Casa 1,83, Empate 3,65, Fora 3,90 |
-| 2026-11-29 | Audax Italiano × Palestino | 0-0 | 0 | Match Odds 1X2: Casa 2,30, Empate 3,35, Fora 2,90 |
-| 2026-11-29 | Ñublense × Cobresal | 0-0 | 0 | Match Odds 1X2: Casa 1,69, Empate 4,00, Fora 4,30 |
+| 2026-11-29 | Unión La Calera × Universidad de Concepción | 1-0 | 0 | Chutes no alvo: 2.0×2.0, Chutes para fora: 1.0×3.0, Escanteios: 4.0×1.0, Grandes chances: 0.0×0.0; Match Odds 1X2: Casa 1,80, Empate 3,55, F |
+| 2026-11-29 | Everton CD × O'Higgins | 0-1 | 0 | Chutes no alvo: 1.0×0.0, Chutes para fora: 4.0×2.0, Escanteios: 1.0×2.0, Grandes chances: 0.0×0.0; Match Odds 1X2: Casa 1,83, Empate 3,65, F |
+| 2026-11-29 | Audax Italiano × Palestino | 2-0 | 0 | Chutes no alvo: 3.0×0.0, Chutes para fora: 0.0×2.0, Escanteios: 1.0×0.0, Grandes chances: 0.0×0.0; Match Odds 1X2: Casa 2,30, Empate 3,35, F |
+| 2026-11-29 | Ñublense × Cobresal | 1-0 | 0 | Chutes no alvo: 2.0×0.0, Chutes para fora: 3.0×5.0, Escanteios: 4.0×0.0, Grandes chances: 1.0×0.0; Match Odds 1X2: Casa 1,69, Empate 4,00, F |
 | 2026-11-29 | Deportes Concepción × Universidad de Chile | 1-5 | 0 | Chutes no alvo: 4.0×7.0, Chutes para fora: 7.0×7.0, Escanteios: 12.0×3.0, Grandes chances: 1.0×5.0; Match Odds 1X2: Casa 3,95, Empate 3,60,  |
 | 2026-11-29 | Železničar Pančevo × OFK Beograd | 2-0 | 0 | Chutes no alvo: 5.0×1.0, Chutes para fora: 5.0×1.0, Escanteios: 4.0×2.0, Grandes chances: 1.0×0.0 |
 | 2026-11-29 | Novi Pazar × FK Crvena Zvezda | 0-3 | 0 | Chutes no alvo: 1.0×7.0, Chutes para fora: 3.0×10.0, Escanteios: 4.0×4.0, Grandes chances: 1.0×2.0 |
@@ -168,20 +168,20 @@ Ainda sem snapshot de operacoes importadas. Nenhum resultado inferido.
 
 ## Análise descritiva de alertas — janela de 10 minutos
 
-**Observações:** 12024 | **Jogos distintos:** 3784 | **Resultados verificáveis:** 6611 | **Com gol:** 2598 | **Sem gol:** 4013 | **Taxa observada:** 39.3%.
-**Evolução da amostra:** 52 datas com coletas | 112 pendentes | 2268 indeterminados | 3033 incompletos.
+**Observações:** 12034 | **Jogos distintos:** 3791 | **Resultados verificáveis:** 6620 | **Com gol:** 2599 | **Sem gol:** 4021 | **Taxa observada:** 39.3%.
+**Evolução da amostra:** 52 datas com coletas | 112 pendentes | 2267 indeterminados | 3035 incompletos.
 Taxa descritiva de observações; sinais dentro da mesma partida podem ser correlacionados. Sem odds de entrada e resultados individuais, não calcular lucro real em unidades.
 
 ### Tipo de sinal
 
 | Grupo | Observações | Verificáveis | Gol | Sem gol | Taxa |
 |---|---:|---:|---:|---:|---:|
-| 🥶 jogo_frio | 2282 | 1522 | 613 | 909 | 40.3% |
-| ⚡ pressao_ofensiva_18 | 1860 | 1241 | 470 | 771 | 37.9% |
-| 🎯 chutes_no_alvo_5 | 2092 | 969 | 368 | 601 | 38.0% |
-| 🟥 expulsao_confirmada | 1771 | 788 | 271 | 517 | 34.4% |
-| 🚩 escanteios_6 | 1509 | 682 | 288 | 394 | 42.2% |
-| 💣 grandes_chances_3 | 1235 | 639 | 278 | 361 | 43.5% |
+| 🥶 jogo_frio | 2283 | 1524 | 613 | 911 | 40.2% |
+| ⚡ pressao_ofensiva_18 | 1860 | 1242 | 470 | 772 | 37.8% |
+| 🎯 chutes_no_alvo_5 | 2096 | 972 | 369 | 603 | 38.0% |
+| 🟥 expulsao_confirmada | 1773 | 790 | 271 | 519 | 34.3% |
+| 🚩 escanteios_6 | 1510 | 683 | 288 | 395 | 42.2% |
+| 💣 grandes_chances_3 | 1237 | 639 | 278 | 361 | 43.5% |
 | 🔥 pressao_forte_10min | 638 | 410 | 163 | 247 | 39.8% |
 | 🧨 pressao_total_5_10min | 346 | 218 | 89 | 129 | 40.8% |
 | ⏱️ tensao_tardia_70 | 190 | 79 | 32 | 47 | 40.5% |
@@ -229,20 +229,20 @@ Taxa descritiva de observações; sinais dentro da mesma partida podem ser corre
 | Super League | 310 | 166 | 59 | 107 | 35.5% |
 | Serie B | 241 | 166 | 60 | 106 | 36.1% |
 | Bundesliga | 270 | 158 | 62 | 96 | 39.2% |
-| Série A | 262 | 152 | 57 | 95 | 37.5% |
+| Série A | 265 | 158 | 57 | 101 | 36.1% |
 | LaLiga2 | 256 | 145 | 62 | 83 | 42.8% |
 | Ligue 1 | 209 | 143 | 60 | 83 | 42.0% |
 | LaLiga | 215 | 139 | 49 | 90 | 35.3% |
 | Conference League | 208 | 138 | 54 | 84 | 39.1% |
 | Champions League | 227 | 130 | 81 | 49 | 62.3% |
 | League One | 227 | 125 | 42 | 83 | 33.6% |
-| Primera A | 225 | 125 | 41 | 84 | 32.8% |
+| Primera A | 226 | 125 | 41 | 84 | 32.8% |
 | 2. Bundesliga | 188 | 119 | 43 | 76 | 36.1% |
 | Eredivisie | 212 | 118 | 59 | 59 | 50.0% |
 | Super Lig | 170 | 117 | 47 | 70 | 40.2% |
 | Ekstraklasa | 198 | 114 | 54 | 60 | 47.4% |
 | Eliteserien | 184 | 114 | 38 | 76 | 33.3% |
-| Primera División | 210 | 111 | 44 | 67 | 39.6% |
+| Primera División | 212 | 112 | 45 | 67 | 40.2% |
 | Championship | 196 | 111 | 43 | 68 | 38.7% |
 | Belgian Pro League | 195 | 111 | 65 | 46 | 58.6% |
 | Europa League | 190 | 111 | 36 | 75 | 32.4% |
@@ -253,31 +253,41 @@ Taxa descritiva de observações; sinais dentro da mesma partida podem ser corre
 |---|---:|---:|---:|---:|---:|
 | 1–15′ | 304 | 219 | 75 | 144 | 34.2% |
 | 16–30′ | 761 | 565 | 191 | 374 | 33.8% |
-| 31–45′ | 2526 | 1908 | 812 | 1096 | 42.6% |
-| 46–60′ | 1577 | 1094 | 439 | 655 | 40.1% |
-| 61–75′ | 2519 | 1776 | 682 | 1094 | 38.4% |
-| 76–90′ | 3162 | 1039 | 395 | 644 | 38.0% |
+| 31–45′ | 2530 | 1909 | 812 | 1097 | 42.5% |
+| 46–60′ | 1578 | 1095 | 440 | 655 | 40.2% |
+| 61–75′ | 2519 | 1782 | 682 | 1100 | 38.3% |
+| 76–90′ | 3167 | 1040 | 395 | 645 | 38.0% |
 | 91+′ | 1175 | 10 | 4 | 6 | 40.0% |
 
 
 ## Alertas automáticos do NEXUS Original 5.29 — execução na nuvem
 
-**Registros:** 12024 | **Jogos monitorados:** 1280 | **Ao vivo:** 16 | **Termômetros recentes:** 5.
+**Registros:** 12034 | **Jogos monitorados:** 1280 | **Ao vivo:** 19 | **Termômetros recentes:** 3.
 
 Regra proveniente do motor 5.29; scouts acumulados são fotografias, não o minuto real de um lance. Nenhuma odd ao vivo ou EV+ é deduzida de pressão. Registro com PC desligado: GitHub Actions.
 
 | Momento UTC | Partida | Equipe | Regra / origem | Gol 5min | Gol 10min | Gol 15min | EV+ |
 |---|---|---|---|---|---|---|---|
-| 2026-11-29T23:06:09.612389+00:00 | Mirassol × Athletico-PR | Mirassol (75') | 🎯 chutes_no_alvo_5 · scout acumulado | pendente | pendente | pendente | indisponível |
-| 2026-11-29T23:06:09.612389+00:00 | Corinthians × Grêmio | Grêmio (67') | 🟥 expulsao_confirmada · evento confirmado | pendente | pendente | pendente | indisponível |
-| 2026-11-29T23:06:09.612389+00:00 | Bolívar × Always Ready | Always Ready (93') | 🎯 chutes_no_alvo_5 · scout acumulado | pendente | pendente | pendente | indisponível |
-| 2026-11-29T23:06:09.612389+00:00 | Bolívar × Always Ready | Always Ready (93') | 💣 grandes_chances_3 · scout acumulado | pendente | pendente | pendente | indisponível |
-| 2026-11-29T23:06:09.612389+00:00 | Corinthians × Grêmio | Corinthians (68') | ⚡ pressao_ofensiva_18 · pressão observada | pendente | pendente | pendente | indisponível |
-| 2026-11-29T23:06:09.612389+00:00 | Corinthians × Grêmio | Grêmio (68') | 🟥 expulsao_confirmada · evento confirmado | pendente | pendente | pendente | indisponível |
-| 2026-11-29T23:06:09.612389+00:00 | Mirassol × Athletico Paranaense | Mirassol (76') | 🎯 chutes_no_alvo_5 · scout acumulado | pendente | pendente | pendente | indisponível |
-| 2026-11-29T23:06:09.612389+00:00 | Atlético-MG × Vasco da Gama | Vasco da Gama (36') | 🥶 jogo_frio · pressão observada | pendente | pendente | pendente | indisponível |
-| 2026-11-29T23:06:09.612389+00:00 | Internacional × RB Bragantino | Internacional (71') | 🥶 jogo_frio · pressão observada | pendente | pendente | pendente | indisponível |
-| 2026-11-29T23:06:09.612389+00:00 | Internacional × RB Bragantino | RB Bragantino (71') | 🚩 escanteios_6 · scout acumulado | pendente | pendente | pendente | indisponível |
+| 2026-11-30T00:11:14.036737+00:00 | Atlético-MG × Vasco da Gama | Atlético-MG (79') | 🎯 chutes_no_alvo_5 · scout acumulado | pendente | pendente | pendente | indisponível |
+| 2026-11-30T00:11:14.036737+00:00 | Audax Italiano × Palestino | Palestino (39') | 🟥 expulsao_confirmada · evento confirmado | pendente | pendente | pendente | indisponível |
+| 2026-11-30T00:11:14.036737+00:00 | Ñublense × Cobresal | Ñublense (39') | 🟥 expulsao_confirmada · evento confirmado | pendente | pendente | pendente | indisponível |
+| 2026-11-30T00:11:14.036737+00:00 | Libertad × 2 de Mayo | Libertad (48') | 💣 grandes_chances_3 · scout acumulado | pendente | pendente | pendente | indisponível |
+| 2026-11-30T00:11:14.036737+00:00 | Deportivo Táchira × Carabobo FC | Carabobo FC (78') | 🎯 chutes_no_alvo_5 · scout acumulado | pendente | pendente | pendente | indisponível |
+| 2026-11-30T00:11:14.036737+00:00 | Independiente Medellín × Once Caldas | Once Caldas (41') | 🥶 jogo_frio · pressão observada | pendente | pendente | pendente | indisponível |
+| 2026-11-30T00:11:14.036737+00:00 | Atlético-MG × Vasco da Gama | Atlético-MG (80') | 🎯 chutes_no_alvo_5 · scout acumulado | pendente | pendente | pendente | indisponível |
+| 2026-11-30T00:11:14.036737+00:00 | Atlético-MG × Vasco da Gama | Atlético-MG (80') | 🚩 escanteios_6 · scout acumulado | pendente | pendente | pendente | indisponível |
+| 2026-11-30T00:11:14.036737+00:00 | Atlético-MG × Vasco da Gama | Atlético-MG (80') | 💣 grandes_chances_3 · scout acumulado | pendente | pendente | pendente | indisponível |
+| 2026-11-30T00:11:14.036737+00:00 | Argentina (W) × Germany (W) | Germany (W) (45') | 🎯 chutes_no_alvo_5 · scout acumulado | pendente | pendente | pendente | indisponível |
+| 2026-11-29T23:06:09.612389+00:00 | Mirassol × Athletico-PR | Mirassol (75') | 🎯 chutes_no_alvo_5 · scout acumulado | sem_gol_confirmado | sem_gol_confirmado | sem_gol_confirmado | indisponível |
+| 2026-11-29T23:06:09.612389+00:00 | Corinthians × Grêmio | Grêmio (67') | 🟥 expulsao_confirmada · evento confirmado | sem_gol_confirmado | sem_gol_confirmado | sem_gol_confirmado | indisponível |
+| 2026-11-29T23:06:09.612389+00:00 | Bolívar × Always Ready | Always Ready (93') | 🎯 chutes_no_alvo_5 · scout acumulado | janela_incompleta | janela_incompleta | janela_incompleta | indisponível |
+| 2026-11-29T23:06:09.612389+00:00 | Bolívar × Always Ready | Always Ready (93') | 💣 grandes_chances_3 · scout acumulado | janela_incompleta | janela_incompleta | janela_incompleta | indisponível |
+| 2026-11-29T23:06:09.612389+00:00 | Corinthians × Grêmio | Corinthians (68') | ⚡ pressao_ofensiva_18 · pressão observada | sem_gol_confirmado | sem_gol_confirmado | sem_gol_confirmado | indisponível |
+| 2026-11-29T23:06:09.612389+00:00 | Corinthians × Grêmio | Grêmio (68') | 🟥 expulsao_confirmada · evento confirmado | sem_gol_confirmado | sem_gol_confirmado | sem_gol_confirmado | indisponível |
+| 2026-11-29T23:06:09.612389+00:00 | Mirassol × Athletico Paranaense | Mirassol (76') | 🎯 chutes_no_alvo_5 · scout acumulado | sem_gol_confirmado | sem_gol_confirmado | janela_incompleta | indisponível |
+| 2026-11-29T23:06:09.612389+00:00 | Atlético-MG × Vasco da Gama | Vasco da Gama (36') | 🥶 jogo_frio · pressão observada | sem_gol_confirmado | sem_gol_confirmado | sem_gol_confirmado | indisponível |
+| 2026-11-29T23:06:09.612389+00:00 | Internacional × RB Bragantino | Internacional (71') | 🥶 jogo_frio · pressão observada | sem_gol_confirmado | sem_gol_confirmado | sem_gol_confirmado | indisponível |
+| 2026-11-29T23:06:09.612389+00:00 | Internacional × RB Bragantino | RB Bragantino (71') | 🚩 escanteios_6 · scout acumulado | sem_gol_confirmado | sem_gol_confirmado | sem_gol_confirmado | indisponível |
 | 2026-11-29T20:57:01.985335+00:00 | USM Alger × AS Réal Bamako | USM Alger (96') | 🚩 escanteios_6 · scout acumulado | janela_incompleta | janela_incompleta | janela_incompleta | indisponível |
 | 2026-11-29T20:57:01.985335+00:00 | Rosario Central × Barracas Central | Rosario Central (45') | 🥶 jogo_frio · pressão observada | indeterminado | indeterminado | indeterminado | indisponível |
 | 2026-11-29T20:57:01.985335+00:00 | Sport Huancayo × Universitario de Deportes | Sport Huancayo (45') | 🟥 expulsao_confirmada · evento confirmado | sem_gol_confirmado | sem_gol_confirmado | sem_gol_confirmado | indisponível |
@@ -358,16 +368,6 @@ Regra proveniente do motor 5.29; scouts acumulados são fotografias, não o minu
 | 2026-11-29T18:54:32.860440+00:00 | Standard Liège × Club Brugge | Club Brugge (46') | ⚡ pressao_ofensiva_18 · pressão observada | gol_confirmado | gol_confirmado | gol_confirmado | indisponível |
 | 2026-11-29T18:54:32.860440+00:00 | Standard Liège × Club Brugge | Club Brugge (46') | 🚩 escanteios_6 · scout acumulado | gol_confirmado | gol_confirmado | gol_confirmado | indisponível |
 | 2026-11-29T18:54:32.860440+00:00 | Standard Liège × Club Brugge | Club Brugge (46') | 💣 grandes_chances_3 · scout acumulado | gol_confirmado | gol_confirmado | gol_confirmado | indisponível |
-| 2026-11-29T18:54:32.860440+00:00 | Rapid București × Botoșani | Rapid București (45') | 🎯 chutes_no_alvo_5 · scout acumulado | sem_gol_confirmado | sem_gol_confirmado | sem_gol_confirmado | indisponível |
-| 2026-11-29T18:54:32.860440+00:00 | Rapid București × Botoșani | Rapid București (45') | 💣 grandes_chances_3 · scout acumulado | sem_gol_confirmado | sem_gol_confirmado | sem_gol_confirmado | indisponível |
-| 2026-11-29T18:54:32.860440+00:00 | Celta Vigo × Villarreal | Villarreal (64') | ⚡ pressao_ofensiva_18 · pressão observada | sem_gol_confirmado | sem_gol_confirmado | sem_gol_confirmado | indisponível |
-| 2026-11-29T18:54:32.860440+00:00 | Cádiz × Córdoba | Córdoba (63') | 🎯 chutes_no_alvo_5 · scout acumulado | gol_confirmado | gol_confirmado | gol_confirmado | indisponível |
-| 2026-11-29T18:54:32.860440+00:00 | Cádiz × Córdoba | Cádiz (63') | 💣 grandes_chances_3 · scout acumulado | gol_confirmado | gol_confirmado | gol_confirmado | indisponível |
-| 2026-11-29T18:54:32.860440+00:00 | Real Avilés CF × CD Mirandés | CD Mirandés (77') | 🟥 expulsao_confirmada · evento confirmado | gol_confirmado | gol_confirmado | gol_confirmado | indisponível |
-| 2026-11-29T18:54:32.860440+00:00 | Gil Vicente × Estoril | Estoril (45') | ⚡ pressao_ofensiva_18 · pressão observada | indeterminado | gol_confirmado | gol_confirmado | indisponível |
-| 2026-11-29T18:54:32.860440+00:00 | Aris Thessaloniki × Olympiacos | Olympiacos (85') | 🔥 pressao_forte_10min · pressão observada | sem_gol_confirmado | janela_incompleta | janela_incompleta | indisponível |
-| 2026-11-29T18:54:32.860440+00:00 | Aris Thessaloniki × Olympiacos | Olympiacos (85') | ⚡ pressao_ofensiva_18 · pressão observada | sem_gol_confirmado | janela_incompleta | janela_incompleta | indisponível |
-| 2026-11-29T18:54:32.860440+00:00 | Aris Thessaloniki × Olympiacos | Olympiacos (85') | ⏱️ tensao_tardia_70 · pressão observada | sem_gol_confirmado | janela_incompleta | janela_incompleta | indisponível |
 
 ## Odds verificadas e EV+ experimental
 
