@@ -1,34 +1,34 @@
 {
   "schema": 1,
-  "checked_at": "2026-11-29T21:00:22.755916+00:00",
+  "checked_at": "2026-11-30T02:43:24.572774+00:00",
   "horizon_hours": 48,
-  "important_games": 14,
-  "verified_bookmaker_games": 8,
+  "important_games": 4,
+  "verified_bookmaker_games": 3,
   "indicative_only_games": 0,
-  "missing_bookmaker_price_games": 6,
+  "missing_bookmaker_price_games": 1,
   "games_with_corners_stats": 0,
   "games_with_yellow_cards_stats": 0,
   "games_with_shots_on_target_stats": 0,
   "tipsaudit": {
     "status": "checked",
     "matched": 1,
-    "indicative": 1,
-    "new_priority": 2
+    "indicative": 0,
+    "new_priority": 1
   },
   "pinnacle_guest": {
     "status": "checked",
-    "matched": 1,
-    "new_verified_game": 1,
-    "offers": 108,
+    "matched": 3,
+    "new_verified_game": 3,
+    "offers": 399,
     "market_families": {
-      "half_time": 3,
-      "first_half_team_goals": 4,
-      "first_half_handicap": 16,
-      "first_half_goals": 14,
-      "match_odds": 3,
-      "team_goals": 12,
-      "asian_handicap": 28,
-      "total_goals": 28
+      "match_odds": 18,
+      "team_goals": 48,
+      "asian_handicap": 102,
+      "total_goals": 114,
+      "half_time": 9,
+      "first_half_team_goals": 12,
+      "first_half_handicap": 48,
+      "first_half_goals": 48
     }
   },
   "official_corners_cards": {
@@ -41,198 +41,108 @@
   },
   "book_quality": {
     "status": "fresh",
-    "bookmaker_snapshot_at": "2026-11-29T17:57:16.664462+00:00",
-    "complete_market_lines": 151,
+    "bookmaker_snapshot_at": "2026-11-30T00:25:08.563658+00:00",
+    "complete_market_lines": 154,
     "incomplete_market_lines": 0,
-    "odds_eligible_for_quality": 308,
+    "odds_eligible_for_quality": 314,
     "invalid_quote_records": 0,
     "families": {
       "asian_handicap": {
         "games": 3,
-        "odds": 64,
-        "complete_lines": 32,
+        "odds": 66,
+        "complete_lines": 33,
         "incomplete_lines": 0,
-        "median_overround_pct": 3.15
+        "median_overround_pct": 3.53
       },
       "first_half_goals": {
         "games": 3,
-        "odds": 46,
-        "complete_lines": 23,
+        "odds": 48,
+        "complete_lines": 24,
         "incomplete_lines": 0,
-        "median_overround_pct": 4.99
+        "median_overround_pct": 5.04
       },
       "first_half_handicap": {
         "games": 3,
         "odds": 36,
         "complete_lines": 18,
         "incomplete_lines": 0,
-        "median_overround_pct": 3.58
+        "median_overround_pct": 4.04
       },
       "first_half_team_goals": {
         "games": 3,
         "odds": 12,
         "complete_lines": 6,
         "incomplete_lines": 0,
-        "median_overround_pct": 4.81
+        "median_overround_pct": 5.3
       },
       "half_time": {
         "games": 3,
         "odds": 9,
         "complete_lines": 3,
         "incomplete_lines": 0,
-        "median_overround_pct": 3.42
+        "median_overround_pct": 3.98
       },
       "match_odds": {
         "games": 3,
         "odds": 9,
         "complete_lines": 3,
         "incomplete_lines": 0,
-        "median_overround_pct": 2.5
+        "median_overround_pct": 3.35
       },
       "team_goals": {
         "games": 3,
         "odds": 38,
         "complete_lines": 19,
         "incomplete_lines": 0,
-        "median_overround_pct": 4.83
+        "median_overround_pct": 5.17
       },
       "total_goals": {
         "games": 3,
-        "odds": 94,
-        "complete_lines": 47,
+        "odds": 96,
+        "complete_lines": 48,
         "incomplete_lines": 0,
-        "median_overround_pct": 3.92
+        "median_overround_pct": 4.12
       }
     }
   },
   "price_movements": {
     "status": "fresh",
-    "selections_with_changes": 100,
-    "historical_snapshots": 14,
+    "selections_with_changes": 172,
+    "historical_snapshots": 17,
     "top_changes": [
       {
-        "home": "Lyon",
-        "away": "Monaco",
+        "home": "Espanyol",
+        "away": "Getafe",
+        "market_family": "asian_handicap",
+        "raw_market_key": "s;0;s;0.5",
+        "selection": "away",
+        "first_odds": 4.47,
+        "last_odds": 1.6579,
+        "implied_probability_change_pp": 37.946
+      },
+      {
+        "home": "Espanyol",
+        "away": "Getafe",
         "market_family": "match_odds",
         "raw_market_key": "s;0;m",
         "selection": "away",
-        "first_odds": 2.02,
-        "last_odds": 1.7812,
-        "implied_probability_change_pp": 6.637
+        "first_odds": 4.54,
+        "last_odds": 1.6711,
+        "implied_probability_change_pp": 37.814
       },
       {
-        "home": "Lyon",
-        "away": "Monaco",
-        "market_family": "asian_handicap",
-        "raw_market_key": "s;0;s;0.5",
-        "selection": "away",
-        "first_odds": 2.02,
-        "last_odds": 1.7812,
-        "implied_probability_change_pp": 6.637
-      },
-      {
-        "home": "Lyon",
-        "away": "Monaco",
+        "home": "Espanyol",
+        "away": "Getafe",
         "market_family": "asian_handicap",
         "raw_market_key": "s;0;s;0.5",
         "selection": "home",
-        "first_odds": 1.7407,
-        "last_odds": 1.9615,
-        "implied_probability_change_pp": -6.467
+        "first_odds": 1.2326,
+        "last_odds": 2.09,
+        "implied_probability_change_pp": -33.282
       }
     ]
   },
   "priority_fixtures": [
-    {
-      "home": "Corinthians",
-      "away": "Grêmio",
-      "league": "bra.1",
-      "league_code": "bra.1",
-      "kickoff_unix": 1795987800.0,
-      "phase": "scheduled",
-      "data_sources": [
-        "ESPN",
-        "FotMob"
-      ],
-      "verified_quotes": 6,
-      "observed_corner_counts": false,
-      "observed_card_counts": false,
-      "observed_shots_on_counts": false,
-      "boxscore_stats_source": "",
-      "indicative_bookmaker_quotes": [],
-      "fair_odds_modelled": null,
-      "tipsaudit_source_url": null,
-      "tipsaudit_id": null,
-      "source_confirmed": "NEXUS or ESPN",
-      "coverage": "verified_price"
-    },
-    {
-      "home": "Internacional",
-      "away": "Red Bull Bragantino",
-      "league": "bra.1",
-      "league_code": "bra.1",
-      "kickoff_unix": 1795987800.0,
-      "phase": "scheduled",
-      "data_sources": [
-        "ESPN"
-      ],
-      "verified_quotes": 10,
-      "observed_corner_counts": false,
-      "observed_card_counts": false,
-      "observed_shots_on_counts": false,
-      "boxscore_stats_source": "",
-      "indicative_bookmaker_quotes": [],
-      "fair_odds_modelled": null,
-      "tipsaudit_source_url": null,
-      "tipsaudit_id": null,
-      "source_confirmed": "NEXUS or ESPN",
-      "coverage": "verified_price"
-    },
-    {
-      "home": "Mirassol",
-      "away": "Athletico-PR",
-      "league": "bra.1",
-      "league_code": "bra.1",
-      "kickoff_unix": 1795987800.0,
-      "phase": "scheduled",
-      "data_sources": [
-        "ESPN"
-      ],
-      "verified_quotes": 10,
-      "observed_corner_counts": false,
-      "observed_card_counts": false,
-      "observed_shots_on_counts": false,
-      "boxscore_stats_source": "",
-      "indicative_bookmaker_quotes": [],
-      "fair_odds_modelled": null,
-      "tipsaudit_source_url": null,
-      "tipsaudit_id": null,
-      "source_confirmed": "NEXUS or ESPN",
-      "coverage": "verified_price"
-    },
-    {
-      "home": "Atlético-MG",
-      "away": "Vasco da Gama",
-      "league": "bra.1",
-      "league_code": "bra.1",
-      "kickoff_unix": 1795991400.0,
-      "phase": "scheduled",
-      "data_sources": [
-        "ESPN",
-        "FotMob"
-      ],
-      "verified_quotes": 6,
-      "observed_corner_counts": false,
-      "observed_card_counts": false,
-      "observed_shots_on_counts": false,
-      "boxscore_stats_source": "",
-      "indicative_bookmaker_quotes": [],
-      "fair_odds_modelled": null,
-      "tipsaudit_source_url": null,
-      "tipsaudit_id": null,
-      "source_confirmed": "NEXUS or ESPN",
-      "coverage": "verified_price"
-    },
     {
       "home": "Espanyol",
       "away": "Getafe",
@@ -244,29 +154,21 @@
         "ESPN",
         "Pinnacle guest"
       ],
-      "verified_quotes": 108,
+      "verified_quotes": 133,
       "observed_corner_counts": false,
       "observed_card_counts": false,
       "observed_shots_on_counts": false,
       "boxscore_stats_source": "",
-      "indicative_bookmaker_quotes": [
-        {
-          "selection": "home",
-          "price": 2.1,
-          "bookmaker": "1xBet",
-          "source": "TipsAudit",
-          "status": "indicative_unverified_timestamp"
-        }
-      ],
+      "indicative_bookmaker_quotes": [],
       "fair_odds_modelled": {
-        "home": 2.0,
-        "draw": 3.37,
-        "away": 4.89
+        "home": 2.02,
+        "draw": 3.35,
+        "away": 4.83
       },
       "tipsaudit_source_url": "https://tipsaudit.com/match/20715/espanyol-vs-getafe-2026-11-30",
       "tipsaudit_id": "20715",
       "source_confirmed": "NEXUS or ESPN",
-      "pinnacle_guest_quotes": 108,
+      "pinnacle_guest_quotes": 133,
       "coverage": "verified_price"
     },
     {
@@ -277,9 +179,10 @@
       "kickoff_unix": 1796059800.0,
       "phase": "scheduled",
       "data_sources": [
-        "ESPN"
+        "ESPN",
+        "Pinnacle guest"
       ],
-      "verified_quotes": 0,
+      "verified_quotes": 133,
       "observed_corner_counts": false,
       "observed_card_counts": false,
       "observed_shots_on_counts": false,
@@ -289,7 +192,8 @@
       "tipsaudit_source_url": null,
       "tipsaudit_id": null,
       "source_confirmed": "NEXUS or ESPN",
-      "coverage": "no_bookmaker_price"
+      "pinnacle_guest_quotes": 133,
+      "coverage": "verified_price"
     },
     {
       "home": "Cagliari",
@@ -299,9 +203,10 @@
       "kickoff_unix": 1796067900.0,
       "phase": "scheduled",
       "data_sources": [
-        "ESPN"
+        "ESPN",
+        "Pinnacle guest"
       ],
-      "verified_quotes": 0,
+      "verified_quotes": 133,
       "observed_corner_counts": false,
       "observed_card_counts": false,
       "observed_shots_on_counts": false,
@@ -311,73 +216,8 @@
       "tipsaudit_source_url": null,
       "tipsaudit_id": null,
       "source_confirmed": "NEXUS or ESPN",
-      "coverage": "no_bookmaker_price"
-    },
-    {
-      "home": "Chivas",
-      "away": "Pachuca",
-      "league": "Liga MX - Apertura - Quarter-finals",
-      "league_code": "mex.1",
-      "kickoff_unix": 1796000820.0,
-      "phase": "scheduled",
-      "data_sources": [
-        "FotMob"
-      ],
-      "verified_quotes": 0,
-      "observed_corner_counts": false,
-      "observed_card_counts": false,
-      "observed_shots_on_counts": false,
-      "boxscore_stats_source": "",
-      "indicative_bookmaker_quotes": [],
-      "fair_odds_modelled": null,
-      "tipsaudit_source_url": null,
-      "tipsaudit_id": null,
-      "source_confirmed": "NEXUS or ESPN",
-      "coverage": "no_bookmaker_price"
-    },
-    {
-      "home": "Guadalajara",
-      "away": "Pachuca",
-      "league": "Liga MX",
-      "league_code": "mex.1",
-      "kickoff_unix": 1796000820.0,
-      "phase": "scheduled",
-      "data_sources": [
-        "ESPN"
-      ],
-      "verified_quotes": 0,
-      "observed_corner_counts": false,
-      "observed_card_counts": false,
-      "observed_shots_on_counts": false,
-      "boxscore_stats_source": "",
-      "indicative_bookmaker_quotes": [],
-      "fair_odds_modelled": null,
-      "tipsaudit_source_url": null,
-      "tipsaudit_id": null,
-      "source_confirmed": "NEXUS or ESPN",
-      "coverage": "no_bookmaker_price"
-    },
-    {
-      "home": "Guadalajara Chivas",
-      "away": "CF Pachuca",
-      "kickoff_unix": 1796000820.0,
-      "league": "Liga MX",
-      "league_code": "mex.1",
-      "phase": "unknown",
-      "verified_quotes": 0,
-      "indicative_bookmaker_quotes": [],
-      "fair_odds_modelled": {
-        "home": 1.69,
-        "draw": 4.24,
-        "away": 5.77
-      },
-      "tipsaudit_source_url": "https://tipsaudit.com/match/20825/guadalajara-chivas-vs-cf-pachuca-2026-11-30",
-      "tipsaudit_id": "20825",
-      "source_confirmed": "TipsAudit schedule only",
-      "data_sources": [
-        "TipsAudit"
-      ],
-      "coverage": "no_bookmaker_price"
+      "pinnacle_guest_quotes": 133,
+      "coverage": "verified_price"
     },
     {
       "home": "Cruz Azul",
@@ -389,9 +229,9 @@
       "verified_quotes": 0,
       "indicative_bookmaker_quotes": [],
       "fair_odds_modelled": {
-        "home": 1.79,
-        "draw": 4.39,
-        "away": 4.66
+        "home": 1.89,
+        "draw": 4.07,
+        "away": 4.47
       },
       "tipsaudit_source_url": "https://tipsaudit.com/match/20824/cruz-azul-vs-leon-2026-11-30",
       "tipsaudit_id": "20824",
@@ -400,177 +240,9 @@
         "TipsAudit"
       ],
       "coverage": "no_bookmaker_price"
-    },
-    {
-      "home": "Boca Juniors",
-      "away": "Gimnasia La Plata",
-      "league": "Liga Profesional Argentina",
-      "league_code": "arg.1",
-      "kickoff_unix": 1795995000.0,
-      "phase": "scheduled",
-      "data_sources": [
-        "ESPN"
-      ],
-      "verified_quotes": 7,
-      "observed_corner_counts": false,
-      "observed_card_counts": false,
-      "observed_shots_on_counts": false,
-      "boxscore_stats_source": "",
-      "indicative_bookmaker_quotes": [],
-      "fair_odds_modelled": null,
-      "tipsaudit_source_url": null,
-      "tipsaudit_id": null,
-      "source_confirmed": "NEXUS or ESPN",
-      "coverage": "verified_price"
-    },
-    {
-      "home": "FC Porto",
-      "away": "Sporting CP",
-      "league": "Liga Portugal",
-      "league_code": "por.1",
-      "kickoff_unix": 1795984200.0,
-      "phase": "scheduled",
-      "data_sources": [
-        "FotMob"
-      ],
-      "verified_quotes": 14,
-      "observed_corner_counts": false,
-      "observed_card_counts": false,
-      "observed_shots_on_counts": false,
-      "boxscore_stats_source": "",
-      "indicative_bookmaker_quotes": [],
-      "fair_odds_modelled": null,
-      "tipsaudit_source_url": null,
-      "tipsaudit_id": null,
-      "source_confirmed": "NEXUS or ESPN",
-      "coverage": "verified_price"
-    },
-    {
-      "home": "Independiente Medellín",
-      "away": "Once Caldas",
-      "league": "col.1",
-      "league_code": "col.1",
-      "kickoff_unix": 1795995000.0,
-      "phase": "scheduled",
-      "data_sources": [
-        "ESPN",
-        "FotMob"
-      ],
-      "verified_quotes": 6,
-      "observed_corner_counts": false,
-      "observed_card_counts": false,
-      "observed_shots_on_counts": false,
-      "boxscore_stats_source": "",
-      "indicative_bookmaker_quotes": [],
-      "fair_odds_modelled": null,
-      "tipsaudit_source_url": null,
-      "tipsaudit_id": null,
-      "source_confirmed": "NEXUS or ESPN",
-      "coverage": "verified_price"
     }
   ],
   "top_missing": [
-    {
-      "home": "Lecce",
-      "away": "Atalanta",
-      "league": "Serie A Itália",
-      "league_code": "ita.1",
-      "kickoff_unix": 1796059800.0,
-      "phase": "scheduled",
-      "data_sources": [
-        "ESPN"
-      ],
-      "verified_quotes": 0,
-      "observed_corner_counts": false,
-      "observed_card_counts": false,
-      "observed_shots_on_counts": false,
-      "boxscore_stats_source": "",
-      "indicative_bookmaker_quotes": [],
-      "tipsaudit_source_url": null,
-      "tipsaudit_id": null,
-      "source_confirmed": "NEXUS or ESPN",
-      "coverage": "no_bookmaker_price"
-    },
-    {
-      "home": "Cagliari",
-      "away": "AC Milan",
-      "league": "Serie A Itália",
-      "league_code": "ita.1",
-      "kickoff_unix": 1796067900.0,
-      "phase": "scheduled",
-      "data_sources": [
-        "ESPN"
-      ],
-      "verified_quotes": 0,
-      "observed_corner_counts": false,
-      "observed_card_counts": false,
-      "observed_shots_on_counts": false,
-      "boxscore_stats_source": "",
-      "indicative_bookmaker_quotes": [],
-      "tipsaudit_source_url": null,
-      "tipsaudit_id": null,
-      "source_confirmed": "NEXUS or ESPN",
-      "coverage": "no_bookmaker_price"
-    },
-    {
-      "home": "Chivas",
-      "away": "Pachuca",
-      "league": "Liga MX - Apertura - Quarter-finals",
-      "league_code": "mex.1",
-      "kickoff_unix": 1796000820.0,
-      "phase": "scheduled",
-      "data_sources": [
-        "FotMob"
-      ],
-      "verified_quotes": 0,
-      "observed_corner_counts": false,
-      "observed_card_counts": false,
-      "observed_shots_on_counts": false,
-      "boxscore_stats_source": "",
-      "indicative_bookmaker_quotes": [],
-      "tipsaudit_source_url": null,
-      "tipsaudit_id": null,
-      "source_confirmed": "NEXUS or ESPN",
-      "coverage": "no_bookmaker_price"
-    },
-    {
-      "home": "Guadalajara",
-      "away": "Pachuca",
-      "league": "Liga MX",
-      "league_code": "mex.1",
-      "kickoff_unix": 1796000820.0,
-      "phase": "scheduled",
-      "data_sources": [
-        "ESPN"
-      ],
-      "verified_quotes": 0,
-      "observed_corner_counts": false,
-      "observed_card_counts": false,
-      "observed_shots_on_counts": false,
-      "boxscore_stats_source": "",
-      "indicative_bookmaker_quotes": [],
-      "tipsaudit_source_url": null,
-      "tipsaudit_id": null,
-      "source_confirmed": "NEXUS or ESPN",
-      "coverage": "no_bookmaker_price"
-    },
-    {
-      "home": "Guadalajara Chivas",
-      "away": "CF Pachuca",
-      "kickoff_unix": 1796000820.0,
-      "league": "Liga MX",
-      "league_code": "mex.1",
-      "phase": "unknown",
-      "verified_quotes": 0,
-      "indicative_bookmaker_quotes": [],
-      "tipsaudit_source_url": "https://tipsaudit.com/match/20825/guadalajara-chivas-vs-cf-pachuca-2026-11-30",
-      "tipsaudit_id": "20825",
-      "source_confirmed": "TipsAudit schedule only",
-      "data_sources": [
-        "TipsAudit"
-      ],
-      "coverage": "no_bookmaker_price"
-    },
     {
       "home": "Cruz Azul",
       "away": "Leon",
