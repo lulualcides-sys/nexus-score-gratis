@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "checked_at": "2026-11-30T12:27:26.420321+00:00",
+  "checked_at": "2026-12-01T03:00:58.971506+00:00",
   "boards_requested": 10,
   "boards_ok": 10,
-  "priority_fixtures_seen": 7,
-  "created_games": 2,
-  "new_quotes": 9,
-  "summary_checks": 3,
-  "summary_with_prices": 3,
+  "priority_fixtures_seen": 3,
+  "created_games": 1,
+  "new_quotes": 0,
+  "summary_checks": 0,
+  "summary_with_prices": 0,
   "errors": [],
   "missing_quote_fixtures": [
     {
@@ -17,9 +17,9 @@
       "reason": "no_verified_public_1x2"
     },
     {
-      "fixture": "América de Cali x Millonarios",
-      "league": "col.1",
-      "kickoff": 1796175000,
+      "fixture": "Toluca x Cruz Azul",
+      "league": "mex.1",
+      "kickoff": 1796263200,
       "reason": "no_verified_public_1x2"
     }
   ],

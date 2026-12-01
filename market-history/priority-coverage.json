@@ -1,19 +1,19 @@
 {
   "schema": 1,
-  "checked_at": "2026-11-30T12:27:34.527397+00:00",
+  "checked_at": "2026-12-01T03:01:03.686011+00:00",
   "horizon_hours": 48,
   "important_games": 10,
-  "verified_bookmaker_games": 5,
-  "indicative_only_games": 0,
-  "missing_bookmaker_price_games": 5,
+  "verified_bookmaker_games": 0,
+  "indicative_only_games": 2,
+  "missing_bookmaker_price_games": 8,
   "games_with_corners_stats": 0,
   "games_with_yellow_cards_stats": 0,
   "games_with_shots_on_target_stats": 0,
   "tipsaudit": {
     "status": "checked",
-    "matched": 1,
-    "indicative": 1,
-    "new_priority": 0
+    "matched": 0,
+    "indicative": 2,
+    "new_priority": 2
   },
   "pinnacle_guest": {
     "status": "stale",
@@ -38,94 +38,185 @@
   },
   "priority_fixtures": [
     {
-      "home": "Espanyol",
-      "away": "Getafe",
+      "home": "Real Sociedad",
+      "away": "Real Madrid",
+      "kickoff_unix": 1796234400.0,
       "league": "La Liga",
       "league_code": "esp.1",
-      "kickoff_unix": 1796068800.0,
-      "phase": "scheduled",
-      "data_sources": [
-        "ESPN",
-        "FotMob"
-      ],
-      "verified_quotes": 12,
-      "observed_corner_counts": false,
-      "observed_card_counts": false,
-      "observed_shots_on_counts": false,
-      "boxscore_stats_source": "",
+      "phase": "unknown",
+      "verified_quotes": 0,
       "indicative_bookmaker_quotes": [
         {
-          "selection": "draw",
-          "price": 3.33,
+          "selection": "away",
+          "price": 1.5,
+          "bookmaker": "Unibet (SE)",
+          "source": "TipsAudit",
+          "status": "indicative_unverified_timestamp"
+        }
+      ],
+      "fair_odds_modelled": {
+        "home": 6.66,
+        "draw": 5.71,
+        "away": 1.48
+      },
+      "tipsaudit_source_url": "https://tipsaudit.com/match/20986/real-sociedad-vs-real-madrid-2026-12-02",
+      "tipsaudit_id": "20986",
+      "source_confirmed": "TipsAudit schedule only",
+      "data_sources": [
+        "TipsAudit"
+      ],
+      "coverage": "indicative_only"
+    },
+    {
+      "home": "Barcelona",
+      "away": "Atletico Madrid",
+      "kickoff_unix": 1796243400.0,
+      "league": "La Liga",
+      "league_code": "esp.1",
+      "phase": "unknown",
+      "verified_quotes": 0,
+      "indicative_bookmaker_quotes": [
+        {
+          "selection": "home",
+          "price": 1.47,
           "bookmaker": "1xBet",
           "source": "TipsAudit",
           "status": "indicative_unverified_timestamp"
         }
       ],
       "fair_odds_modelled": {
-        "home": 2.17,
-        "draw": 3.26,
-        "away": 4.31
+        "home": 1.42,
+        "draw": 6.25,
+        "away": 7.31
       },
-      "tipsaudit_source_url": "https://tipsaudit.com/match/20715/espanyol-vs-getafe-2026-11-30",
-      "tipsaudit_id": "20715",
-      "source_confirmed": "NEXUS or ESPN",
-      "coverage": "verified_price"
+      "tipsaudit_source_url": "https://tipsaudit.com/match/21014/barcelona-vs-atletico-madrid-2026-12-02",
+      "tipsaudit_id": "21014",
+      "source_confirmed": "TipsAudit schedule only",
+      "data_sources": [
+        "TipsAudit"
+      ],
+      "coverage": "indicative_only"
     },
     {
-      "home": "Lecce",
-      "away": "Atalanta",
-      "league": "Serie A Itália",
-      "league_code": "ita.1",
-      "kickoff_unix": 1796059800.0,
+      "home": "Olympique Akbou",
+      "away": "CR Temouchent",
+      "league": "Ligue 1",
+      "league_code": "fra.1",
+      "kickoff_unix": 1796130000.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "FotMob"
+      ],
+      "verified_quotes": 0,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
+      "indicative_bookmaker_quotes": [],
+      "fair_odds_modelled": null,
+      "tipsaudit_source_url": null,
+      "tipsaudit_id": null,
+      "source_confirmed": "NEXUS or ESPN",
+      "coverage": "no_bookmaker_price"
+    },
+    {
+      "home": "ES Ben Aknoun",
+      "away": "MC Oran",
+      "league": "Ligue 1",
+      "league_code": "fra.1",
+      "kickoff_unix": 1796140800.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "FotMob"
+      ],
+      "verified_quotes": 0,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
+      "indicative_bookmaker_quotes": [],
+      "fair_odds_modelled": null,
+      "tipsaudit_source_url": null,
+      "tipsaudit_id": null,
+      "source_confirmed": "NEXUS or ESPN",
+      "coverage": "no_bookmaker_price"
+    },
+    {
+      "home": "JS Saoura",
+      "away": "JS Kabylie",
+      "league": "Ligue 1",
+      "league_code": "fra.1",
+      "kickoff_unix": 1796140800.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "FotMob"
+      ],
+      "verified_quotes": 0,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
+      "indicative_bookmaker_quotes": [],
+      "fair_odds_modelled": null,
+      "tipsaudit_source_url": null,
+      "tipsaudit_id": null,
+      "source_confirmed": "NEXUS or ESPN",
+      "coverage": "no_bookmaker_price"
+    },
+    {
+      "home": "Monterrey",
+      "away": "Chivas",
+      "league": "Liga MX - Apertura - Semi-finals",
+      "league_code": "mex.1",
+      "kickoff_unix": 1796169600.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "FotMob"
+      ],
+      "verified_quotes": 0,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
+      "indicative_bookmaker_quotes": [],
+      "fair_odds_modelled": null,
+      "tipsaudit_source_url": null,
+      "tipsaudit_id": null,
+      "source_confirmed": "NEXUS or ESPN",
+      "coverage": "no_bookmaker_price"
+    },
+    {
+      "home": "Toluca",
+      "away": "Cruz Azul",
+      "league": "Liga MX - Apertura - Semi-finals",
+      "league_code": "mex.1",
+      "kickoff_unix": 1796169600.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "FotMob"
+      ],
+      "verified_quotes": 0,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
+      "indicative_bookmaker_quotes": [],
+      "fair_odds_modelled": null,
+      "tipsaudit_source_url": null,
+      "tipsaudit_id": null,
+      "source_confirmed": "NEXUS or ESPN",
+      "coverage": "no_bookmaker_price"
+    },
+    {
+      "home": "Toluca",
+      "away": "Cruz Azul",
+      "league": "Liga MX",
+      "league_code": "mex.1",
+      "kickoff_unix": 1796263200.0,
       "phase": "scheduled",
       "data_sources": [
         "ESPN"
       ],
-      "verified_quotes": 14,
-      "observed_corner_counts": false,
-      "observed_card_counts": false,
-      "observed_shots_on_counts": false,
-      "boxscore_stats_source": "",
-      "indicative_bookmaker_quotes": [],
-      "fair_odds_modelled": null,
-      "tipsaudit_source_url": null,
-      "tipsaudit_id": null,
-      "source_confirmed": "NEXUS or ESPN",
-      "coverage": "verified_price"
-    },
-    {
-      "home": "Cagliari",
-      "away": "AC Milan",
-      "league": "Serie A Itália",
-      "league_code": "ita.1",
-      "kickoff_unix": 1796067900.0,
-      "phase": "scheduled",
-      "data_sources": [
-        "ESPN"
-      ],
-      "verified_quotes": 7,
-      "observed_corner_counts": false,
-      "observed_card_counts": false,
-      "observed_shots_on_counts": false,
-      "boxscore_stats_source": "",
-      "indicative_bookmaker_quotes": [],
-      "fair_odds_modelled": null,
-      "tipsaudit_source_url": null,
-      "tipsaudit_id": null,
-      "source_confirmed": "NEXUS or ESPN",
-      "coverage": "verified_price"
-    },
-    {
-      "home": "JS El Biar",
-      "away": "ASO Chlef",
-      "league": "Ligue 1",
-      "league_code": "fra.1",
-      "kickoff_unix": 1796043600.0,
-      "phase": "scheduled",
-      "data_sources": [
-        "FotMob"
-      ],
       "verified_quotes": 0,
       "observed_corner_counts": false,
       "observed_card_counts": false,
@@ -137,94 +228,6 @@
       "tipsaudit_id": null,
       "source_confirmed": "NEXUS or ESPN",
       "coverage": "no_bookmaker_price"
-    },
-    {
-      "home": "US Biskra",
-      "away": "MB Rouissat",
-      "league": "Ligue 1",
-      "league_code": "fra.1",
-      "kickoff_unix": 1796043600.0,
-      "phase": "scheduled",
-      "data_sources": [
-        "FotMob"
-      ],
-      "verified_quotes": 0,
-      "observed_corner_counts": false,
-      "observed_card_counts": false,
-      "observed_shots_on_counts": false,
-      "boxscore_stats_source": "",
-      "indicative_bookmaker_quotes": [],
-      "fair_odds_modelled": null,
-      "tipsaudit_source_url": null,
-      "tipsaudit_id": null,
-      "source_confirmed": "NEXUS or ESPN",
-      "coverage": "no_bookmaker_price"
-    },
-    {
-      "home": "USM Khenchela",
-      "away": "ES Sétif",
-      "league": "Ligue 1",
-      "league_code": "fra.1",
-      "kickoff_unix": 1796043600.0,
-      "phase": "scheduled",
-      "data_sources": [
-        "FotMob"
-      ],
-      "verified_quotes": 0,
-      "observed_corner_counts": false,
-      "observed_card_counts": false,
-      "observed_shots_on_counts": false,
-      "boxscore_stats_source": "",
-      "indicative_bookmaker_quotes": [],
-      "fair_odds_modelled": null,
-      "tipsaudit_source_url": null,
-      "tipsaudit_id": null,
-      "source_confirmed": "NEXUS or ESPN",
-      "coverage": "no_bookmaker_price"
-    },
-    {
-      "home": "Benfica",
-      "away": "Famalicão",
-      "league": "Liga Portugal",
-      "league_code": "por.1",
-      "kickoff_unix": 1796069700.0,
-      "phase": "scheduled",
-      "data_sources": [
-        "FotMob"
-      ],
-      "verified_quotes": 10,
-      "observed_corner_counts": false,
-      "observed_card_counts": false,
-      "observed_shots_on_counts": false,
-      "boxscore_stats_source": "",
-      "indicative_bookmaker_quotes": [],
-      "fair_odds_modelled": null,
-      "tipsaudit_source_url": null,
-      "tipsaudit_id": null,
-      "source_confirmed": "NEXUS or ESPN",
-      "coverage": "verified_price"
-    },
-    {
-      "home": "Casa Pia AC",
-      "away": "Braga",
-      "league": "Liga Portugal",
-      "league_code": "por.1",
-      "kickoff_unix": 1796069700.0,
-      "phase": "scheduled",
-      "data_sources": [
-        "FotMob"
-      ],
-      "verified_quotes": 10,
-      "observed_corner_counts": false,
-      "observed_card_counts": false,
-      "observed_shots_on_counts": false,
-      "boxscore_stats_source": "",
-      "indicative_bookmaker_quotes": [],
-      "fair_odds_modelled": null,
-      "tipsaudit_source_url": null,
-      "tipsaudit_id": null,
-      "source_confirmed": "NEXUS or ESPN",
-      "coverage": "verified_price"
     },
     {
       "home": "Atlético Bucaramanga",
@@ -273,11 +276,11 @@
   ],
   "top_missing": [
     {
-      "home": "JS El Biar",
-      "away": "ASO Chlef",
+      "home": "Olympique Akbou",
+      "away": "CR Temouchent",
       "league": "Ligue 1",
       "league_code": "fra.1",
-      "kickoff_unix": 1796043600.0,
+      "kickoff_unix": 1796130000.0,
       "phase": "scheduled",
       "data_sources": [
         "FotMob"
@@ -294,11 +297,11 @@
       "coverage": "no_bookmaker_price"
     },
     {
-      "home": "US Biskra",
-      "away": "MB Rouissat",
+      "home": "ES Ben Aknoun",
+      "away": "MC Oran",
       "league": "Ligue 1",
       "league_code": "fra.1",
-      "kickoff_unix": 1796043600.0,
+      "kickoff_unix": 1796140800.0,
       "phase": "scheduled",
       "data_sources": [
         "FotMob"
@@ -315,14 +318,77 @@
       "coverage": "no_bookmaker_price"
     },
     {
-      "home": "USM Khenchela",
-      "away": "ES Sétif",
+      "home": "JS Saoura",
+      "away": "JS Kabylie",
       "league": "Ligue 1",
       "league_code": "fra.1",
-      "kickoff_unix": 1796043600.0,
+      "kickoff_unix": 1796140800.0,
       "phase": "scheduled",
       "data_sources": [
         "FotMob"
+      ],
+      "verified_quotes": 0,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
+      "indicative_bookmaker_quotes": [],
+      "tipsaudit_source_url": null,
+      "tipsaudit_id": null,
+      "source_confirmed": "NEXUS or ESPN",
+      "coverage": "no_bookmaker_price"
+    },
+    {
+      "home": "Monterrey",
+      "away": "Chivas",
+      "league": "Liga MX - Apertura - Semi-finals",
+      "league_code": "mex.1",
+      "kickoff_unix": 1796169600.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "FotMob"
+      ],
+      "verified_quotes": 0,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
+      "indicative_bookmaker_quotes": [],
+      "tipsaudit_source_url": null,
+      "tipsaudit_id": null,
+      "source_confirmed": "NEXUS or ESPN",
+      "coverage": "no_bookmaker_price"
+    },
+    {
+      "home": "Toluca",
+      "away": "Cruz Azul",
+      "league": "Liga MX - Apertura - Semi-finals",
+      "league_code": "mex.1",
+      "kickoff_unix": 1796169600.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "FotMob"
+      ],
+      "verified_quotes": 0,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
+      "indicative_bookmaker_quotes": [],
+      "tipsaudit_source_url": null,
+      "tipsaudit_id": null,
+      "source_confirmed": "NEXUS or ESPN",
+      "coverage": "no_bookmaker_price"
+    },
+    {
+      "home": "Toluca",
+      "away": "Cruz Azul",
+      "league": "Liga MX",
+      "league_code": "mex.1",
+      "kickoff_unix": 1796263200.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "ESPN"
       ],
       "verified_quotes": 0,
       "observed_corner_counts": false,
