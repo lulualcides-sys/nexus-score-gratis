@@ -1,28 +1,15 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-01T03:00:58.971506+00:00",
+  "checked_at": "2026-12-01T20:58:09.204653+00:00",
   "boards_requested": 10,
   "boards_ok": 10,
-  "priority_fixtures_seen": 3,
-  "created_games": 1,
-  "new_quotes": 0,
-  "summary_checks": 0,
-  "summary_with_prices": 0,
+  "priority_fixtures_seen": 2,
+  "created_games": 0,
+  "new_quotes": 6,
+  "summary_checks": 2,
+  "summary_with_prices": 2,
   "errors": [],
-  "missing_quote_fixtures": [
-    {
-      "fixture": "Atlético Bucaramanga x Deportivo Cali",
-      "league": "col.1",
-      "kickoff": 1796167200,
-      "reason": "no_verified_public_1x2"
-    },
-    {
-      "fixture": "Toluca x Cruz Azul",
-      "league": "mex.1",
-      "kickoff": 1796263200,
-      "reason": "no_verified_public_1x2"
-    }
-  ],
+  "missing_quote_fixtures": [],
   "source": "ESPN public JSON scoreboard no key",
   "scope": "Independent source, no liquidity claim"
 }
