@@ -1,0 +1,54 @@
+{
+  "schema": 2,
+  "day": "2026-11-30",
+  "generated_at": "2026-12-01T21:05:14+00:00",
+  "games": 90,
+  "finished": 83,
+  "live": 1,
+  "scheduled": 6,
+  "quotes_verified": 140,
+  "games_with_verified_odds": 15,
+  "liquidity_minimum_brl": 3000,
+  "liquidity_qualified_games": 0,
+  "liquidity_below_games": 0,
+  "liquidity_unknown_games": 90,
+  "qualified_game_quotes_verified": 0,
+  "market_families_catalogued": 27,
+  "market_families_with_verified_prices": 3,
+  "market_families_quoted": {
+    "match_odds": 116,
+    "both_teams_to_score": 12,
+    "total_goals": 12
+  },
+  "market_names_quoted": {
+    "1x2": 116,
+    "btts": 12,
+    "over_under_25": 12
+  },
+  "bookmakers": {
+    "DraftKings": 98,
+    "William Hill": 25,
+    "Bet365": 10,
+    "Marathonbet": 7
+  },
+  "sports_sources": {
+    "FotMob": 87,
+    "ESPN": 3
+  },
+  "results": {
+    "1x2_draw": 27,
+    "over_2_5_no": 33,
+    "btts_no": 34,
+    "corners_9_5_no": 28,
+    "cards_4_5_no": 31,
+    "sot_7_5_no": 22,
+    "1x2_away": 21,
+    "over_2_5_yes": 50,
+    "btts_yes": 49,
+    "corners_9_5_yes": 18,
+    "sot_7_5_yes": 25,
+    "1x2_home": 35,
+    "cards_4_5_yes": 9
+  },
+  "note": "Resultados esportivos e odds observadas; sem operação, ROI ou P/L validado."
+}
