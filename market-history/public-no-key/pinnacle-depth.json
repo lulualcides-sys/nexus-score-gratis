@@ -1,133 +1,133 @@
 {
   "schema": 1,
-  "checked_at": "2026-11-30T13:55:09.998108+00:00",
-  "bookmaker_snapshot_at": "2026-11-30T13:55:09.026681+00:00",
+  "checked_at": "2026-12-01T05:52:36.840294+00:00",
+  "bookmaker_snapshot_at": "2026-12-01T05:52:35.341126+00:00",
   "status": "fresh",
   "matches_catalogued": 16,
   "matches_with_priced_markets": 16,
-  "odds_eligible_for_quality": 1029,
-  "invalid_quote_records": 30,
-  "complete_market_lines": 503,
+  "odds_eligible_for_quality": 1105,
+  "invalid_quote_records": 28,
+  "complete_market_lines": 542,
   "incomplete_market_lines": 0,
   "families": {
     "asian_handicap": {
       "games": 16,
-      "odds": 252,
-      "complete_lines": 126,
+      "odds": 266,
+      "complete_lines": 133,
       "incomplete_lines": 0,
-      "median_overround_pct": 5.7
+      "median_overround_pct": 6.42
     },
     "first_half_goals": {
       "games": 16,
-      "odds": 160,
-      "complete_lines": 80,
+      "odds": 176,
+      "complete_lines": 88,
       "incomplete_lines": 0,
-      "median_overround_pct": 6.96
+      "median_overround_pct": 6.91
     },
     "first_half_handicap": {
       "games": 16,
-      "odds": 160,
-      "complete_lines": 80,
+      "odds": 170,
+      "complete_lines": 85,
       "incomplete_lines": 0,
-      "median_overround_pct": 6.6
+      "median_overround_pct": 6.87
     },
     "first_half_team_goals": {
       "games": 16,
       "odds": 56,
       "complete_lines": 28,
       "incomplete_lines": 0,
-      "median_overround_pct": 6.74
+      "median_overround_pct": 6.91
     },
     "half_time": {
-      "games": 7,
-      "odds": 21,
-      "complete_lines": 7,
+      "games": 5,
+      "odds": 15,
+      "complete_lines": 5,
       "incomplete_lines": 0,
-      "median_overround_pct": 6.74
+      "median_overround_pct": 5.54
     },
     "match_odds": {
       "games": 16,
       "odds": 48,
       "complete_lines": 16,
       "incomplete_lines": 0,
-      "median_overround_pct": 8.34
+      "median_overround_pct": 8.39
     },
     "team_goals": {
       "games": 16,
-      "odds": 94,
-      "complete_lines": 47,
+      "odds": 104,
+      "complete_lines": 52,
       "incomplete_lines": 0,
-      "median_overround_pct": 6.48
+      "median_overround_pct": 6.45
     },
     "total_goals": {
       "games": 16,
-      "odds": 238,
-      "complete_lines": 119,
+      "odds": 270,
+      "complete_lines": 135,
       "incomplete_lines": 0,
-      "median_overround_pct": 6.18
+      "median_overround_pct": 6.41
     }
   },
   "examples": [
     {
-      "fixture": "Athletico Paranaense x Sao Paulo",
+      "fixture": "Real Sociedad x Real Madrid",
       "market_family": "match_odds",
       "raw_market_key": "s;0;m",
       "line_from_market_key": "s;0;m",
-      "observed_at": "2026-11-30T13:55:09.026681+00:00",
+      "observed_at": "2026-12-01T05:52:35.341126+00:00",
       "selections": {
-        "home": 1.578,
-        "away": 5.56,
-        "draw": 4.07
+        "home": 6.18,
+        "away": 1.4587,
+        "draw": 5.33
       },
-      "overround_pct": 5.93
+      "overround_pct": 3.5
     },
     {
-      "fixture": "Athletico Paranaense x Sao Paulo",
+      "fixture": "Real Sociedad x Real Madrid",
       "market_family": "asian_handicap",
-      "raw_market_key": "s;0;s;-1.0",
-      "line_from_market_key": "s;0;s;-1.0",
-      "observed_at": "2026-11-30T13:55:09.026681+00:00",
+      "raw_market_key": "s;0;s;1.25",
+      "line_from_market_key": "s;0;s;1.25",
+      "observed_at": "2026-12-01T05:52:35.341126+00:00",
       "selections": {
-        "home": 2.01,
-        "away": 1.8197
+        "home": 1.9804,
+        "away": 1.9259
       },
-      "overround_pct": 4.71
+      "overround_pct": 2.42
     },
     {
-      "fixture": "Athletico Paranaense x Sao Paulo",
+      "fixture": "Real Sociedad x Real Madrid",
       "market_family": "asian_handicap",
-      "raw_market_key": "s;0;s;-2.0",
-      "line_from_market_key": "s;0;s;-2.0",
-      "observed_at": "2026-11-30T13:55:09.026681+00:00",
+      "raw_market_key": "s;0;s;0.25",
+      "line_from_market_key": "s;0;s;0.25",
+      "observed_at": "2026-12-01T05:52:35.341126+00:00",
       "selections": {
-        "home": 4.45,
-        "away": 1.2045
+        "home": 3.59,
+        "away": 1.3205
       },
-      "overround_pct": 5.49
+      "overround_pct": 3.58
     },
     {
-      "fixture": "Athletico Paranaense x Sao Paulo",
+      "fixture": "Real Sociedad x Real Madrid",
       "market_family": "asian_handicap",
-      "raw_market_key": "s;0;s;-1.75",
-      "line_from_market_key": "s;0;s;-1.75",
-      "observed_at": "2026-11-30T13:55:09.026681+00:00",
+      "raw_market_key": "s;0;s;0.5",
+      "line_from_market_key": "s;0;s;0.5",
+      "observed_at": "2026-12-01T05:52:35.341126+00:00",
       "selections": {
-        "home": 3.24,
-        "away": 1.3344
+        "home": 2.9,
+        "away": 1.4464
       },
-      "overround_pct": 5.8
+      "overround_pct": 3.62
     },
     {
-      "fixture": "Athletico Paranaense x Sao Paulo",
+      "fixture": "Real Sociedad x Real Madrid",
       "market_family": "asian_handicap",
-      "raw_market_key": "s;0;s;-1.5",
-      "line_from_market_key": "s;0;s;-1.5",
-      "observed_at": "2026-11-30T13:55:09.026681+00:00",
+      "raw_market_key": "s;0;s;0.75",
+      "line_from_market_key": "s;0;s;0.75",
+      "observed_at": "2026-12-01T05:52:35.341126+00:00",
       "selections": {
-        "home": 2.66,
-        "away": 1.4739
+        "home": 2.6,
+        "away": 1.5435
       },
-      "overround_pct": 5.44
+      "overround_pct": 3.25
     }
   ],
   "limits": "Sem mercados de cartões/escanteios comprovados, sem volume de bolsa negociado em BRL, sem margem positiva garantida e sem execução."
