@@ -1,52 +1,15 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-02T16:48:09.052017+00:00",
+  "checked_at": "2026-12-03T18:32:05.639491+00:00",
   "boards_requested": 10,
   "boards_ok": 10,
-  "priority_fixtures_seen": 30,
+  "priority_fixtures_seen": 1,
   "created_games": 0,
-  "new_quotes": 9,
-  "summary_checks": 3,
-  "summary_with_prices": 3,
+  "new_quotes": 3,
+  "summary_checks": 1,
+  "summary_with_prices": 1,
   "errors": [],
-  "missing_quote_fixtures": [
-    {
-      "fixture": "Inter Miami CF x Columbus Crew",
-      "league": "usa.1",
-      "kickoff": 1796257800,
-      "reason": "no_verified_public_1x2"
-    },
-    {
-      "fixture": "Chicago Fire FC x Charlotte FC",
-      "league": "usa.1",
-      "kickoff": 1796259600,
-      "reason": "no_verified_public_1x2"
-    },
-    {
-      "fixture": "FC Dallas x Portland Timbers",
-      "league": "usa.1",
-      "kickoff": 1796259600,
-      "reason": "no_verified_public_1x2"
-    },
-    {
-      "fixture": "Nashville SC x FC Cincinnati",
-      "league": "usa.1",
-      "kickoff": 1796259600,
-      "reason": "no_verified_public_1x2"
-    },
-    {
-      "fixture": "Vancouver Whitecaps x Real Salt Lake",
-      "league": "usa.1",
-      "kickoff": 1796263200,
-      "reason": "no_verified_public_1x2"
-    },
-    {
-      "fixture": "Toluca x Cruz Azul",
-      "league": "mex.1",
-      "kickoff": 1796263200,
-      "reason": "no_verified_public_1x2"
-    }
-  ],
+  "missing_quote_fixtures": [],
   "source": "ESPN public JSON scoreboard no key",
   "scope": "Independent source, no liquidity claim"
 }

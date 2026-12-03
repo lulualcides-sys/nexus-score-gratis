@@ -1,12 +1,29 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-02T16:48:10.630134+00:00",
+  "checked_at": "2026-12-03T18:32:06.178246+00:00",
   "status": "ok",
-  "candidates": 2,
+  "candidates": 29,
   "checked": 2,
   "games_enriched": 0,
   "observed_statistics_fields": 0,
-  "errors": [],
+  "errors": [
+    {
+      "event_id": "401933717",
+      "type": "HTTPError"
+    },
+    {
+      "event_id": "401933718",
+      "type": "HTTPError"
+    },
+    {
+      "event_id": "401933716",
+      "type": "HTTPError"
+    },
+    {
+      "event_id": "401933736",
+      "type": "HTTPError"
+    }
+  ],
   "source": "ESPN public soccer summary / boxscore",
   "bookmaker_odds_observed": 0,
   "liquidity_verified": false
