@@ -1,133 +1,133 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-04T04:29:46.866298+00:00",
-  "bookmaker_snapshot_at": "2026-12-04T04:29:45.140160+00:00",
+  "checked_at": "2026-12-04T14:59:24.672022+00:00",
+  "bookmaker_snapshot_at": "2026-12-04T14:59:22.932450+00:00",
   "status": "fresh",
   "matches_catalogued": 16,
   "matches_with_priced_markets": 16,
-  "odds_eligible_for_quality": 1244,
-  "invalid_quote_records": 10,
-  "complete_market_lines": 606,
+  "odds_eligible_for_quality": 1666,
+  "invalid_quote_records": 8,
+  "complete_market_lines": 817,
   "incomplete_market_lines": 0,
   "families": {
     "asian_handicap": {
       "games": 16,
-      "odds": 316,
-      "complete_lines": 158,
+      "odds": 390,
+      "complete_lines": 195,
       "incomplete_lines": 0,
-      "median_overround_pct": 5.47
+      "median_overround_pct": 3.94
     },
     "first_half_goals": {
       "games": 16,
-      "odds": 172,
-      "complete_lines": 86,
+      "odds": 252,
+      "complete_lines": 126,
       "incomplete_lines": 0,
-      "median_overround_pct": 6.53
+      "median_overround_pct": 5.67
     },
     "first_half_handicap": {
       "games": 16,
-      "odds": 170,
-      "complete_lines": 85,
+      "odds": 204,
+      "complete_lines": 102,
       "incomplete_lines": 0,
-      "median_overround_pct": 6.09
+      "median_overround_pct": 4.51
     },
     "first_half_team_goals": {
       "games": 16,
       "odds": 64,
       "complete_lines": 32,
       "incomplete_lines": 0,
-      "median_overround_pct": 6.6
+      "median_overround_pct": 5.35
     },
     "half_time": {
       "games": 16,
       "odds": 48,
       "complete_lines": 16,
       "incomplete_lines": 0,
-      "median_overround_pct": 6.05
+      "median_overround_pct": 4.47
     },
     "match_odds": {
       "games": 16,
       "odds": 48,
       "complete_lines": 16,
       "incomplete_lines": 0,
-      "median_overround_pct": 5.27
+      "median_overround_pct": 3.52
     },
     "team_goals": {
       "games": 16,
-      "odds": 140,
-      "complete_lines": 70,
+      "odds": 204,
+      "complete_lines": 102,
       "incomplete_lines": 0,
-      "median_overround_pct": 6.53
+      "median_overround_pct": 5.57
     },
     "total_goals": {
       "games": 16,
-      "odds": 286,
-      "complete_lines": 143,
+      "odds": 456,
+      "complete_lines": 228,
       "incomplete_lines": 0,
-      "median_overround_pct": 5.66
+      "median_overround_pct": 4.82
     }
   },
   "examples": [
     {
-      "fixture": "Dover Athletic x Leicester City",
+      "fixture": "Chelsea x Liverpool",
       "market_family": "match_odds",
       "raw_market_key": "s;0;m",
       "line_from_market_key": "s;0;m",
-      "observed_at": "2026-12-04T04:29:45.140160+00:00",
+      "observed_at": "2026-12-04T14:59:22.932450+00:00",
       "selections": {
-        "home": 11.52,
-        "away": 1.1686,
-        "draw": 7.68
+        "home": 3.5,
+        "away": 2.05,
+        "draw": 3.87
       },
-      "overround_pct": 7.27
+      "overround_pct": 3.19
     },
     {
-      "fixture": "Dover Athletic x Leicester City",
+      "fixture": "Chelsea x Liverpool",
       "market_family": "asian_handicap",
-      "raw_market_key": "s;0;s;2.0",
-      "line_from_market_key": "s;0;s;2.0",
-      "observed_at": "2026-12-04T04:29:45.140160+00:00",
+      "raw_market_key": "s;0;s;0.25",
+      "line_from_market_key": "s;0;s;0.25",
+      "observed_at": "2026-12-04T14:59:22.932450+00:00",
       "selections": {
-        "home": 2.0,
-        "away": 1.7937
+        "home": 2.13,
+        "away": 1.8
       },
-      "overround_pct": 5.75
+      "overround_pct": 2.5
     },
     {
-      "fixture": "Dover Athletic x Leicester City",
+      "fixture": "Chelsea x Liverpool",
       "market_family": "asian_handicap",
-      "raw_market_key": "s;0;s;1.0",
-      "line_from_market_key": "s;0;s;1.0",
-      "observed_at": "2026-12-04T04:29:45.140160+00:00",
+      "raw_market_key": "s;0;s;-0.75",
+      "line_from_market_key": "s;0;s;-0.75",
+      "observed_at": "2026-12-04T14:59:22.932450+00:00",
       "selections": {
-        "home": 4.08,
-        "away": 1.2155
+        "home": 4.37,
+        "away": 1.2404
       },
-      "overround_pct": 6.78
+      "overround_pct": 3.5
     },
     {
-      "fixture": "Dover Athletic x Leicester City",
+      "fixture": "Chelsea x Liverpool",
       "market_family": "asian_handicap",
-      "raw_market_key": "s;0;s;1.25",
-      "line_from_market_key": "s;0;s;1.25",
-      "observed_at": "2026-12-04T04:29:45.140160+00:00",
+      "raw_market_key": "s;0;s;-0.5",
+      "line_from_market_key": "s;0;s;-0.5",
+      "observed_at": "2026-12-04T14:59:22.932450+00:00",
       "selections": {
-        "home": 3.04,
-        "away": 1.3497
+        "home": 3.46,
+        "away": 1.339
       },
-      "overround_pct": 6.99
+      "overround_pct": 3.58
     },
     {
-      "fixture": "Dover Athletic x Leicester City",
+      "fixture": "Chelsea x Liverpool",
       "market_family": "asian_handicap",
-      "raw_market_key": "s;0;s;1.5",
-      "line_from_market_key": "s;0;s;1.5",
-      "observed_at": "2026-12-04T04:29:45.140160+00:00",
+      "raw_market_key": "s;0;s;-0.25",
+      "line_from_market_key": "s;0;s;-0.25",
+      "observed_at": "2026-12-04T14:59:22.932450+00:00",
       "selections": {
-        "home": 2.52,
-        "away": 1.495
+        "home": 3.06,
+        "away": 1.4202
       },
-      "overround_pct": 6.57
+      "overround_pct": 3.09
     }
   ],
   "limits": "Sem mercados de cartões/escanteios comprovados, sem volume de bolsa negociado em BRL, sem margem positiva garantida e sem execução."
