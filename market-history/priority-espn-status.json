@@ -1,15 +1,136 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-03T18:32:05.639491+00:00",
+  "checked_at": "2026-12-04T09:48:50.793174+00:00",
   "boards_requested": 10,
   "boards_ok": 10,
-  "priority_fixtures_seen": 1,
-  "created_games": 0,
-  "new_quotes": 3,
-  "summary_checks": 1,
-  "summary_with_prices": 1,
+  "priority_fixtures_seen": 24,
+  "created_games": 20,
+  "new_quotes": 0,
+  "summary_checks": 0,
+  "summary_with_prices": 0,
   "errors": [],
-  "missing_quote_fixtures": [],
+  "missing_quote_fixtures": [
+    {
+      "fixture": "Chelsea x Liverpool",
+      "league": "eng.1",
+      "kickoff": 1796473800,
+      "reason": "no_verified_public_1x2"
+    },
+    {
+      "fixture": "AFC Bournemouth x Hull City",
+      "league": "eng.1",
+      "kickoff": 1796482800,
+      "reason": "no_verified_public_1x2"
+    },
+    {
+      "fixture": "Aston Villa x Crystal Palace",
+      "league": "eng.1",
+      "kickoff": 1796482800,
+      "reason": "no_verified_public_1x2"
+    },
+    {
+      "fixture": "Leeds United x Ipswich Town",
+      "league": "eng.1",
+      "kickoff": 1796482800,
+      "reason": "no_verified_public_1x2"
+    },
+    {
+      "fixture": "Manchester United x Coventry City",
+      "league": "eng.1",
+      "kickoff": 1796482800,
+      "reason": "no_verified_public_1x2"
+    },
+    {
+      "fixture": "Nottingham Forest x Brighton & Hove Albion",
+      "league": "eng.1",
+      "kickoff": 1796491800,
+      "reason": "no_verified_public_1x2"
+    },
+    {
+      "fixture": "Brentford x Manchester City",
+      "league": "eng.1",
+      "kickoff": 1796500800,
+      "reason": "no_verified_public_1x2"
+    },
+    {
+      "fixture": "Racing Santander x Deportivo",
+      "league": "esp.1",
+      "kickoff": 1796475600,
+      "reason": "no_verified_public_1x2"
+    },
+    {
+      "fixture": "Rayo Vallecano x Levante",
+      "league": "esp.1",
+      "kickoff": 1796483700,
+      "reason": "no_verified_public_1x2"
+    },
+    {
+      "fixture": "Villarreal x Real Sociedad",
+      "league": "esp.1",
+      "kickoff": 1796491800,
+      "reason": "no_verified_public_1x2"
+    },
+    {
+      "fixture": "Barcelona x Celta Vigo",
+      "league": "esp.1",
+      "kickoff": 1796500800,
+      "reason": "no_verified_public_1x2"
+    },
+    {
+      "fixture": "Monza x Como",
+      "league": "ita.1",
+      "kickoff": 1796479200,
+      "reason": "no_verified_public_1x2"
+    },
+    {
+      "fixture": "Frosinone x Internazionale",
+      "league": "ita.1",
+      "kickoff": 1796490000,
+      "reason": "no_verified_public_1x2"
+    },
+    {
+      "fixture": "Napoli x Lecce",
+      "league": "ita.1",
+      "kickoff": 1796499900,
+      "reason": "no_verified_public_1x2"
+    },
+    {
+      "fixture": "1. FC Union Berlin x Hamburg SV",
+      "league": "ger.1",
+      "kickoff": 1796481000,
+      "reason": "no_verified_public_1x2"
+    },
+    {
+      "fixture": "Bayer Leverkusen x Borussia Mönchengladbach",
+      "league": "ger.1",
+      "kickoff": 1796481000,
+      "reason": "no_verified_public_1x2"
+    },
+    {
+      "fixture": "FC Augsburg x FC Cologne",
+      "league": "ger.1",
+      "kickoff": 1796481000,
+      "reason": "no_verified_public_1x2"
+    },
+    {
+      "fixture": "RB Leipzig x Mainz",
+      "league": "ger.1",
+      "kickoff": 1796481000,
+      "reason": "no_verified_public_1x2"
+    },
+    {
+      "fixture": "SC Freiburg x TSG Hoffenheim",
+      "league": "ger.1",
+      "kickoff": 1796481000,
+      "reason": "no_verified_public_1x2"
+    },
+    {
+      "fixture": "Eintracht Frankfurt x Werder Bremen",
+      "league": "ger.1",
+      "kickoff": 1796491800,
+      "reason": "no_verified_public_1x2"
+    }
+  ],
   "source": "ESPN public JSON scoreboard no key",
   "scope": "Independent source, no liquidity claim"
 }
