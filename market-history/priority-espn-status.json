@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-04T09:48:50.793174+00:00",
+  "checked_at": "2026-12-04T18:28:32.514098+00:00",
   "boards_requested": 10,
   "boards_ok": 10,
   "priority_fixtures_seen": 24,
-  "created_games": 20,
-  "new_quotes": 0,
-  "summary_checks": 0,
-  "summary_with_prices": 0,
+  "created_games": 0,
+  "new_quotes": 9,
+  "summary_checks": 3,
+  "summary_with_prices": 3,
   "errors": [],
   "missing_quote_fixtures": [
     {
