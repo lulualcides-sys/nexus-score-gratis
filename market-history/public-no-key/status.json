@@ -1,9 +1,9 @@
 {
-  "checked_at": "2026-12-05T09:43:36+00:00",
+  "checked_at": "2026-12-05T18:29:04+00:00",
   "source": "https://tipsaudit.com/api/v1/predictions",
   "status": "ok",
-  "matches": 375,
-  "history_changes": 373,
+  "matches": 301,
+  "history_changes": 300,
   "quotes_indicative": 0,
   "not_verified_as_tradable": true
 }

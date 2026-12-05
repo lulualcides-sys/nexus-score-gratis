@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-05T09:43:35.032543+00:00",
+  "checked_at": "2026-12-05T18:29:02.388380+00:00",
   "boards_requested": 10,
   "boards_ok": 10,
   "priority_fixtures_seen": 35,
@@ -10,6 +10,18 @@
   "summary_with_prices": 3,
   "errors": [],
   "missing_quote_fixtures": [
+    {
+      "fixture": "Willem II x Feyenoord Rotterdam",
+      "league": "ned.1",
+      "kickoff": 1796484600,
+      "reason": "no_verified_public_1x2"
+    },
+    {
+      "fixture": "Sparta Rotterdam x NEC Nijmegen",
+      "league": "ned.1",
+      "kickoff": 1796492700,
+      "reason": "no_verified_public_1x2"
+    },
     {
       "fixture": "C.D. Nacional x Benfica",
       "league": "por.1",
@@ -26,30 +38,6 @@
       "fixture": "Braga x Arouca",
       "league": "por.1",
       "kickoff": 1796502600,
-      "reason": "no_verified_public_1x2"
-    },
-    {
-      "fixture": "Willem II x Feyenoord Rotterdam",
-      "league": "ned.1",
-      "kickoff": 1796484600,
-      "reason": "no_verified_public_1x2"
-    },
-    {
-      "fixture": "Sparta Rotterdam x NEC Nijmegen",
-      "league": "ned.1",
-      "kickoff": 1796492700,
-      "reason": "no_verified_public_1x2"
-    },
-    {
-      "fixture": "AZ Alkmaar x PSV Eindhoven",
-      "league": "ned.1",
-      "kickoff": 1796497200,
-      "reason": "no_verified_public_1x2"
-    },
-    {
-      "fixture": "Fortuna Sittard x PEC Zwolle",
-      "league": "ned.1",
-      "kickoff": 1796500800,
       "reason": "no_verified_public_1x2"
     }
   ],

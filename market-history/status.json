@@ -1,15 +1,15 @@
 {
   "schema": 1,
-  "collected_at": "2026-12-05T09:43:34+00:00",
-  "nexus_exported_at": "2026-12-05T07:43:09.043776+00:00",
+  "collected_at": "2026-12-05T18:29:02+00:00",
+  "nexus_exported_at": "2026-12-05T17:12:50.625570+00:00",
   "games_in_feed": 71,
-  "live_games_in_feed": 0,
-  "finished_games_in_feed": 18,
-  "new_observations": 53,
-  "quotes_observed": 565,
+  "live_games_in_feed": 3,
+  "finished_games_in_feed": 42,
+  "new_observations": 42,
+  "quotes_observed": 712,
   "market_families": {
     "match_odds": {
-      "prices_observed": 339,
+      "prices_observed": 434,
       "status": "odds_observed"
     },
     "double_chance": {
@@ -21,11 +21,11 @@
       "status": "prices_unavailable"
     },
     "asian_handicap": {
-      "prices_observed": 88,
+      "prices_observed": 102,
       "status": "odds_observed"
     },
     "total_goals": {
-      "prices_observed": 94,
+      "prices_observed": 116,
       "status": "odds_observed"
     },
     "team_goals": {
@@ -37,7 +37,7 @@
       "status": "prices_unavailable"
     },
     "both_teams_to_score": {
-      "prices_observed": 44,
+      "prices_observed": 60,
       "status": "odds_observed"
     },
     "correct_score": {
@@ -118,15 +118,15 @@
     }
   },
   "quoted_market_names": {
-    "1x2": 339,
-    "over_under_25": 46,
-    "over_under_15": 26,
-    "over_under_35": 22,
-    "btts": 44,
-    "ah_m05": 22,
-    "ah_p05": 20,
-    "ah_m1": 20,
-    "ah_0": 26
+    "1x2": 434,
+    "over_under_25": 62,
+    "over_under_15": 30,
+    "over_under_35": 24,
+    "btts": 60,
+    "ah_m05": 26,
+    "ah_p05": 22,
+    "ah_m1": 24,
+    "ah_0": 30
   },
   "note": "Pesquisa e coleta: sem EV validado, sem execução, sem P/L real.",
   "liquidity_minimum_brl": 3000.0,
