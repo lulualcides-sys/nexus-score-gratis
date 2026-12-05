@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-04T18:28:32.514098+00:00",
+  "checked_at": "2026-12-05T01:16:54.094240+00:00",
   "boards_requested": 10,
   "boards_ok": 10,
-  "priority_fixtures_seen": 24,
-  "created_games": 0,
-  "new_quotes": 9,
-  "summary_checks": 3,
-  "summary_with_prices": 3,
+  "priority_fixtures_seen": 29,
+  "created_games": 9,
+  "new_quotes": 0,
+  "summary_checks": 0,
+  "summary_with_prices": 0,
   "errors": [],
   "missing_quote_fixtures": [
     {
@@ -128,6 +128,60 @@
       "fixture": "Eintracht Frankfurt x Werder Bremen",
       "league": "ger.1",
       "kickoff": 1796491800,
+      "reason": "no_verified_public_1x2"
+    },
+    {
+      "fixture": "C.D. Nacional x Benfica",
+      "league": "por.1",
+      "kickoff": 1796484600,
+      "reason": "no_verified_public_1x2"
+    },
+    {
+      "fixture": "Santa Clara x FC Porto",
+      "league": "por.1",
+      "kickoff": 1796493600,
+      "reason": "no_verified_public_1x2"
+    },
+    {
+      "fixture": "Braga x Arouca",
+      "league": "por.1",
+      "kickoff": 1796502600,
+      "reason": "no_verified_public_1x2"
+    },
+    {
+      "fixture": "Willem II x Feyenoord Rotterdam",
+      "league": "ned.1",
+      "kickoff": 1796484600,
+      "reason": "no_verified_public_1x2"
+    },
+    {
+      "fixture": "Sparta Rotterdam x NEC Nijmegen",
+      "league": "ned.1",
+      "kickoff": 1796492700,
+      "reason": "no_verified_public_1x2"
+    },
+    {
+      "fixture": "AZ Alkmaar x PSV Eindhoven",
+      "league": "ned.1",
+      "kickoff": 1796497200,
+      "reason": "no_verified_public_1x2"
+    },
+    {
+      "fixture": "Fortuna Sittard x PEC Zwolle",
+      "league": "ned.1",
+      "kickoff": 1796500800,
+      "reason": "no_verified_public_1x2"
+    },
+    {
+      "fixture": "Atlético Bucaramanga x Millonarios",
+      "league": "col.1",
+      "kickoff": 1796515200,
+      "reason": "no_verified_public_1x2"
+    },
+    {
+      "fixture": "Deportivo Cali x América de Cali",
+      "league": "col.1",
+      "kickoff": 1796515200,
       "reason": "no_verified_public_1x2"
     }
   ],

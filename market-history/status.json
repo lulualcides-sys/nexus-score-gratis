@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "collected_at": "2026-12-04T18:28:32+00:00",
-  "nexus_exported_at": "2026-12-04T17:36:05.651551+00:00",
+  "collected_at": "2026-12-05T01:16:53+00:00",
+  "nexus_exported_at": "2026-12-05T00:08:18.345784+00:00",
   "games_in_feed": 48,
-  "live_games_in_feed": 1,
-  "finished_games_in_feed": 36,
+  "live_games_in_feed": 0,
+  "finished_games_in_feed": 48,
   "new_observations": 12,
   "quotes_observed": 535,
   "market_families": {
