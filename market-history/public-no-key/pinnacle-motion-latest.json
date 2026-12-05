@@ -1,1 +1,1 @@
-{"schema":1,"checked_at":"2026-12-05T07:58:15.097493+00:00","day":"2026-12-05","status":"unavailable","error_type":"FileNotFoundError","market_selections_with_changes":0,"top_changes":[]}
+{"schema":1,"checked_at":"2026-12-05T18:07:44.260827+00:00","day":"2026-12-05","status":"fresh","games_with_price_history":16,"snapshots_processed":16,"market_selections_with_changes":0,"invalid_quote_records":0,"newest_capture_at":"2026-12-05T18:07:42.775058+00:00","top_changes":[],"note":"Movimento calculado em odds observadas antes do jogo. Não é EV, ROI, lucro, volume ou recomendação."}
