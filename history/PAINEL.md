@@ -2,9 +2,9 @@
 
 **CONFIDENCIAL:** este painel inclui dados financeiros. Mantenha o repositório GitHub privado.
 
-Atualizado pelo GitHub Actions. Último status da coleta: **2026-12-06T03:58:15.567022+00:00**.
+Atualizado pelo GitHub Actions. Último status da coleta: **2026-12-06T13:27:26.776644+00:00**.
 
-Fontes da última execução: **ESPN**. Jogos ao vivo encontrados: **0**.
+Fontes da última execução: **ESPN**. Jogos ao vivo encontrados: **3**.
 
 **Importante:** odds 1X2 reais podem ser salvas por outro módulo; sinais EV+ só existem quando há modelo com dados anteriores ao jogo. P/L da Bolsa é histórico independente, não resultado dos sinais.
 
@@ -17,19 +17,19 @@ Fontes da última execução: **ESPN**. Jogos ao vivo encontrados: **0**.
 | 2026-12-06 | Newcastle United × Sunderland | 0-0 | 0 | Match Odds 1X2: Casa 1,77, Empate 3,70, Fora 4,70 |
 | 2026-12-06 | Tottenham Hotspur × Arsenal | 0-0 | 0 | Match Odds 1X2: Casa 3,95, Empate 3,55, Fora 1,95 |
 | 2026-12-06 | Everton × Fulham | 0-0 | 0 | Match Odds 1X2: Casa 2,35, Empate 3,40, Fora 3,05 |
-| 2026-12-06 | Burnley × Preston North End | 0-0 | 0 | Match Odds 1X2: Casa 1,71, Empate 4,10, Fora 4,50 |
-| 2026-12-06 | Osasuna × Elche | 0-0 | 0 | Match Odds 1X2: Casa 2,00, Empate 3,45, Fora 3,85 |
+| 2026-12-06 | Burnley × Preston North End | 1-0 | 0 | Chutes no alvo: 4.0×2.0; Match Odds 1X2: Casa 1,71, Empate 4,10, Fora 4,50 |
+| 2026-12-06 | Osasuna × Elche | 1-0 | 0 | Chutes no alvo: 1.0×1.0; Match Odds 1X2: Casa 2,00, Empate 3,45, Fora 3,85 |
 | 2026-12-06 | Getafe × Valencia | 0-0 | 0 | Match Odds 1X2: Casa 2,65, Empate 2,90, Fora 3,05 |
 | 2026-12-06 | Atlético Madrid × Real Betis | 0-0 | 0 | Match Odds 1X2: Casa 1,59, Empate 4,50, Fora 5,00 |
 | 2026-12-06 | Athletic Club × Real Madrid | 0-0 | 0 | Match Odds 1X2: Casa 5,25, Empate 4,80, Fora 1,53 |
-| 2026-12-06 | Troyes × Lyon | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-06 | Stade Rennais × Brest | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-06 | Troyes × Lyon | 0-0 | 0 | Match Odds 1X2: Casa 3,50, Empate 3,45, Fora 1,96 |
+| 2026-12-06 | Stade Rennais × Brest | 0-0 | 0 | Match Odds 1X2: Casa 2,00, Empate 3,90, Fora 3,40 |
 | 2026-12-06 | Marseille × Nice | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2026-12-06 | SV Elversberg × VfB Stuttgart | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2026-12-06 | Schalke 04 × Borussia Dortmund | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2026-12-06 | AC Milan × Parma | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2026-12-06 | Juventus × Udinese | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-06 | Genoa × Torino | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-06 | Genoa × Torino | 2-2 | 0 | Chutes no alvo: 3.0×4.0 |
 | 2026-12-06 | Lazio × Atalanta | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2026-12-06 | FC Eindhoven × Roda JC Kerkrade | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2026-12-06 | Heracles Almelo × FC Emmen | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
@@ -111,7 +111,7 @@ Fontes da última execução: **ESPN**. Jogos ao vivo encontrados: **0**.
 | 2026-12-06 | Tottenham Hotspur × Arsenal | 0-0 | 0 | Match Odds 1X2: Casa 3,95, Empate 3,55, Fora 1,95 |
 | 2026-12-06 | Mornar × Dečić Tuzi | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2026-12-06 | Marseille × Nice | 0-0 | 0 | Match Odds 1X2: Casa 2,00, Empate 3,80, Fora 3,45 |
-| 2026-12-06 | Rennes × Brest | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-06 | Rennes × Brest | 0-0 | 0 | Match Odds 1X2: Casa 2,04, Empate 3,96, Fora 3,52 |
 | 2026-12-06 | Troyes × Lyon | 0-0 | 0 | Match Odds 1X2: Casa 3,75, Empate 3,65, Fora 1,95 |
 | 2026-12-06 | Gamba Osaka × Yokohama F.Marinos | 0-0 | 0 | Match Odds 1X2: Casa 2,35, Empate 3,60, Fora 2,85 |
 | 2026-12-06 | Kashiwa Reysol × Avispa Fukuoka | 0-0 | 0 | Match Odds 1X2: Casa 1,50, Empate 4,20, Fora 6,50 |
@@ -262,7 +262,7 @@ Taxa descritiva de observações; sinais dentro da mesma partida podem ser corre
 
 ## Alertas automáticos do NEXUS Original 5.29 — execução na nuvem
 
-**Registros:** 12043 | **Jogos monitorados:** 422 | **Ao vivo:** 0 | **Termômetros recentes:** 0.
+**Registros:** 12043 | **Jogos monitorados:** 422 | **Ao vivo:** 2 | **Termômetros recentes:** 0.
 
 Regra proveniente do motor 5.29; scouts acumulados são fotografias, não o minuto real de um lance. Nenhuma odd ao vivo ou EV+ é deduzida de pressão. Registro com PC desligado: GitHub Actions.
 
@@ -371,8 +371,8 @@ Regra proveniente do motor 5.29; scouts acumulados são fotografias, não o minu
 
 ## Odds verificadas e EV+ experimental
 
-Jogos com odds registradas nos ultimos dias: **126**.
-Novas cotacoes capturadas na ultima execucao: **36**.
+Jogos com odds registradas nos ultimos dias: **130**.
+Novas cotacoes capturadas na ultima execucao: **3**.
 Sinais pendentes: **0**. Sinais liquidados: **0**. Acertos entre liquidados: **0**.
 Um EV+ estimado nao garante lucro; sem odds e probabilidade validas nenhum sinal e fabricado.
 
