@@ -1,43 +1,37 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-06T00:29:40.294925+00:00",
+  "checked_at": "2026-12-06T08:02:50.489194+00:00",
   "boards_requested": 10,
   "boards_ok": 10,
-  "priority_fixtures_seen": 10,
-  "created_games": 0,
-  "new_quotes": 3,
-  "summary_checks": 1,
-  "summary_with_prices": 1,
+  "priority_fixtures_seen": 30,
+  "created_games": 3,
+  "new_quotes": 9,
+  "summary_checks": 3,
+  "summary_with_prices": 3,
   "errors": [],
   "missing_quote_fixtures": [
     {
-      "fixture": "C.D. Nacional x Benfica",
+      "fixture": "SV Elversberg x VfB Stuttgart",
+      "league": "ger.1",
+      "kickoff": 1796574600,
+      "reason": "no_verified_public_1x2"
+    },
+    {
+      "fixture": "Stade Rennais x Brest",
+      "league": "fra.1",
+      "kickoff": 1796573700,
+      "reason": "no_verified_public_1x2"
+    },
+    {
+      "fixture": "Estrela x Gil Vicente",
       "league": "por.1",
-      "kickoff": 1796484600,
+      "kickoff": 1796571000,
       "reason": "no_verified_public_1x2"
     },
     {
-      "fixture": "Santa Clara x FC Porto",
+      "fixture": "FC Famalicao x Académico de Viseu",
       "league": "por.1",
-      "kickoff": 1796493600,
-      "reason": "no_verified_public_1x2"
-    },
-    {
-      "fixture": "Braga x Arouca",
-      "league": "por.1",
-      "kickoff": 1796502600,
-      "reason": "no_verified_public_1x2"
-    },
-    {
-      "fixture": "Willem II x Feyenoord Rotterdam",
-      "league": "ned.1",
-      "kickoff": 1796484600,
-      "reason": "no_verified_public_1x2"
-    },
-    {
-      "fixture": "Sparta Rotterdam x NEC Nijmegen",
-      "league": "ned.1",
-      "kickoff": 1796492700,
+      "kickoff": 1796589000,
       "reason": "no_verified_public_1x2"
     }
   ],
