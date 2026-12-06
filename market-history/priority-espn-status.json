@@ -1,31 +1,31 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-06T17:05:43.790994+00:00",
+  "checked_at": "2026-12-06T23:20:05.813799+00:00",
   "boards_requested": 10,
   "boards_ok": 10,
-  "priority_fixtures_seen": 23,
-  "created_games": 0,
+  "priority_fixtures_seen": 10,
+  "created_games": 3,
   "new_quotes": 9,
   "summary_checks": 3,
   "summary_with_prices": 3,
   "errors": [],
   "missing_quote_fixtures": [
     {
-      "fixture": "Estrela x Gil Vicente",
-      "league": "por.1",
-      "kickoff": 1796571000,
+      "fixture": "Sevilla x Málaga",
+      "league": "esp.1",
+      "kickoff": 1796673600,
       "reason": "no_verified_public_1x2"
     },
     {
-      "fixture": "FC Famalicao x Académico de Viseu",
-      "league": "por.1",
-      "kickoff": 1796589000,
+      "fixture": "Venezia x Sassuolo",
+      "league": "ita.1",
+      "kickoff": 1796664600,
       "reason": "no_verified_public_1x2"
     },
     {
-      "fixture": "Independiente Medellín x Atlético Nacional",
-      "league": "col.1",
-      "kickoff": 1796599800,
+      "fixture": "Fiorentina x Cagliari",
+      "league": "ita.1",
+      "kickoff": 1796672700,
       "reason": "no_verified_public_1x2"
     }
   ],
