@@ -2,9 +2,9 @@
 
 **CONFIDENCIAL:** este painel inclui dados financeiros. Mantenha o repositório GitHub privado.
 
-Atualizado pelo GitHub Actions. Último status da coleta: **2026-12-07T12:24:10.606984+00:00**.
+Atualizado pelo GitHub Actions. Último status da coleta: **2026-12-07T15:16:30.578340+00:00**.
 
-Fontes da última execução: **ESPN**. Jogos ao vivo encontrados: **0**.
+Fontes da última execução: **ESPN**. Jogos ao vivo encontrados: **1**.
 
 **Importante:** odds 1X2 reais podem ser salvas por outro módulo; sinais EV+ só existem quando há modelo com dados anteriores ao jogo. P/L da Bolsa é histórico independente, não resultado dos sinais.
 
@@ -137,7 +137,7 @@ Fontes da última execução: **ESPN**. Jogos ao vivo encontrados: **0**.
 | 2026-12-07 | Viborg FF × Sønderjyske Fodbold | 0-0 | 0 | Match Odds 1X2: Casa 1,42, Empate 5,00, Fora 6,50 |
 | 2026-12-07 | Guiseley × Notts County | 0-0 | 0 | Match Odds 1X2: Casa 5,75, Empate 4,50, Fora 1,54 |
 | 2026-12-07 | Sevilla × Málaga | 0-0 | 0 | Match Odds 1X2: Casa 1,45, Empate 4,60, Fora 7,00 |
-| 2026-12-07 | Burgos × Cádiz | 0-0 | 0 | Match Odds 1X2: Casa 2,00, Empate 3,35, Fora 3,75 |
+| 2026-12-07 | Burgos × Cádiz | 0-0 | 0 | Chutes no alvo: 0.0×0.0; Match Odds 1X2: Casa 2,00, Empate 3,35, Fora 3,75 |
 | 2026-12-07 | Córdoba × Las Palmas | 0-0 | 0 | Match Odds 1X2: Casa 1,77, Empate 4,10, Fora 4,00 |
 | 2026-12-07 | Rodez Aveyron × Stade de Reims | 0-0 | 0 | Match Odds 1X2: Casa 2,90, Empate 3,55, Fora 2,30 |
 
@@ -262,7 +262,7 @@ Taxa descritiva de observações; sinais dentro da mesma partida podem ser corre
 
 ## Alertas automáticos do NEXUS Original 5.29 — execução na nuvem
 
-**Registros:** 12044 | **Jogos monitorados:** 557 | **Ao vivo:** 0 | **Termômetros recentes:** 0.
+**Registros:** 12044 | **Jogos monitorados:** 557 | **Ao vivo:** 2 | **Termômetros recentes:** 0.
 
 Regra proveniente do motor 5.29; scouts acumulados são fotografias, não o minuto real de um lance. Nenhuma odd ao vivo ou EV+ é deduzida de pressão. Registro com PC desligado: GitHub Actions.
 
@@ -372,7 +372,7 @@ Regra proveniente do motor 5.29; scouts acumulados são fotografias, não o minu
 ## Odds verificadas e EV+ experimental
 
 Jogos com odds registradas nos ultimos dias: **128**.
-Novas cotacoes capturadas na ultima execucao: **18**.
+Novas cotacoes capturadas na ultima execucao: **0**.
 Sinais pendentes: **0**. Sinais liquidados: **0**. Acertos entre liquidados: **0**.
 Um EV+ estimado nao garante lucro; sem odds e probabilidade validas nenhum sinal e fabricado.
 
