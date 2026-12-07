@@ -17,7 +17,14 @@ NOW=datetime.now(timezone.utc)
 DAY=NOW.astimezone(BR).date().isoformat()
 DEADLINE=time.monotonic()+(105 if os.getenv('NEXUS_MODE','').lower()=='live' else 82)
 LIVE_MODE=os.getenv('NEXUS_MODE','').lower()=='live'
-LEAGUES=('bra.1','bra.2','eng.1','eng.2','ned.2','ksa.1','esp.1','ita.1','ger.1','fra.1','arg.1','usa.1','col.1','uefa.champions','uefa.europa.conf','conmebol.libertadores')
+# Reserva ESPN (pública) quando o FotMob falha — desde 01/12/2026 ele responde 401.
+# Cobre todas as ligas que o NEXUS mapeia para a ESPN (espn_scoreboard_odds.FOTMOB_TO_ESPN).
+LEAGUES=('bra.1','bra.2','eng.1','eng.2','ned.2','ksa.1','esp.1','ita.1','ger.1','fra.1','arg.1',
+         'usa.1','col.1','uefa.champions','uefa.europa.conf','conmebol.libertadores','aut.1','bel.1',
+         'bra.copa_do_brazil','chi.1','conmebol.sudamericana','den.1','ecu.1','eng.3','eng.4','eng.fa',
+         'esp.2','esp.copa_del_rey','fifa.friendly','fifa.world','fra.2','ger.2','gre.1','ita.2','jpn.1',
+         'mex.1','ned.1','nor.1','per.1','por.1','sco.1','sui.1','swe.1','tur.1','uefa.europa','uru.1',
+         'usa.usl.1')
 
 def fetch(url,timeout=7):
     req=Request(url,headers={'User-Agent':'Mozilla/5.0 (compatible; NEXUS/5.27)','Accept':'application/json','Referer':'https://www.fotmob.com/'})

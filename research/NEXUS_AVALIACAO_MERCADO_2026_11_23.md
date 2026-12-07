@@ -50,3 +50,16 @@ Script: `research/elo_history_study.py` (`MIN=30 python3 research/elo_history_st
 | MIN=15, com odd | 47 | 0,6062 | **0,5883** | 0,5243 |
 
 Melhora clara onde há histórico, mas com amostra pequena: o período de teste coincide com a data fifa. Ainda abaixo do mercado. **Não promovido.** Reavaliar com algumas semanas de rodadas de liga; se o ganho se mantiver com n ≥ 200 jogos com odd e sem piora nos mercados de gols, promover o Elo para as ligas com histórico.
+
+## 5. Reavaliação do Elo — 07/12/2026 (regra: n ≥ 200 jogos com odd e sem piora em gols)
+Histórico disponível: 1.487 jogos com previsão e resultado, 534 com odd verificada antes do apito. OpenFootball rebaixado (59 arquivos, 17 ligas, 2022/23–2026/27).
+
+| Teste (não visto) | n | Atual | Elo | Mercado |
+|---|---|---|---|---|
+| MIN=15, todos | 595 | 0,6208 | 0,6192 | — |
+| MIN=15, com odd | 272 | 0,6353 | 0,6348 | 0,5927 |
+| MIN=15, com odd e histórico longo | 33 | 0,6491 | 0,6451 | 0,6038 |
+| MIN=30, com odd | 272 | 0,6353 | 0,6354 | 0,5927 |
+| MIN=30, com odd e histórico longo | 24 | 0,6581 | 0,6598 | 0,6351 |
+
+**Não promovido.** Com n=272 jogos com odd o ganho é nulo (−0,0005 / +0,0001). Onde há histórico longo a amostra é pequena (24–33) e o sinal se inverte entre cortes. Mercados de gols não mudam (o Elo só altera o 1X2). Limite principal: o histórico diário guarda só 30 dias, e a fonte FotMob responde 401 desde 01/12/2026, o que reduz jogos novos com ID de liga.
