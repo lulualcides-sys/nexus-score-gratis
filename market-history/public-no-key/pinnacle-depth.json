@@ -1,133 +1,133 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-07T00:20:36.535954+00:00",
-  "bookmaker_snapshot_at": "2026-12-07T00:20:35.372572+00:00",
+  "checked_at": "2026-12-07T13:43:23.577945+00:00",
+  "bookmaker_snapshot_at": "2026-12-07T13:43:22.454477+00:00",
   "status": "fresh",
-  "matches_catalogued": 15,
-  "matches_with_priced_markets": 15,
-  "odds_eligible_for_quality": 1364,
-  "invalid_quote_records": 4,
-  "complete_market_lines": 667,
+  "matches_catalogued": 5,
+  "matches_with_priced_markets": 5,
+  "odds_eligible_for_quality": 502,
+  "invalid_quote_records": 2,
+  "complete_market_lines": 246,
   "incomplete_market_lines": 0,
   "families": {
     "asian_handicap": {
-      "games": 15,
-      "odds": 322,
-      "complete_lines": 161,
+      "games": 5,
+      "odds": 122,
+      "complete_lines": 61,
       "incomplete_lines": 0,
-      "median_overround_pct": 3.61
+      "median_overround_pct": 3.81
     },
     "first_half_goals": {
-      "games": 15,
-      "odds": 196,
-      "complete_lines": 98,
+      "games": 5,
+      "odds": 74,
+      "complete_lines": 37,
       "incomplete_lines": 0,
-      "median_overround_pct": 5.23
+      "median_overround_pct": 5.29
     },
     "first_half_handicap": {
-      "games": 15,
-      "odds": 170,
-      "complete_lines": 85,
+      "games": 5,
+      "odds": 62,
+      "complete_lines": 31,
       "incomplete_lines": 0,
-      "median_overround_pct": 4.28
+      "median_overround_pct": 3.76
     },
     "first_half_team_goals": {
-      "games": 15,
-      "odds": 60,
-      "complete_lines": 30,
+      "games": 5,
+      "odds": 20,
+      "complete_lines": 10,
       "incomplete_lines": 0,
-      "median_overround_pct": 5.24
+      "median_overround_pct": 4.88
     },
     "half_time": {
-      "games": 15,
-      "odds": 45,
-      "complete_lines": 15,
+      "games": 5,
+      "odds": 15,
+      "complete_lines": 5,
       "incomplete_lines": 0,
-      "median_overround_pct": 3.96
+      "median_overround_pct": 3.53
     },
     "match_odds": {
-      "games": 15,
-      "odds": 45,
-      "complete_lines": 15,
+      "games": 5,
+      "odds": 15,
+      "complete_lines": 5,
       "incomplete_lines": 0,
       "median_overround_pct": 3.14
     },
     "team_goals": {
-      "games": 15,
-      "odds": 158,
-      "complete_lines": 79,
+      "games": 5,
+      "odds": 56,
+      "complete_lines": 28,
       "incomplete_lines": 0,
-      "median_overround_pct": 5.15
+      "median_overround_pct": 5.16
     },
     "total_goals": {
-      "games": 15,
-      "odds": 368,
-      "complete_lines": 184,
+      "games": 5,
+      "odds": 138,
+      "complete_lines": 69,
       "incomplete_lines": 0,
-      "median_overround_pct": 4.28
+      "median_overround_pct": 4.71
     }
   },
   "examples": [
     {
-      "fixture": "Venezia x Sassuolo",
+      "fixture": "Liverpool x Porto",
       "market_family": "match_odds",
       "raw_market_key": "s;0;m",
       "line_from_market_key": "s;0;m",
-      "observed_at": "2026-12-07T00:20:35.372572+00:00",
+      "observed_at": "2026-12-07T13:43:22.454477+00:00",
       "selections": {
-        "home": 2.3,
-        "away": 3.25,
-        "draw": 3.47
+        "home": 1.5,
+        "away": 6.19,
+        "draw": 4.85
       },
-      "overround_pct": 3.07
+      "overround_pct": 3.44
     },
     {
-      "fixture": "Venezia x Sassuolo",
-      "market_family": "asian_handicap",
-      "raw_market_key": "s;0;s;-0.25",
-      "line_from_market_key": "s;0;s;-0.25",
-      "observed_at": "2026-12-07T00:20:35.372572+00:00",
-      "selections": {
-        "home": 1.9901,
-        "away": 1.9174
-      },
-      "overround_pct": 2.4
-    },
-    {
-      "fixture": "Venezia x Sassuolo",
+      "fixture": "Liverpool x Porto",
       "market_family": "asian_handicap",
       "raw_market_key": "s;0;s;-1.25",
       "line_from_market_key": "s;0;s;-1.25",
-      "observed_at": "2026-12-07T00:20:35.372572+00:00",
+      "observed_at": "2026-12-07T13:43:22.454477+00:00",
       "selections": {
-        "home": 4.01,
-        "away": 1.2717
+        "home": 2.07,
+        "away": 1.8475
       },
-      "overround_pct": 3.57
+      "overround_pct": 2.44
     },
     {
-      "fixture": "Venezia x Sassuolo",
+      "fixture": "Liverpool x Porto",
       "market_family": "asian_handicap",
-      "raw_market_key": "s;0;s;-1.0",
-      "line_from_market_key": "s;0;s;-1.0",
-      "observed_at": "2026-12-07T00:20:35.372572+00:00",
+      "raw_market_key": "s;0;s;-2.25",
+      "line_from_market_key": "s;0;s;-2.25",
+      "observed_at": "2026-12-07T13:43:22.454477+00:00",
       "selections": {
-        "home": 3.55,
-        "away": 1.3257
+        "home": 3.85,
+        "away": 1.2778
       },
-      "overround_pct": 3.6
+      "overround_pct": 4.23
     },
     {
-      "fixture": "Venezia x Sassuolo",
+      "fixture": "Liverpool x Porto",
       "market_family": "asian_handicap",
-      "raw_market_key": "s;0;s;-0.75",
-      "line_from_market_key": "s;0;s;-0.75",
-      "observed_at": "2026-12-07T00:20:35.372572+00:00",
+      "raw_market_key": "s;0;s;-2.0",
+      "line_from_market_key": "s;0;s;-2.0",
+      "observed_at": "2026-12-07T13:43:22.454477+00:00",
       "selections": {
-        "home": 2.72,
-        "away": 1.5051
+        "home": 3.45,
+        "away": 1.3279
       },
-      "overround_pct": 3.21
+      "overround_pct": 4.29
+    },
+    {
+      "fixture": "Liverpool x Porto",
+      "market_family": "asian_handicap",
+      "raw_market_key": "s;0;s;-1.75",
+      "line_from_market_key": "s;0;s;-1.75",
+      "observed_at": "2026-12-07T13:43:22.454477+00:00",
+      "selections": {
+        "home": 2.7,
+        "away": 1.4854
+      },
+      "overround_pct": 4.36
     }
   ],
   "limits": "Sem mercados de cartões/escanteios comprovados, sem volume de bolsa negociado em BRL, sem margem positiva garantida e sem execução."
