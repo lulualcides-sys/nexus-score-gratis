@@ -1,31 +1,25 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-06T23:20:05.813799+00:00",
+  "checked_at": "2026-12-07T04:30:56.265061+00:00",
   "boards_requested": 10,
   "boards_ok": 10,
-  "priority_fixtures_seen": 10,
-  "created_games": 3,
-  "new_quotes": 9,
-  "summary_checks": 3,
-  "summary_with_prices": 3,
+  "priority_fixtures_seen": 5,
+  "created_games": 2,
+  "new_quotes": 0,
+  "summary_checks": 0,
+  "summary_with_prices": 0,
   "errors": [],
   "missing_quote_fixtures": [
     {
-      "fixture": "Sevilla x Málaga",
-      "league": "esp.1",
-      "kickoff": 1796673600,
+      "fixture": "América de Cali x Atlético Bucaramanga",
+      "league": "col.1",
+      "kickoff": 1796778900,
       "reason": "no_verified_public_1x2"
     },
     {
-      "fixture": "Venezia x Sassuolo",
-      "league": "ita.1",
-      "kickoff": 1796664600,
-      "reason": "no_verified_public_1x2"
-    },
-    {
-      "fixture": "Fiorentina x Cagliari",
-      "league": "ita.1",
-      "kickoff": 1796672700,
+      "fixture": "Millonarios x Deportivo Cali",
+      "league": "col.1",
+      "kickoff": 1796778900,
       "reason": "no_verified_public_1x2"
     }
   ],
