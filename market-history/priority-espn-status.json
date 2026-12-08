@@ -1,19 +1,97 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-07T16:04:32.308290+00:00",
+  "checked_at": "2026-12-08T05:00:23.857911+00:00",
   "boards_requested": 10,
   "boards_ok": 10,
-  "priority_fixtures_seen": 4,
-  "created_games": 0,
-  "new_quotes": 9,
-  "summary_checks": 3,
-  "summary_with_prices": 3,
+  "priority_fixtures_seen": 21,
+  "created_games": 10,
+  "new_quotes": 0,
+  "summary_checks": 0,
+  "summary_with_prices": 0,
   "errors": [],
   "missing_quote_fixtures": [
     {
-      "fixture": "Alverca x Moreirense",
-      "league": "por.1",
-      "kickoff": 1796674500,
+      "fixture": "Viking FK x Feyenoord Rotterdam",
+      "league": "uefa.champions",
+      "kickoff": 1796751900,
+      "reason": "no_verified_public_1x2"
+    },
+    {
+      "fixture": "AS Roma x Sporting CP",
+      "league": "uefa.champions",
+      "kickoff": 1796760000,
+      "reason": "no_verified_public_1x2"
+    },
+    {
+      "fixture": "Bayern Munich x Slavia Prague",
+      "league": "uefa.champions",
+      "kickoff": 1796760000,
+      "reason": "no_verified_public_1x2"
+    },
+    {
+      "fixture": "Millonarios x Deportivo Cali",
+      "league": "col.1",
+      "kickoff": 1796778900,
+      "reason": "no_verified_public_1x2"
+    },
+    {
+      "fixture": "Real Betis x Como",
+      "league": "uefa.champions",
+      "kickoff": 1796838300,
+      "reason": "no_verified_public_1x2"
+    },
+    {
+      "fixture": "Slovan Bratislava x Shakhtar Donetsk",
+      "league": "uefa.champions",
+      "kickoff": 1796838300,
+      "reason": "no_verified_public_1x2"
+    },
+    {
+      "fixture": "Arsenal x Real Madrid",
+      "league": "uefa.champions",
+      "kickoff": 1796846400,
+      "reason": "no_verified_public_1x2"
+    },
+    {
+      "fixture": "Borussia Dortmund x Internazionale",
+      "league": "uefa.champions",
+      "kickoff": 1796846400,
+      "reason": "no_verified_public_1x2"
+    },
+    {
+      "fixture": "LASK Linz x Fenerbahce",
+      "league": "uefa.champions",
+      "kickoff": 1796846400,
+      "reason": "no_verified_public_1x2"
+    },
+    {
+      "fixture": "Lens x Bodo/Glimt",
+      "league": "uefa.champions",
+      "kickoff": 1796846400,
+      "reason": "no_verified_public_1x2"
+    },
+    {
+      "fixture": "Liverpool x FC Porto",
+      "league": "uefa.champions",
+      "kickoff": 1796846400,
+      "reason": "no_verified_public_1x2"
+    },
+    {
+      "fixture": "PSV Eindhoven x Atlético Madrid",
+      "league": "uefa.champions",
+      "kickoff": 1796846400,
+      "reason": "no_verified_public_1x2"
+    },
+    {
+      "fixture": "VfB Stuttgart x Lille",
+      "league": "uefa.champions",
+      "kickoff": 1796846400,
+      "reason": "no_verified_public_1x2"
+    },
+    {
+      "fixture": "Rayo Vallecano x Athletic Club",
+      "league": "esp.1",
+      "kickoff": 1796842800,
       "reason": "no_verified_public_1x2"
     }
   ],

@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-07T16:04:35.069165+00:00",
+  "checked_at": "2026-12-08T05:00:26.279112+00:00",
   "status": "ok",
-  "candidates": 7,
-  "checked": 6,
+  "candidates": 0,
+  "checked": 0,
   "games_enriched": 0,
   "observed_statistics_fields": 0,
   "errors": [],
