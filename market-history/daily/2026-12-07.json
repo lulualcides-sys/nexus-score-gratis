@@ -1,0 +1,60 @@
+{
+  "schema": 2,
+  "day": "2026-12-07",
+  "generated_at": "2026-12-08T14:26:37+00:00",
+  "games": 106,
+  "finished": 106,
+  "live": 0,
+  "scheduled": 0,
+  "quotes_verified": 99,
+  "games_with_verified_odds": 14,
+  "liquidity_minimum_brl": 3000,
+  "liquidity_qualified_games": 0,
+  "liquidity_below_games": 0,
+  "liquidity_unknown_games": 106,
+  "qualified_game_quotes_verified": 0,
+  "market_families_catalogued": 27,
+  "market_families_with_verified_prices": 4,
+  "market_families_quoted": {
+    "match_odds": 73,
+    "asian_handicap": 14,
+    "total_goals": 10,
+    "both_teams_to_score": 2
+  },
+  "market_names_quoted": {
+    "1x2": 73,
+    "over_under_25": 4,
+    "over_under_35": 4,
+    "ah_m05": 4,
+    "ah_p05": 4,
+    "ah_0": 4,
+    "over_under_15": 2,
+    "btts": 2,
+    "ah_m1": 2
+  },
+  "bookmakers": {
+    "DraftKings": 70,
+    "Pinnacle": 17,
+    "Bet365": 12
+  },
+  "sports_sources": {
+    "FotMob": 89,
+    "ESPN": 17
+  },
+  "results": {
+    "1x2_home": 57,
+    "over_2_5_yes": 62,
+    "btts_yes": 64,
+    "corners_9_5_no": 26,
+    "cards_4_5_yes": 21,
+    "sot_7_5_yes": 45,
+    "corners_9_5_yes": 19,
+    "cards_4_5_no": 29,
+    "1x2_draw": 24,
+    "over_2_5_no": 44,
+    "sot_7_5_no": 9,
+    "btts_no": 42,
+    "1x2_away": 25
+  },
+  "note": "Resultados esportivos e odds observadas; sem operação, ROI ou P/L validado."
+}
