@@ -2,9 +2,9 @@
 
 **CONFIDENCIAL:** este painel inclui dados financeiros. Mantenha o repositório GitHub privado.
 
-Atualizado pelo GitHub Actions. Último status da coleta: **2026-12-08T04:26:18.947931+00:00**.
+Atualizado pelo GitHub Actions. Último status da coleta: **2026-12-08T16:41:27.984175+00:00**.
 
-Fontes da última execução: **FotMob**. Jogos ao vivo encontrados: **0**.
+Fontes da última execução: **ESPN**. Jogos ao vivo encontrados: **1**.
 
 **Importante:** odds 1X2 reais podem ser salvas por outro módulo; sinais EV+ só existem quando há modelo com dados anteriores ao jogo. P/L da Bolsa é histórico independente, não resultado dos sinais.
 
@@ -131,15 +131,15 @@ Fontes da última execução: **FotMob**. Jogos ao vivo encontrados: **0**.
 | 2026-12-08 | Blackburn Rovers × Norwich City | 0-0 | 0 | Match Odds 1X2: Casa 3,30, Empate 3,70, Fora 2,10 |
 | 2026-12-08 | Birmingham City × Watford | 0-0 | 0 | Match Odds 1X2: Casa 1,47, Empate 4,70, Fora 6,50 |
 | 2026-12-08 | Sampdoria × Modena | 0-0 | 0 | Match Odds 1X2: Casa 3,35, Empate 3,30, Fora 2,20 |
-| 2026-12-08 | Vicenza × Mantova | 0-0 | 0 | Match Odds 1X2: Casa 3,35, Empate 3,55, Fora 2,10 |
-| 2026-12-08 | Carrarese × Pisa | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-08 | Benevento × Padova | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-08 | Ascoli × Juve Stabia | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-08 | VVV-Venlo × RKC Waalwijk | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-08 | Vicenza × Mantova | 1-4 | 0 | Chutes no alvo: 4.0×11.0; Match Odds 1X2: Casa 3,35, Empate 3,55, Fora 2,10 |
+| 2026-12-08 | Carrarese × Pisa | 2-0 | 0 | Chutes no alvo: 3.0×2.0 |
+| 2026-12-08 | Benevento × Padova | 3-1 | 0 | Chutes no alvo: 7.0×3.0; Match Odds 1X2: Casa 1,54, Empate 4,20, Fora 6,00 |
+| 2026-12-08 | Ascoli × Juve Stabia | 1-1 | 0 | Chutes no alvo: 2.0×3.0 |
+| 2026-12-08 | VVV-Venlo × RKC Waalwijk | 0-0 | 0 | Match Odds 1X2: Casa 2,50, Empate 4,00, Fora 2,45 |
 | 2026-12-08 | Universitario × Alianza Lima | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-08 | Bayern Munich × Slavia Prague | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-08 | Barcelona × Manchester City | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-08 | Aston Villa × Paris Saint-Germain | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-08 | Bayern Munich × Slavia Prague | 0-0 | 0 | Match Odds 1X2: Casa 1,19, Empate 8,00, Fora 12,00 |
+| 2026-12-08 | Barcelona × Manchester City | 0-0 | 0 | Match Odds 1X2: Casa 2,00, Empate 4,20, Fora 3,15 |
+| 2026-12-08 | Aston Villa × Paris Saint-Germain | 0-0 | 0 | Match Odds 1X2: Casa 3,50, Empate 3,90, Fora 2,00 |
 
 ## P/L real por mercado — Bolsa de Aposta
 
@@ -262,7 +262,7 @@ Taxa descritiva de observações; sinais dentro da mesma partida podem ser corre
 
 ## Alertas automáticos do NEXUS Original 5.29 — execução na nuvem
 
-**Registros:** 12044 | **Jogos monitorados:** 781 | **Ao vivo:** 0 | **Termômetros recentes:** 0.
+**Registros:** 12044 | **Jogos monitorados:** 781 | **Ao vivo:** 1 | **Termômetros recentes:** 0.
 
 Regra proveniente do motor 5.29; scouts acumulados são fotografias, não o minuto real de um lance. Nenhuma odd ao vivo ou EV+ é deduzida de pressão. Registro com PC desligado: GitHub Actions.
 
@@ -371,8 +371,8 @@ Regra proveniente do motor 5.29; scouts acumulados são fotografias, não o minu
 
 ## Odds verificadas e EV+ experimental
 
-Jogos com odds registradas nos ultimos dias: **119**.
-Novas cotacoes capturadas na ultima execucao: **36**.
+Jogos com odds registradas nos ultimos dias: **133**.
+Novas cotacoes capturadas na ultima execucao: **3**.
 Sinais pendentes: **0**. Sinais liquidados: **0**. Acertos entre liquidados: **0**.
 Um EV+ estimado nao garante lucro; sem odds e probabilidade validas nenhum sinal e fabricado.
 
