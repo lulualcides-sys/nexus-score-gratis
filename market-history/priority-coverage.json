@@ -1,19 +1,19 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-08T16:39:54.580905+00:00",
+  "checked_at": "2026-12-09T02:12:49.048559+00:00",
   "horizon_hours": 48,
-  "important_games": 28,
-  "verified_bookmaker_games": 11,
+  "important_games": 15,
+  "verified_bookmaker_games": 2,
   "indicative_only_games": 0,
-  "missing_bookmaker_price_games": 17,
+  "missing_bookmaker_price_games": 13,
   "games_with_corners_stats": 0,
   "games_with_yellow_cards_stats": 0,
   "games_with_shots_on_target_stats": 0,
   "tipsaudit": {
     "status": "checked",
-    "matched": 10,
+    "matched": 7,
     "indicative": 0,
-    "new_priority": 4
+    "new_priority": 1
   },
   "pinnacle_guest": {
     "status": "stale",
@@ -38,354 +38,6 @@
   },
   "priority_fixtures": [
     {
-      "home": "Viking",
-      "away": "Feyenoord",
-      "league": "Champions League",
-      "league_code": "uefa.champions",
-      "kickoff_unix": 1796751900.0,
-      "phase": "scheduled",
-      "data_sources": [
-        "FotMob"
-      ],
-      "verified_quotes": 0,
-      "observed_corner_counts": false,
-      "observed_card_counts": false,
-      "observed_shots_on_counts": false,
-      "boxscore_stats_source": "",
-      "indicative_bookmaker_quotes": [],
-      "fair_odds_modelled": {
-        "home": 2.23,
-        "draw": 4.21,
-        "away": 3.18
-      },
-      "tipsaudit_source_url": "https://tipsaudit.com/match/22826/viking-vs-feyenoord-2026-12-08",
-      "tipsaudit_id": "22826",
-      "source_confirmed": "NEXUS or ESPN",
-      "coverage": "no_bookmaker_price"
-    },
-    {
-      "home": "Viking FK",
-      "away": "Feyenoord Rotterdam",
-      "league": "uefa.champions",
-      "league_code": "uefa.champions",
-      "kickoff_unix": 1796751900.0,
-      "phase": "scheduled",
-      "data_sources": [
-        "ESPN"
-      ],
-      "verified_quotes": 6,
-      "observed_corner_counts": false,
-      "observed_card_counts": false,
-      "observed_shots_on_counts": false,
-      "boxscore_stats_source": "",
-      "indicative_bookmaker_quotes": [],
-      "fair_odds_modelled": null,
-      "tipsaudit_source_url": null,
-      "tipsaudit_id": null,
-      "source_confirmed": "NEXUS or ESPN",
-      "coverage": "verified_price"
-    },
-    {
-      "home": "Villarreal",
-      "away": "Sabah FK",
-      "league": "uefa.champions",
-      "league_code": "uefa.champions",
-      "kickoff_unix": 1796751900.0,
-      "phase": "scheduled",
-      "data_sources": [
-        "ESPN",
-        "FotMob"
-      ],
-      "verified_quotes": 9,
-      "observed_corner_counts": false,
-      "observed_card_counts": false,
-      "observed_shots_on_counts": false,
-      "boxscore_stats_source": "",
-      "indicative_bookmaker_quotes": [],
-      "fair_odds_modelled": null,
-      "tipsaudit_source_url": null,
-      "tipsaudit_id": null,
-      "source_confirmed": "NEXUS or ESPN",
-      "coverage": "verified_price"
-    },
-    {
-      "home": "Villarreal",
-      "away": "Sabah FA",
-      "kickoff_unix": 1796751900.0,
-      "league": "UEFA Champions League",
-      "league_code": "uefa.champions",
-      "phase": "unknown",
-      "verified_quotes": 0,
-      "indicative_bookmaker_quotes": [],
-      "fair_odds_modelled": {
-        "home": 1.2,
-        "draw": 9.58,
-        "away": 16.99
-      },
-      "tipsaudit_source_url": "https://tipsaudit.com/match/22827/villarreal-vs-sabah-fa-2026-12-08",
-      "tipsaudit_id": "22827",
-      "source_confirmed": "TipsAudit schedule only",
-      "data_sources": [
-        "TipsAudit"
-      ],
-      "coverage": "no_bookmaker_price"
-    },
-    {
-      "home": "AEK Athens",
-      "away": "Galatasaray",
-      "league": "uefa.champions",
-      "league_code": "uefa.champions",
-      "kickoff_unix": 1796760000.0,
-      "phase": "scheduled",
-      "data_sources": [
-        "ESPN",
-        "FotMob"
-      ],
-      "verified_quotes": 9,
-      "observed_corner_counts": false,
-      "observed_card_counts": false,
-      "observed_shots_on_counts": false,
-      "boxscore_stats_source": "",
-      "indicative_bookmaker_quotes": [],
-      "fair_odds_modelled": null,
-      "tipsaudit_source_url": null,
-      "tipsaudit_id": null,
-      "source_confirmed": "NEXUS or ESPN",
-      "coverage": "verified_price"
-    },
-    {
-      "home": "AS Roma",
-      "away": "Sporting CP",
-      "league": "uefa.champions",
-      "league_code": "uefa.champions",
-      "kickoff_unix": 1796760000.0,
-      "phase": "scheduled",
-      "data_sources": [
-        "ESPN"
-      ],
-      "verified_quotes": 4,
-      "observed_corner_counts": false,
-      "observed_card_counts": false,
-      "observed_shots_on_counts": false,
-      "boxscore_stats_source": "",
-      "indicative_bookmaker_quotes": [],
-      "fair_odds_modelled": null,
-      "tipsaudit_source_url": null,
-      "tipsaudit_id": null,
-      "source_confirmed": "NEXUS or ESPN",
-      "coverage": "verified_price"
-    },
-    {
-      "home": "Aston Villa",
-      "away": "Paris Saint-Germain",
-      "league": "uefa.champions",
-      "league_code": "uefa.champions",
-      "kickoff_unix": 1796760000.0,
-      "phase": "scheduled",
-      "data_sources": [
-        "ESPN",
-        "FotMob"
-      ],
-      "verified_quotes": 6,
-      "observed_corner_counts": false,
-      "observed_card_counts": false,
-      "observed_shots_on_counts": false,
-      "boxscore_stats_source": "",
-      "indicative_bookmaker_quotes": [],
-      "fair_odds_modelled": null,
-      "tipsaudit_source_url": null,
-      "tipsaudit_id": null,
-      "source_confirmed": "NEXUS or ESPN",
-      "coverage": "verified_price"
-    },
-    {
-      "home": "Barcelona",
-      "away": "Manchester City",
-      "league": "uefa.champions",
-      "league_code": "uefa.champions",
-      "kickoff_unix": 1796760000.0,
-      "phase": "scheduled",
-      "data_sources": [
-        "ESPN",
-        "FotMob"
-      ],
-      "verified_quotes": 6,
-      "observed_corner_counts": false,
-      "observed_card_counts": false,
-      "observed_shots_on_counts": false,
-      "boxscore_stats_source": "",
-      "indicative_bookmaker_quotes": [],
-      "fair_odds_modelled": {
-        "home": 2.11,
-        "draw": 4.42,
-        "away": 3.34
-      },
-      "tipsaudit_source_url": "https://tipsaudit.com/match/22837/barcelona-vs-manchester-city-2026-12-08",
-      "tipsaudit_id": "22837",
-      "source_confirmed": "NEXUS or ESPN",
-      "coverage": "verified_price"
-    },
-    {
-      "home": "Bayern Munich",
-      "away": "Slavia Prague",
-      "league": "uefa.champions",
-      "league_code": "uefa.champions",
-      "kickoff_unix": 1796760000.0,
-      "phase": "scheduled",
-      "data_sources": [
-        "ESPN"
-      ],
-      "verified_quotes": 4,
-      "observed_corner_counts": false,
-      "observed_card_counts": false,
-      "observed_shots_on_counts": false,
-      "boxscore_stats_source": "",
-      "indicative_bookmaker_quotes": [],
-      "fair_odds_modelled": null,
-      "tipsaudit_source_url": null,
-      "tipsaudit_id": null,
-      "source_confirmed": "NEXUS or ESPN",
-      "coverage": "verified_price"
-    },
-    {
-      "home": "Bayern München",
-      "away": "Slavia Prague",
-      "league": "Champions League",
-      "league_code": "uefa.champions",
-      "kickoff_unix": 1796760000.0,
-      "phase": "scheduled",
-      "data_sources": [
-        "FotMob"
-      ],
-      "verified_quotes": 0,
-      "observed_corner_counts": false,
-      "observed_card_counts": false,
-      "observed_shots_on_counts": false,
-      "boxscore_stats_source": "",
-      "indicative_bookmaker_quotes": [],
-      "fair_odds_modelled": null,
-      "tipsaudit_source_url": null,
-      "tipsaudit_id": null,
-      "source_confirmed": "NEXUS or ESPN",
-      "coverage": "no_bookmaker_price"
-    },
-    {
-      "home": "Bayern München",
-      "away": "Slavia Praha",
-      "kickoff_unix": 1796760000.0,
-      "league": "UEFA Champions League",
-      "league_code": "uefa.champions",
-      "phase": "unknown",
-      "verified_quotes": 0,
-      "indicative_bookmaker_quotes": [],
-      "fair_odds_modelled": {
-        "home": 1.2,
-        "draw": 9.52,
-        "away": 15.62
-      },
-      "tipsaudit_source_url": "https://tipsaudit.com/match/22838/bayern-munchen-vs-slavia-praha-2026-12-08",
-      "tipsaudit_id": "22838",
-      "source_confirmed": "TipsAudit schedule only",
-      "data_sources": [
-        "TipsAudit"
-      ],
-      "coverage": "no_bookmaker_price"
-    },
-    {
-      "home": "Manchester United",
-      "away": "RB Leipzig",
-      "league": "uefa.champions",
-      "league_code": "uefa.champions",
-      "kickoff_unix": 1796760000.0,
-      "phase": "scheduled",
-      "data_sources": [
-        "ESPN",
-        "FotMob"
-      ],
-      "verified_quotes": 6,
-      "observed_corner_counts": false,
-      "observed_card_counts": false,
-      "observed_shots_on_counts": false,
-      "boxscore_stats_source": "",
-      "indicative_bookmaker_quotes": [],
-      "fair_odds_modelled": {
-        "home": 2.09,
-        "draw": 4.45,
-        "away": 3.37
-      },
-      "tipsaudit_source_url": "https://tipsaudit.com/match/22839/manchester-united-vs-rb-leipzig-2026-12-08",
-      "tipsaudit_id": "22839",
-      "source_confirmed": "NEXUS or ESPN",
-      "coverage": "verified_price"
-    },
-    {
-      "home": "Napoli",
-      "away": "Club Brugge",
-      "league": "uefa.champions",
-      "league_code": "uefa.champions",
-      "kickoff_unix": 1796760000.0,
-      "phase": "scheduled",
-      "data_sources": [
-        "ESPN",
-        "FotMob"
-      ],
-      "verified_quotes": 6,
-      "observed_corner_counts": false,
-      "observed_card_counts": false,
-      "observed_shots_on_counts": false,
-      "boxscore_stats_source": "",
-      "indicative_bookmaker_quotes": [],
-      "fair_odds_modelled": null,
-      "tipsaudit_source_url": null,
-      "tipsaudit_id": null,
-      "source_confirmed": "NEXUS or ESPN",
-      "coverage": "verified_price"
-    },
-    {
-      "home": "Napoli",
-      "away": "Club Brugge KV",
-      "kickoff_unix": 1796760000.0,
-      "league": "UEFA Champions League",
-      "league_code": "uefa.champions",
-      "phase": "unknown",
-      "verified_quotes": 0,
-      "indicative_bookmaker_quotes": [],
-      "fair_odds_modelled": {
-        "home": 1.91,
-        "draw": 4.48,
-        "away": 3.94
-      },
-      "tipsaudit_source_url": "https://tipsaudit.com/match/22836/napoli-vs-club-brugge-kv-2026-12-08",
-      "tipsaudit_id": "22836",
-      "source_confirmed": "TipsAudit schedule only",
-      "data_sources": [
-        "TipsAudit"
-      ],
-      "coverage": "no_bookmaker_price"
-    },
-    {
-      "home": "Roma",
-      "away": "Sporting CP",
-      "league": "Champions League",
-      "league_code": "uefa.champions",
-      "kickoff_unix": 1796760000.0,
-      "phase": "scheduled",
-      "data_sources": [
-        "FotMob"
-      ],
-      "verified_quotes": 0,
-      "observed_corner_counts": false,
-      "observed_card_counts": false,
-      "observed_shots_on_counts": false,
-      "boxscore_stats_source": "",
-      "indicative_bookmaker_quotes": [],
-      "fair_odds_modelled": null,
-      "tipsaudit_source_url": null,
-      "tipsaudit_id": null,
-      "source_confirmed": "NEXUS or ESPN",
-      "coverage": "no_bookmaker_price"
-    },
-    {
       "home": "Real Betis",
       "away": "Como",
       "league": "Champions League",
@@ -402,9 +54,9 @@
       "boxscore_stats_source": "",
       "indicative_bookmaker_quotes": [],
       "fair_odds_modelled": {
-        "home": 2.65,
-        "draw": 4.05,
-        "away": 2.66
+        "home": 2.6,
+        "draw": 4.09,
+        "away": 2.7
       },
       "tipsaudit_source_url": "https://tipsaudit.com/match/22943/real-betis-vs-como-2026-12-09",
       "tipsaudit_id": "22943",
@@ -428,8 +80,8 @@
       "boxscore_stats_source": "",
       "indicative_bookmaker_quotes": [],
       "fair_odds_modelled": {
-        "home": 5.52,
-        "draw": 4.47,
+        "home": 5.57,
+        "draw": 4.43,
         "away": 1.68
       },
       "tipsaudit_source_url": "https://tipsaudit.com/match/22942/slovan-bratislava-vs-shakhtar-donetsk-2026-12-09",
@@ -491,9 +143,9 @@
       "verified_quotes": 0,
       "indicative_bookmaker_quotes": [],
       "fair_odds_modelled": {
-        "home": 2.54,
-        "draw": 4.03,
-        "away": 2.79
+        "home": 2.59,
+        "draw": 4.0,
+        "away": 2.75
       },
       "tipsaudit_source_url": "https://tipsaudit.com/match/22952/borussia-dortmund-vs-inter-2026-12-09",
       "tipsaudit_id": "22952",
@@ -520,9 +172,9 @@
       "boxscore_stats_source": "",
       "indicative_bookmaker_quotes": [],
       "fair_odds_modelled": {
-        "home": 2.98,
-        "draw": 3.97,
-        "away": 2.43
+        "home": 2.97,
+        "draw": 4.02,
+        "away": 2.42
       },
       "tipsaudit_source_url": "https://tipsaudit.com/match/22950/lask-linz-vs-fenerbahce-2026-12-09",
       "tipsaudit_id": "22950",
@@ -546,9 +198,9 @@
       "boxscore_stats_source": "",
       "indicative_bookmaker_quotes": [],
       "fair_odds_modelled": {
-        "home": 2.42,
-        "draw": 4.14,
-        "away": 2.9
+        "home": 2.52,
+        "draw": 4.08,
+        "away": 2.79
       },
       "tipsaudit_source_url": "https://tipsaudit.com/match/22949/lens-vs-bodoglimt-2026-12-09",
       "tipsaudit_id": "22949",
@@ -574,7 +226,7 @@
       "fair_odds_modelled": {
         "home": 1.52,
         "draw": 5.15,
-        "away": 6.68
+        "away": 6.67
       },
       "tipsaudit_source_url": "https://tipsaudit.com/match/22951/liverpool-vs-fc-porto-2026-12-09",
       "tipsaudit_id": "22951",
@@ -598,9 +250,9 @@
       "boxscore_stats_source": "",
       "indicative_bookmaker_quotes": [],
       "fair_odds_modelled": {
-        "home": 3.58,
-        "draw": 4.42,
-        "away": 2.02
+        "home": 3.78,
+        "draw": 4.38,
+        "away": 1.97
       },
       "tipsaudit_source_url": "https://tipsaudit.com/match/22953/psv-eindhoven-vs-atletico-madrid-2026-12-09",
       "tipsaudit_id": "22953",
@@ -624,9 +276,9 @@
       "boxscore_stats_source": "",
       "indicative_bookmaker_quotes": [],
       "fair_odds_modelled": {
-        "home": 1.99,
-        "draw": 4.2,
-        "away": 3.85
+        "home": 1.97,
+        "draw": 4.23,
+        "away": 3.91
       },
       "tipsaudit_source_url": "https://tipsaudit.com/match/22948/vfb-stuttgart-vs-lille-2026-12-09",
       "tipsaudit_id": "22948",
@@ -665,7 +317,7 @@
       "data_sources": [
         "ESPN"
       ],
-      "verified_quotes": 7,
+      "verified_quotes": 10,
       "observed_corner_counts": false,
       "observed_card_counts": false,
       "observed_shots_on_counts": false,
@@ -687,7 +339,7 @@
       "data_sources": [
         "ESPN"
       ],
-      "verified_quotes": 8,
+      "verified_quotes": 12,
       "observed_corner_counts": false,
       "observed_card_counts": false,
       "observed_shots_on_counts": false,
@@ -698,123 +350,53 @@
       "tipsaudit_id": null,
       "source_confirmed": "NEXUS or ESPN",
       "coverage": "verified_price"
+    },
+    {
+      "home": "Atlético Nacional",
+      "away": "Once Caldas",
+      "league": "Colômbia Primera A",
+      "league_code": "col.1",
+      "kickoff_unix": 1796862600.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "ESPN"
+      ],
+      "verified_quotes": 0,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
+      "indicative_bookmaker_quotes": [],
+      "fair_odds_modelled": null,
+      "tipsaudit_source_url": null,
+      "tipsaudit_id": null,
+      "source_confirmed": "NEXUS or ESPN",
+      "coverage": "no_bookmaker_price"
+    },
+    {
+      "home": "Independiente Santa Fe",
+      "away": "Independiente Medellín",
+      "league": "Colômbia Primera A",
+      "league_code": "col.1",
+      "kickoff_unix": 1796862600.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "ESPN"
+      ],
+      "verified_quotes": 0,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
+      "indicative_bookmaker_quotes": [],
+      "fair_odds_modelled": null,
+      "tipsaudit_source_url": null,
+      "tipsaudit_id": null,
+      "source_confirmed": "NEXUS or ESPN",
+      "coverage": "no_bookmaker_price"
     }
   ],
   "top_missing": [
-    {
-      "home": "Viking",
-      "away": "Feyenoord",
-      "league": "Champions League",
-      "league_code": "uefa.champions",
-      "kickoff_unix": 1796751900.0,
-      "phase": "scheduled",
-      "data_sources": [
-        "FotMob"
-      ],
-      "verified_quotes": 0,
-      "observed_corner_counts": false,
-      "observed_card_counts": false,
-      "observed_shots_on_counts": false,
-      "boxscore_stats_source": "",
-      "indicative_bookmaker_quotes": [],
-      "tipsaudit_source_url": "https://tipsaudit.com/match/22826/viking-vs-feyenoord-2026-12-08",
-      "tipsaudit_id": "22826",
-      "source_confirmed": "NEXUS or ESPN",
-      "coverage": "no_bookmaker_price"
-    },
-    {
-      "home": "Villarreal",
-      "away": "Sabah FA",
-      "kickoff_unix": 1796751900.0,
-      "league": "UEFA Champions League",
-      "league_code": "uefa.champions",
-      "phase": "unknown",
-      "verified_quotes": 0,
-      "indicative_bookmaker_quotes": [],
-      "tipsaudit_source_url": "https://tipsaudit.com/match/22827/villarreal-vs-sabah-fa-2026-12-08",
-      "tipsaudit_id": "22827",
-      "source_confirmed": "TipsAudit schedule only",
-      "data_sources": [
-        "TipsAudit"
-      ],
-      "coverage": "no_bookmaker_price"
-    },
-    {
-      "home": "Bayern München",
-      "away": "Slavia Prague",
-      "league": "Champions League",
-      "league_code": "uefa.champions",
-      "kickoff_unix": 1796760000.0,
-      "phase": "scheduled",
-      "data_sources": [
-        "FotMob"
-      ],
-      "verified_quotes": 0,
-      "observed_corner_counts": false,
-      "observed_card_counts": false,
-      "observed_shots_on_counts": false,
-      "boxscore_stats_source": "",
-      "indicative_bookmaker_quotes": [],
-      "tipsaudit_source_url": null,
-      "tipsaudit_id": null,
-      "source_confirmed": "NEXUS or ESPN",
-      "coverage": "no_bookmaker_price"
-    },
-    {
-      "home": "Bayern München",
-      "away": "Slavia Praha",
-      "kickoff_unix": 1796760000.0,
-      "league": "UEFA Champions League",
-      "league_code": "uefa.champions",
-      "phase": "unknown",
-      "verified_quotes": 0,
-      "indicative_bookmaker_quotes": [],
-      "tipsaudit_source_url": "https://tipsaudit.com/match/22838/bayern-munchen-vs-slavia-praha-2026-12-08",
-      "tipsaudit_id": "22838",
-      "source_confirmed": "TipsAudit schedule only",
-      "data_sources": [
-        "TipsAudit"
-      ],
-      "coverage": "no_bookmaker_price"
-    },
-    {
-      "home": "Napoli",
-      "away": "Club Brugge KV",
-      "kickoff_unix": 1796760000.0,
-      "league": "UEFA Champions League",
-      "league_code": "uefa.champions",
-      "phase": "unknown",
-      "verified_quotes": 0,
-      "indicative_bookmaker_quotes": [],
-      "tipsaudit_source_url": "https://tipsaudit.com/match/22836/napoli-vs-club-brugge-kv-2026-12-08",
-      "tipsaudit_id": "22836",
-      "source_confirmed": "TipsAudit schedule only",
-      "data_sources": [
-        "TipsAudit"
-      ],
-      "coverage": "no_bookmaker_price"
-    },
-    {
-      "home": "Roma",
-      "away": "Sporting CP",
-      "league": "Champions League",
-      "league_code": "uefa.champions",
-      "kickoff_unix": 1796760000.0,
-      "phase": "scheduled",
-      "data_sources": [
-        "FotMob"
-      ],
-      "verified_quotes": 0,
-      "observed_corner_counts": false,
-      "observed_card_counts": false,
-      "observed_shots_on_counts": false,
-      "boxscore_stats_source": "",
-      "indicative_bookmaker_quotes": [],
-      "tipsaudit_source_url": null,
-      "tipsaudit_id": null,
-      "source_confirmed": "NEXUS or ESPN",
-      "coverage": "no_bookmaker_price"
-    },
     {
       "home": "Real Betis",
       "away": "Como",
@@ -1027,6 +609,48 @@
       "league": "La Liga",
       "league_code": "esp.1",
       "kickoff_unix": 1796842800.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "ESPN"
+      ],
+      "verified_quotes": 0,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
+      "indicative_bookmaker_quotes": [],
+      "tipsaudit_source_url": null,
+      "tipsaudit_id": null,
+      "source_confirmed": "NEXUS or ESPN",
+      "coverage": "no_bookmaker_price"
+    },
+    {
+      "home": "Atlético Nacional",
+      "away": "Once Caldas",
+      "league": "Colômbia Primera A",
+      "league_code": "col.1",
+      "kickoff_unix": 1796862600.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "ESPN"
+      ],
+      "verified_quotes": 0,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
+      "indicative_bookmaker_quotes": [],
+      "tipsaudit_source_url": null,
+      "tipsaudit_id": null,
+      "source_confirmed": "NEXUS or ESPN",
+      "coverage": "no_bookmaker_price"
+    },
+    {
+      "home": "Independiente Santa Fe",
+      "away": "Independiente Medellín",
+      "league": "Colômbia Primera A",
+      "league_code": "col.1",
+      "kickoff_unix": 1796862600.0,
       "phase": "scheduled",
       "data_sources": [
         "ESPN"
