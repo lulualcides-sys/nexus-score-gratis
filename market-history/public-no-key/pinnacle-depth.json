@@ -1,133 +1,133 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-09T05:53:21.359642+00:00",
-  "bookmaker_snapshot_at": "2026-12-09T05:53:20.197153+00:00",
+  "checked_at": "2026-12-09T21:15:55.695617+00:00",
+  "bookmaker_snapshot_at": "2026-12-09T21:15:54.572869+00:00",
   "status": "fresh",
-  "matches_catalogued": 7,
-  "matches_with_priced_markets": 7,
-  "odds_eligible_for_quality": 722,
+  "matches_catalogued": 16,
+  "matches_with_priced_markets": 16,
+  "odds_eligible_for_quality": 1726,
   "invalid_quote_records": 0,
-  "complete_market_lines": 354,
+  "complete_market_lines": 847,
   "incomplete_market_lines": 0,
   "families": {
     "asian_handicap": {
-      "games": 7,
-      "odds": 150,
-      "complete_lines": 75,
+      "games": 16,
+      "odds": 410,
+      "complete_lines": 205,
       "incomplete_lines": 0,
-      "median_overround_pct": 3.55
+      "median_overround_pct": 4.68
     },
     "first_half_goals": {
-      "games": 7,
-      "odds": 112,
-      "complete_lines": 56,
+      "games": 16,
+      "odds": 256,
+      "complete_lines": 128,
       "incomplete_lines": 0,
-      "median_overround_pct": 5.28
+      "median_overround_pct": 5.88
     },
     "first_half_handicap": {
-      "games": 7,
-      "odds": 78,
-      "complete_lines": 39,
+      "games": 16,
+      "odds": 206,
+      "complete_lines": 103,
       "incomplete_lines": 0,
-      "median_overround_pct": 4.29
+      "median_overround_pct": 4.8
     },
     "first_half_team_goals": {
-      "games": 7,
-      "odds": 28,
-      "complete_lines": 14,
+      "games": 16,
+      "odds": 64,
+      "complete_lines": 32,
       "incomplete_lines": 0,
-      "median_overround_pct": 5.2
+      "median_overround_pct": 5.26
     },
     "half_time": {
-      "games": 7,
-      "odds": 21,
-      "complete_lines": 7,
+      "games": 16,
+      "odds": 48,
+      "complete_lines": 16,
       "incomplete_lines": 0,
-      "median_overround_pct": 3.85
+      "median_overround_pct": 4.55
     },
     "match_odds": {
-      "games": 7,
-      "odds": 21,
-      "complete_lines": 7,
+      "games": 16,
+      "odds": 48,
+      "complete_lines": 16,
       "incomplete_lines": 0,
-      "median_overround_pct": 3.06
+      "median_overround_pct": 3.81
     },
     "team_goals": {
-      "games": 7,
-      "odds": 92,
-      "complete_lines": 46,
-      "incomplete_lines": 0,
-      "median_overround_pct": 5.1
-    },
-    "total_goals": {
-      "games": 7,
+      "games": 16,
       "odds": 220,
       "complete_lines": 110,
       "incomplete_lines": 0,
-      "median_overround_pct": 4.34
+      "median_overround_pct": 5.72
+    },
+    "total_goals": {
+      "games": 16,
+      "odds": 474,
+      "complete_lines": 237,
+      "incomplete_lines": 0,
+      "median_overround_pct": 5.21
     }
   },
   "examples": [
     {
-      "fixture": "Slovan Bratislava x Shakhtar Donetsk",
+      "fixture": "Rennes x Dinamo Zagreb",
       "market_family": "match_odds",
       "raw_market_key": "s;0;m",
       "line_from_market_key": "s;0;m",
-      "observed_at": "2026-12-09T05:53:20.197153+00:00",
+      "observed_at": "2026-12-09T21:15:54.572869+00:00",
       "selections": {
-        "home": 5.04,
-        "away": 1.6897,
-        "draw": 4.11
+        "home": 1.7576,
+        "away": 4.41,
+        "draw": 4.12
       },
-      "overround_pct": 3.35
+      "overround_pct": 3.84
     },
     {
-      "fixture": "Slovan Bratislava x Shakhtar Donetsk",
+      "fixture": "Rennes x Dinamo Zagreb",
       "market_family": "asian_handicap",
-      "raw_market_key": "s;0;s;0.75",
-      "line_from_market_key": "s;0;s;0.75",
-      "observed_at": "2026-12-09T05:53:20.197153+00:00",
+      "raw_market_key": "s;0;s;-0.75",
+      "line_from_market_key": "s;0;s;-0.75",
+      "observed_at": "2026-12-09T21:15:54.572869+00:00",
       "selections": {
-        "home": 2.03,
-        "away": 1.8772
+        "home": 1.9709,
+        "away": 1.9174
       },
-      "overround_pct": 2.53
+      "overround_pct": 2.89
     },
     {
-      "fixture": "Slovan Bratislava x Shakhtar Donetsk",
+      "fixture": "Rennes x Dinamo Zagreb",
       "market_family": "asian_handicap",
-      "raw_market_key": "s;0;s;-0.25",
-      "line_from_market_key": "s;0;s;-0.25",
-      "observed_at": "2026-12-09T05:53:20.197153+00:00",
+      "raw_market_key": "s;0;s;-1.75",
+      "line_from_market_key": "s;0;s;-1.75",
+      "observed_at": "2026-12-09T21:15:54.572869+00:00",
       "selections": {
-        "home": 4.39,
-        "away": 1.2358
+        "home": 3.63,
+        "away": 1.303
       },
-      "overround_pct": 3.7
+      "overround_pct": 4.29
     },
     {
-      "fixture": "Slovan Bratislava x Shakhtar Donetsk",
+      "fixture": "Rennes x Dinamo Zagreb",
       "market_family": "asian_handicap",
-      "raw_market_key": "s;0;s;0.0",
-      "line_from_market_key": "s;0;s;0.0",
-      "observed_at": "2026-12-09T05:53:20.197153+00:00",
+      "raw_market_key": "s;0;s;-1.5",
+      "line_from_market_key": "s;0;s;-1.5",
+      "observed_at": "2026-12-09T21:15:54.572869+00:00",
       "selections": {
-        "home": 3.83,
-        "away": 1.2874
+        "home": 2.96,
+        "away": 1.4184
       },
-      "overround_pct": 3.79
+      "overround_pct": 4.29
     },
     {
-      "fixture": "Slovan Bratislava x Shakhtar Donetsk",
+      "fixture": "Rennes x Dinamo Zagreb",
       "market_family": "asian_handicap",
-      "raw_market_key": "s;0;s;0.25",
-      "line_from_market_key": "s;0;s;0.25",
-      "observed_at": "2026-12-09T05:53:20.197153+00:00",
+      "raw_market_key": "s;0;s;-1.25",
+      "line_from_market_key": "s;0;s;-1.25",
+      "observed_at": "2026-12-09T21:15:54.572869+00:00",
       "selections": {
-        "home": 2.78,
-        "away": 1.4831
+        "home": 2.64,
+        "away": 1.5155
       },
-      "overround_pct": 3.4
+      "overround_pct": 3.86
     }
   ],
   "limits": "Sem mercados de cartões/escanteios comprovados, sem volume de bolsa negociado em BRL, sem margem positiva garantida e sem execução."
