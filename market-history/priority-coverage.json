@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-09T02:12:49.048559+00:00",
+  "checked_at": "2026-12-09T14:55:15.478824+00:00",
   "horizon_hours": 48,
-  "important_games": 15,
-  "verified_bookmaker_games": 2,
+  "important_games": 16,
+  "verified_bookmaker_games": 12,
   "indicative_only_games": 0,
-  "missing_bookmaker_price_games": 13,
+  "missing_bookmaker_price_games": 4,
   "games_with_corners_stats": 0,
   "games_with_yellow_cards_stats": 0,
   "games_with_shots_on_target_stats": 0,
   "tipsaudit": {
     "status": "checked",
-    "matched": 7,
+    "matched": 8,
     "indicative": 0,
     "new_priority": 1
   },
@@ -45,23 +45,24 @@
       "kickoff_unix": 1796838300.0,
       "phase": "scheduled",
       "data_sources": [
-        "ESPN"
+        "ESPN",
+        "FotMob"
       ],
-      "verified_quotes": 0,
+      "verified_quotes": 9,
       "observed_corner_counts": false,
       "observed_card_counts": false,
       "observed_shots_on_counts": false,
       "boxscore_stats_source": "",
       "indicative_bookmaker_quotes": [],
       "fair_odds_modelled": {
-        "home": 2.6,
-        "draw": 4.09,
-        "away": 2.7
+        "home": 2.81,
+        "draw": 3.96,
+        "away": 2.55
       },
       "tipsaudit_source_url": "https://tipsaudit.com/match/22943/real-betis-vs-como-2026-12-09",
       "tipsaudit_id": "22943",
       "source_confirmed": "NEXUS or ESPN",
-      "coverage": "no_bookmaker_price"
+      "coverage": "verified_price"
     },
     {
       "home": "Slovan Bratislava",
@@ -71,23 +72,24 @@
       "kickoff_unix": 1796838300.0,
       "phase": "scheduled",
       "data_sources": [
-        "ESPN"
+        "ESPN",
+        "FotMob"
       ],
-      "verified_quotes": 0,
+      "verified_quotes": 9,
       "observed_corner_counts": false,
       "observed_card_counts": false,
       "observed_shots_on_counts": false,
       "boxscore_stats_source": "",
       "indicative_bookmaker_quotes": [],
       "fair_odds_modelled": {
-        "home": 5.57,
-        "draw": 4.43,
-        "away": 1.68
+        "home": 5.85,
+        "draw": 4.24,
+        "away": 1.69
       },
       "tipsaudit_source_url": "https://tipsaudit.com/match/22942/slovan-bratislava-vs-shakhtar-donetsk-2026-12-09",
       "tipsaudit_id": "22942",
       "source_confirmed": "NEXUS or ESPN",
-      "coverage": "no_bookmaker_price"
+      "coverage": "verified_price"
     },
     {
       "home": "Arsenal",
@@ -97,9 +99,10 @@
       "kickoff_unix": 1796846400.0,
       "phase": "scheduled",
       "data_sources": [
-        "ESPN"
+        "ESPN",
+        "FotMob"
       ],
-      "verified_quotes": 0,
+      "verified_quotes": 9,
       "observed_corner_counts": false,
       "observed_card_counts": false,
       "observed_shots_on_counts": false,
@@ -109,7 +112,7 @@
       "tipsaudit_source_url": null,
       "tipsaudit_id": null,
       "source_confirmed": "NEXUS or ESPN",
-      "coverage": "no_bookmaker_price"
+      "coverage": "verified_price"
     },
     {
       "home": "Borussia Dortmund",
@@ -121,6 +124,54 @@
       "data_sources": [
         "ESPN"
       ],
+      "verified_quotes": 3,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
+      "indicative_bookmaker_quotes": [],
+      "fair_odds_modelled": null,
+      "tipsaudit_source_url": null,
+      "tipsaudit_id": null,
+      "source_confirmed": "NEXUS or ESPN",
+      "coverage": "verified_price"
+    },
+    {
+      "home": "Borussia Dortmund",
+      "away": "Inter",
+      "league": "Champions League",
+      "league_code": "uefa.champions",
+      "kickoff_unix": 1796846400.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "FotMob"
+      ],
+      "verified_quotes": 0,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
+      "indicative_bookmaker_quotes": [],
+      "fair_odds_modelled": {
+        "home": 2.91,
+        "draw": 3.89,
+        "away": 2.5
+      },
+      "tipsaudit_source_url": "https://tipsaudit.com/match/22952/borussia-dortmund-vs-inter-2026-12-09",
+      "tipsaudit_id": "22952",
+      "source_confirmed": "NEXUS or ESPN",
+      "coverage": "no_bookmaker_price"
+    },
+    {
+      "home": "LASK",
+      "away": "Fenerbahçe",
+      "league": "Champions League",
+      "league_code": "uefa.champions",
+      "kickoff_unix": 1796846400.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "FotMob"
+      ],
       "verified_quotes": 0,
       "observed_corner_counts": false,
       "observed_card_counts": false,
@@ -131,28 +182,6 @@
       "tipsaudit_source_url": null,
       "tipsaudit_id": null,
       "source_confirmed": "NEXUS or ESPN",
-      "coverage": "no_bookmaker_price"
-    },
-    {
-      "home": "Borussia Dortmund",
-      "away": "Inter",
-      "kickoff_unix": 1796846400.0,
-      "league": "UEFA Champions League",
-      "league_code": "uefa.champions",
-      "phase": "unknown",
-      "verified_quotes": 0,
-      "indicative_bookmaker_quotes": [],
-      "fair_odds_modelled": {
-        "home": 2.59,
-        "draw": 4.0,
-        "away": 2.75
-      },
-      "tipsaudit_source_url": "https://tipsaudit.com/match/22952/borussia-dortmund-vs-inter-2026-12-09",
-      "tipsaudit_id": "22952",
-      "source_confirmed": "TipsAudit schedule only",
-      "data_sources": [
-        "TipsAudit"
-      ],
       "coverage": "no_bookmaker_price"
     },
     {
@@ -165,21 +194,21 @@
       "data_sources": [
         "ESPN"
       ],
-      "verified_quotes": 0,
+      "verified_quotes": 3,
       "observed_corner_counts": false,
       "observed_card_counts": false,
       "observed_shots_on_counts": false,
       "boxscore_stats_source": "",
       "indicative_bookmaker_quotes": [],
       "fair_odds_modelled": {
-        "home": 2.97,
+        "home": 3.1,
         "draw": 4.02,
-        "away": 2.42
+        "away": 2.33
       },
       "tipsaudit_source_url": "https://tipsaudit.com/match/22950/lask-linz-vs-fenerbahce-2026-12-09",
       "tipsaudit_id": "22950",
       "source_confirmed": "NEXUS or ESPN",
-      "coverage": "no_bookmaker_price"
+      "coverage": "verified_price"
     },
     {
       "home": "Lens",
@@ -191,7 +220,7 @@
       "data_sources": [
         "ESPN"
       ],
-      "verified_quotes": 0,
+      "verified_quotes": 3,
       "observed_corner_counts": false,
       "observed_card_counts": false,
       "observed_shots_on_counts": false,
@@ -199,11 +228,33 @@
       "indicative_bookmaker_quotes": [],
       "fair_odds_modelled": {
         "home": 2.52,
-        "draw": 4.08,
-        "away": 2.79
+        "draw": 4.03,
+        "away": 2.82
       },
       "tipsaudit_source_url": "https://tipsaudit.com/match/22949/lens-vs-bodoglimt-2026-12-09",
       "tipsaudit_id": "22949",
+      "source_confirmed": "NEXUS or ESPN",
+      "coverage": "verified_price"
+    },
+    {
+      "home": "Lens",
+      "away": "Bodø/Glimt",
+      "league": "Champions League",
+      "league_code": "uefa.champions",
+      "kickoff_unix": 1796846400.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "FotMob"
+      ],
+      "verified_quotes": 0,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
+      "indicative_bookmaker_quotes": [],
+      "fair_odds_modelled": null,
+      "tipsaudit_source_url": null,
+      "tipsaudit_id": null,
       "source_confirmed": "NEXUS or ESPN",
       "coverage": "no_bookmaker_price"
     },
@@ -215,23 +266,24 @@
       "kickoff_unix": 1796846400.0,
       "phase": "scheduled",
       "data_sources": [
-        "ESPN"
+        "ESPN",
+        "FotMob"
       ],
-      "verified_quotes": 0,
+      "verified_quotes": 6,
       "observed_corner_counts": false,
       "observed_card_counts": false,
       "observed_shots_on_counts": false,
       "boxscore_stats_source": "",
       "indicative_bookmaker_quotes": [],
       "fair_odds_modelled": {
-        "home": 1.52,
-        "draw": 5.15,
-        "away": 6.67
+        "home": 1.56,
+        "draw": 4.98,
+        "away": 6.3
       },
       "tipsaudit_source_url": "https://tipsaudit.com/match/22951/liverpool-vs-fc-porto-2026-12-09",
       "tipsaudit_id": "22951",
       "source_confirmed": "NEXUS or ESPN",
-      "coverage": "no_bookmaker_price"
+      "coverage": "verified_price"
     },
     {
       "home": "PSV Eindhoven",
@@ -241,23 +293,24 @@
       "kickoff_unix": 1796846400.0,
       "phase": "scheduled",
       "data_sources": [
-        "ESPN"
+        "ESPN",
+        "FotMob"
       ],
-      "verified_quotes": 0,
+      "verified_quotes": 6,
       "observed_corner_counts": false,
       "observed_card_counts": false,
       "observed_shots_on_counts": false,
       "boxscore_stats_source": "",
       "indicative_bookmaker_quotes": [],
       "fair_odds_modelled": {
-        "home": 3.78,
-        "draw": 4.38,
-        "away": 1.97
+        "home": 4.11,
+        "draw": 4.34,
+        "away": 1.9
       },
       "tipsaudit_source_url": "https://tipsaudit.com/match/22953/psv-eindhoven-vs-atletico-madrid-2026-12-09",
       "tipsaudit_id": "22953",
       "source_confirmed": "NEXUS or ESPN",
-      "coverage": "no_bookmaker_price"
+      "coverage": "verified_price"
     },
     {
       "home": "VfB Stuttgart",
@@ -267,23 +320,24 @@
       "kickoff_unix": 1796846400.0,
       "phase": "scheduled",
       "data_sources": [
-        "ESPN"
+        "ESPN",
+        "FotMob"
       ],
-      "verified_quotes": 0,
+      "verified_quotes": 6,
       "observed_corner_counts": false,
       "observed_card_counts": false,
       "observed_shots_on_counts": false,
       "boxscore_stats_source": "",
       "indicative_bookmaker_quotes": [],
       "fair_odds_modelled": {
-        "home": 1.97,
-        "draw": 4.23,
-        "away": 3.91
+        "home": 2.14,
+        "draw": 3.96,
+        "away": 3.57
       },
       "tipsaudit_source_url": "https://tipsaudit.com/match/22948/vfb-stuttgart-vs-lille-2026-12-09",
       "tipsaudit_id": "22948",
       "source_confirmed": "NEXUS or ESPN",
-      "coverage": "no_bookmaker_price"
+      "coverage": "verified_price"
     },
     {
       "home": "Rayo Vallecano",
@@ -293,31 +347,10 @@
       "kickoff_unix": 1796842800.0,
       "phase": "scheduled",
       "data_sources": [
-        "ESPN"
+        "ESPN",
+        "FotMob"
       ],
-      "verified_quotes": 0,
-      "observed_corner_counts": false,
-      "observed_card_counts": false,
-      "observed_shots_on_counts": false,
-      "boxscore_stats_source": "",
-      "indicative_bookmaker_quotes": [],
-      "fair_odds_modelled": null,
-      "tipsaudit_source_url": null,
-      "tipsaudit_id": null,
-      "source_confirmed": "NEXUS or ESPN",
-      "coverage": "no_bookmaker_price"
-    },
-    {
-      "home": "América de Cali",
-      "away": "Atlético Bucaramanga",
-      "league": "Colômbia Primera A",
-      "league_code": "col.1",
-      "kickoff_unix": 1796778900.0,
-      "phase": "scheduled",
-      "data_sources": [
-        "ESPN"
-      ],
-      "verified_quotes": 10,
+      "verified_quotes": 6,
       "observed_corner_counts": false,
       "observed_card_counts": false,
       "observed_shots_on_counts": false,
@@ -330,168 +363,21 @@
       "coverage": "verified_price"
     },
     {
-      "home": "Millonarios",
-      "away": "Deportivo Cali",
-      "league": "Colômbia Primera A",
-      "league_code": "col.1",
-      "kickoff_unix": 1796778900.0,
-      "phase": "scheduled",
-      "data_sources": [
-        "ESPN"
-      ],
-      "verified_quotes": 12,
-      "observed_corner_counts": false,
-      "observed_card_counts": false,
-      "observed_shots_on_counts": false,
-      "boxscore_stats_source": "",
-      "indicative_bookmaker_quotes": [],
-      "fair_odds_modelled": null,
-      "tipsaudit_source_url": null,
-      "tipsaudit_id": null,
-      "source_confirmed": "NEXUS or ESPN",
-      "coverage": "verified_price"
-    },
-    {
-      "home": "Atlético Nacional",
-      "away": "Once Caldas",
-      "league": "Colômbia Primera A",
-      "league_code": "col.1",
-      "kickoff_unix": 1796862600.0,
-      "phase": "scheduled",
-      "data_sources": [
-        "ESPN"
-      ],
-      "verified_quotes": 0,
-      "observed_corner_counts": false,
-      "observed_card_counts": false,
-      "observed_shots_on_counts": false,
-      "boxscore_stats_source": "",
-      "indicative_bookmaker_quotes": [],
-      "fair_odds_modelled": null,
-      "tipsaudit_source_url": null,
-      "tipsaudit_id": null,
-      "source_confirmed": "NEXUS or ESPN",
-      "coverage": "no_bookmaker_price"
-    },
-    {
-      "home": "Independiente Santa Fe",
-      "away": "Independiente Medellín",
-      "league": "Colômbia Primera A",
-      "league_code": "col.1",
-      "kickoff_unix": 1796862600.0,
-      "phase": "scheduled",
-      "data_sources": [
-        "ESPN"
-      ],
-      "verified_quotes": 0,
-      "observed_corner_counts": false,
-      "observed_card_counts": false,
-      "observed_shots_on_counts": false,
-      "boxscore_stats_source": "",
-      "indicative_bookmaker_quotes": [],
-      "fair_odds_modelled": null,
-      "tipsaudit_source_url": null,
-      "tipsaudit_id": null,
-      "source_confirmed": "NEXUS or ESPN",
-      "coverage": "no_bookmaker_price"
-    }
-  ],
-  "top_missing": [
-    {
-      "home": "Real Betis",
-      "away": "Como",
-      "league": "Champions League",
-      "league_code": "uefa.champions",
-      "kickoff_unix": 1796838300.0,
-      "phase": "scheduled",
-      "data_sources": [
-        "ESPN"
-      ],
-      "verified_quotes": 0,
-      "observed_corner_counts": false,
-      "observed_card_counts": false,
-      "observed_shots_on_counts": false,
-      "boxscore_stats_source": "",
-      "indicative_bookmaker_quotes": [],
-      "tipsaudit_source_url": "https://tipsaudit.com/match/22943/real-betis-vs-como-2026-12-09",
-      "tipsaudit_id": "22943",
-      "source_confirmed": "NEXUS or ESPN",
-      "coverage": "no_bookmaker_price"
-    },
-    {
-      "home": "Slovan Bratislava",
-      "away": "Shakhtar Donetsk",
-      "league": "Champions League",
-      "league_code": "uefa.champions",
-      "kickoff_unix": 1796838300.0,
-      "phase": "scheduled",
-      "data_sources": [
-        "ESPN"
-      ],
-      "verified_quotes": 0,
-      "observed_corner_counts": false,
-      "observed_card_counts": false,
-      "observed_shots_on_counts": false,
-      "boxscore_stats_source": "",
-      "indicative_bookmaker_quotes": [],
-      "tipsaudit_source_url": "https://tipsaudit.com/match/22942/slovan-bratislava-vs-shakhtar-donetsk-2026-12-09",
-      "tipsaudit_id": "22942",
-      "source_confirmed": "NEXUS or ESPN",
-      "coverage": "no_bookmaker_price"
-    },
-    {
-      "home": "Arsenal",
-      "away": "Real Madrid",
-      "league": "Champions League",
-      "league_code": "uefa.champions",
-      "kickoff_unix": 1796846400.0,
-      "phase": "scheduled",
-      "data_sources": [
-        "ESPN"
-      ],
-      "verified_quotes": 0,
-      "observed_corner_counts": false,
-      "observed_card_counts": false,
-      "observed_shots_on_counts": false,
-      "boxscore_stats_source": "",
-      "indicative_bookmaker_quotes": [],
-      "tipsaudit_source_url": null,
-      "tipsaudit_id": null,
-      "source_confirmed": "NEXUS or ESPN",
-      "coverage": "no_bookmaker_price"
-    },
-    {
-      "home": "Borussia Dortmund",
-      "away": "Internazionale",
-      "league": "Champions League",
-      "league_code": "uefa.champions",
-      "kickoff_unix": 1796846400.0,
-      "phase": "scheduled",
-      "data_sources": [
-        "ESPN"
-      ],
-      "verified_quotes": 0,
-      "observed_corner_counts": false,
-      "observed_card_counts": false,
-      "observed_shots_on_counts": false,
-      "boxscore_stats_source": "",
-      "indicative_bookmaker_quotes": [],
-      "tipsaudit_source_url": null,
-      "tipsaudit_id": null,
-      "source_confirmed": "NEXUS or ESPN",
-      "coverage": "no_bookmaker_price"
-    },
-    {
-      "home": "Borussia Dortmund",
-      "away": "Inter",
-      "kickoff_unix": 1796846400.0,
-      "league": "UEFA Champions League",
-      "league_code": "uefa.champions",
+      "home": "Cruz Azul",
+      "away": "Guadalajara Chivas",
+      "kickoff_unix": 1796954400.0,
+      "league": "Liga MX",
+      "league_code": "mex.1",
       "phase": "unknown",
       "verified_quotes": 0,
       "indicative_bookmaker_quotes": [],
-      "tipsaudit_source_url": "https://tipsaudit.com/match/22952/borussia-dortmund-vs-inter-2026-12-09",
-      "tipsaudit_id": "22952",
+      "fair_odds_modelled": {
+        "home": 2.32,
+        "draw": 3.45,
+        "away": 3.57
+      },
+      "tipsaudit_source_url": "https://tipsaudit.com/match/24709/cruz-azul-vs-guadalajara-chivas-2026-12-11",
+      "tipsaudit_id": "24709",
       "source_confirmed": "TipsAudit schedule only",
       "data_sources": [
         "TipsAudit"
@@ -499,132 +385,6 @@
       "coverage": "no_bookmaker_price"
     },
     {
-      "home": "LASK Linz",
-      "away": "Fenerbahce",
-      "league": "Champions League",
-      "league_code": "uefa.champions",
-      "kickoff_unix": 1796846400.0,
-      "phase": "scheduled",
-      "data_sources": [
-        "ESPN"
-      ],
-      "verified_quotes": 0,
-      "observed_corner_counts": false,
-      "observed_card_counts": false,
-      "observed_shots_on_counts": false,
-      "boxscore_stats_source": "",
-      "indicative_bookmaker_quotes": [],
-      "tipsaudit_source_url": "https://tipsaudit.com/match/22950/lask-linz-vs-fenerbahce-2026-12-09",
-      "tipsaudit_id": "22950",
-      "source_confirmed": "NEXUS or ESPN",
-      "coverage": "no_bookmaker_price"
-    },
-    {
-      "home": "Lens",
-      "away": "Bodo/Glimt",
-      "league": "Champions League",
-      "league_code": "uefa.champions",
-      "kickoff_unix": 1796846400.0,
-      "phase": "scheduled",
-      "data_sources": [
-        "ESPN"
-      ],
-      "verified_quotes": 0,
-      "observed_corner_counts": false,
-      "observed_card_counts": false,
-      "observed_shots_on_counts": false,
-      "boxscore_stats_source": "",
-      "indicative_bookmaker_quotes": [],
-      "tipsaudit_source_url": "https://tipsaudit.com/match/22949/lens-vs-bodoglimt-2026-12-09",
-      "tipsaudit_id": "22949",
-      "source_confirmed": "NEXUS or ESPN",
-      "coverage": "no_bookmaker_price"
-    },
-    {
-      "home": "Liverpool",
-      "away": "FC Porto",
-      "league": "Champions League",
-      "league_code": "uefa.champions",
-      "kickoff_unix": 1796846400.0,
-      "phase": "scheduled",
-      "data_sources": [
-        "ESPN"
-      ],
-      "verified_quotes": 0,
-      "observed_corner_counts": false,
-      "observed_card_counts": false,
-      "observed_shots_on_counts": false,
-      "boxscore_stats_source": "",
-      "indicative_bookmaker_quotes": [],
-      "tipsaudit_source_url": "https://tipsaudit.com/match/22951/liverpool-vs-fc-porto-2026-12-09",
-      "tipsaudit_id": "22951",
-      "source_confirmed": "NEXUS or ESPN",
-      "coverage": "no_bookmaker_price"
-    },
-    {
-      "home": "PSV Eindhoven",
-      "away": "Atlético Madrid",
-      "league": "Champions League",
-      "league_code": "uefa.champions",
-      "kickoff_unix": 1796846400.0,
-      "phase": "scheduled",
-      "data_sources": [
-        "ESPN"
-      ],
-      "verified_quotes": 0,
-      "observed_corner_counts": false,
-      "observed_card_counts": false,
-      "observed_shots_on_counts": false,
-      "boxscore_stats_source": "",
-      "indicative_bookmaker_quotes": [],
-      "tipsaudit_source_url": "https://tipsaudit.com/match/22953/psv-eindhoven-vs-atletico-madrid-2026-12-09",
-      "tipsaudit_id": "22953",
-      "source_confirmed": "NEXUS or ESPN",
-      "coverage": "no_bookmaker_price"
-    },
-    {
-      "home": "VfB Stuttgart",
-      "away": "Lille",
-      "league": "Champions League",
-      "league_code": "uefa.champions",
-      "kickoff_unix": 1796846400.0,
-      "phase": "scheduled",
-      "data_sources": [
-        "ESPN"
-      ],
-      "verified_quotes": 0,
-      "observed_corner_counts": false,
-      "observed_card_counts": false,
-      "observed_shots_on_counts": false,
-      "boxscore_stats_source": "",
-      "indicative_bookmaker_quotes": [],
-      "tipsaudit_source_url": "https://tipsaudit.com/match/22948/vfb-stuttgart-vs-lille-2026-12-09",
-      "tipsaudit_id": "22948",
-      "source_confirmed": "NEXUS or ESPN",
-      "coverage": "no_bookmaker_price"
-    },
-    {
-      "home": "Rayo Vallecano",
-      "away": "Athletic Club",
-      "league": "La Liga",
-      "league_code": "esp.1",
-      "kickoff_unix": 1796842800.0,
-      "phase": "scheduled",
-      "data_sources": [
-        "ESPN"
-      ],
-      "verified_quotes": 0,
-      "observed_corner_counts": false,
-      "observed_card_counts": false,
-      "observed_shots_on_counts": false,
-      "boxscore_stats_source": "",
-      "indicative_bookmaker_quotes": [],
-      "tipsaudit_source_url": null,
-      "tipsaudit_id": null,
-      "source_confirmed": "NEXUS or ESPN",
-      "coverage": "no_bookmaker_price"
-    },
-    {
       "home": "Atlético Nacional",
       "away": "Once Caldas",
       "league": "Colômbia Primera A",
@@ -634,16 +394,17 @@
       "data_sources": [
         "ESPN"
       ],
-      "verified_quotes": 0,
+      "verified_quotes": 4,
       "observed_corner_counts": false,
       "observed_card_counts": false,
       "observed_shots_on_counts": false,
       "boxscore_stats_source": "",
       "indicative_bookmaker_quotes": [],
+      "fair_odds_modelled": null,
       "tipsaudit_source_url": null,
       "tipsaudit_id": null,
       "source_confirmed": "NEXUS or ESPN",
-      "coverage": "no_bookmaker_price"
+      "coverage": "verified_price"
     },
     {
       "home": "Independiente Santa Fe",
@@ -655,6 +416,51 @@
       "data_sources": [
         "ESPN"
       ],
+      "verified_quotes": 4,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
+      "indicative_bookmaker_quotes": [],
+      "fair_odds_modelled": null,
+      "tipsaudit_source_url": null,
+      "tipsaudit_id": null,
+      "source_confirmed": "NEXUS or ESPN",
+      "coverage": "verified_price"
+    }
+  ],
+  "top_missing": [
+    {
+      "home": "Borussia Dortmund",
+      "away": "Inter",
+      "league": "Champions League",
+      "league_code": "uefa.champions",
+      "kickoff_unix": 1796846400.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "FotMob"
+      ],
+      "verified_quotes": 0,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
+      "indicative_bookmaker_quotes": [],
+      "tipsaudit_source_url": "https://tipsaudit.com/match/22952/borussia-dortmund-vs-inter-2026-12-09",
+      "tipsaudit_id": "22952",
+      "source_confirmed": "NEXUS or ESPN",
+      "coverage": "no_bookmaker_price"
+    },
+    {
+      "home": "LASK",
+      "away": "Fenerbahçe",
+      "league": "Champions League",
+      "league_code": "uefa.champions",
+      "kickoff_unix": 1796846400.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "FotMob"
+      ],
       "verified_quotes": 0,
       "observed_corner_counts": false,
       "observed_card_counts": false,
@@ -664,6 +470,44 @@
       "tipsaudit_source_url": null,
       "tipsaudit_id": null,
       "source_confirmed": "NEXUS or ESPN",
+      "coverage": "no_bookmaker_price"
+    },
+    {
+      "home": "Lens",
+      "away": "Bodø/Glimt",
+      "league": "Champions League",
+      "league_code": "uefa.champions",
+      "kickoff_unix": 1796846400.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "FotMob"
+      ],
+      "verified_quotes": 0,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
+      "indicative_bookmaker_quotes": [],
+      "tipsaudit_source_url": null,
+      "tipsaudit_id": null,
+      "source_confirmed": "NEXUS or ESPN",
+      "coverage": "no_bookmaker_price"
+    },
+    {
+      "home": "Cruz Azul",
+      "away": "Guadalajara Chivas",
+      "kickoff_unix": 1796954400.0,
+      "league": "Liga MX",
+      "league_code": "mex.1",
+      "phase": "unknown",
+      "verified_quotes": 0,
+      "indicative_bookmaker_quotes": [],
+      "tipsaudit_source_url": "https://tipsaudit.com/match/24709/cruz-azul-vs-guadalajara-chivas-2026-12-11",
+      "tipsaudit_id": "24709",
+      "source_confirmed": "TipsAudit schedule only",
+      "data_sources": [
+        "TipsAudit"
+      ],
       "coverage": "no_bookmaker_price"
     }
   ],
