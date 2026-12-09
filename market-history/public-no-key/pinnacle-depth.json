@@ -1,133 +1,133 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-08T18:41:47.105502+00:00",
-  "bookmaker_snapshot_at": "2026-12-08T18:41:45.947178+00:00",
+  "checked_at": "2026-12-09T05:53:21.359642+00:00",
+  "bookmaker_snapshot_at": "2026-12-09T05:53:20.197153+00:00",
   "status": "fresh",
-  "matches_catalogued": 16,
-  "matches_with_priced_markets": 16,
-  "odds_eligible_for_quality": 1308,
+  "matches_catalogued": 7,
+  "matches_with_priced_markets": 7,
+  "odds_eligible_for_quality": 722,
   "invalid_quote_records": 0,
-  "complete_market_lines": 638,
+  "complete_market_lines": 354,
   "incomplete_market_lines": 0,
   "families": {
     "asian_handicap": {
-      "games": 16,
-      "odds": 314,
-      "complete_lines": 157,
+      "games": 7,
+      "odds": 150,
+      "complete_lines": 75,
       "incomplete_lines": 0,
-      "median_overround_pct": 5.27
+      "median_overround_pct": 3.55
     },
     "first_half_goals": {
-      "games": 16,
-      "odds": 190,
-      "complete_lines": 95,
+      "games": 7,
+      "odds": 112,
+      "complete_lines": 56,
       "incomplete_lines": 0,
-      "median_overround_pct": 6.95
+      "median_overround_pct": 5.28
     },
     "first_half_handicap": {
-      "games": 16,
-      "odds": 164,
-      "complete_lines": 82,
+      "games": 7,
+      "odds": 78,
+      "complete_lines": 39,
       "incomplete_lines": 0,
-      "median_overround_pct": 6.0
+      "median_overround_pct": 4.29
     },
     "first_half_team_goals": {
-      "games": 16,
-      "odds": 62,
-      "complete_lines": 31,
+      "games": 7,
+      "odds": 28,
+      "complete_lines": 14,
       "incomplete_lines": 0,
-      "median_overround_pct": 6.53
+      "median_overround_pct": 5.2
     },
     "half_time": {
-      "games": 16,
-      "odds": 48,
-      "complete_lines": 16,
+      "games": 7,
+      "odds": 21,
+      "complete_lines": 7,
       "incomplete_lines": 0,
-      "median_overround_pct": 6.04
+      "median_overround_pct": 3.85
     },
     "match_odds": {
-      "games": 16,
-      "odds": 48,
-      "complete_lines": 16,
+      "games": 7,
+      "odds": 21,
+      "complete_lines": 7,
       "incomplete_lines": 0,
-      "median_overround_pct": 5.49
+      "median_overround_pct": 3.06
     },
     "team_goals": {
-      "games": 16,
-      "odds": 154,
-      "complete_lines": 77,
+      "games": 7,
+      "odds": 92,
+      "complete_lines": 46,
       "incomplete_lines": 0,
-      "median_overround_pct": 5.77
+      "median_overround_pct": 5.1
     },
     "total_goals": {
-      "games": 16,
-      "odds": 328,
-      "complete_lines": 164,
+      "games": 7,
+      "odds": 220,
+      "complete_lines": 110,
       "incomplete_lines": 0,
-      "median_overround_pct": 5.57
+      "median_overround_pct": 4.34
     }
   },
   "examples": [
     {
-      "fixture": "Roma x Sporting CP",
+      "fixture": "Slovan Bratislava x Shakhtar Donetsk",
       "market_family": "match_odds",
       "raw_market_key": "s;0;m",
       "line_from_market_key": "s;0;m",
-      "observed_at": "2026-12-08T18:41:45.947178+00:00",
+      "observed_at": "2026-12-09T05:53:20.197153+00:00",
       "selections": {
-        "home": 1.5495,
-        "away": 5.57,
-        "draw": 4.71
+        "home": 5.04,
+        "away": 1.6897,
+        "draw": 4.11
       },
-      "overround_pct": 3.72
+      "overround_pct": 3.35
     },
     {
-      "fixture": "Roma x Sporting CP",
+      "fixture": "Slovan Bratislava x Shakhtar Donetsk",
       "market_family": "asian_handicap",
-      "raw_market_key": "s;0;s;-1.25",
-      "line_from_market_key": "s;0;s;-1.25",
-      "observed_at": "2026-12-08T18:41:45.947178+00:00",
+      "raw_market_key": "s;0;s;0.75",
+      "line_from_market_key": "s;0;s;0.75",
+      "observed_at": "2026-12-09T05:53:20.197153+00:00",
       "selections": {
-        "home": 2.14,
-        "away": 1.813
+        "home": 2.03,
+        "away": 1.8772
       },
-      "overround_pct": 1.89
+      "overround_pct": 2.53
     },
     {
-      "fixture": "Roma x Sporting CP",
+      "fixture": "Slovan Bratislava x Shakhtar Donetsk",
       "market_family": "asian_handicap",
-      "raw_market_key": "s;0;s;-2.25",
-      "line_from_market_key": "s;0;s;-2.25",
-      "observed_at": "2026-12-08T18:41:45.947178+00:00",
+      "raw_market_key": "s;0;s;-0.25",
+      "line_from_market_key": "s;0;s;-0.25",
+      "observed_at": "2026-12-09T05:53:20.197153+00:00",
       "selections": {
-        "home": 3.88,
-        "away": 1.2817
+        "home": 4.39,
+        "away": 1.2358
+      },
+      "overround_pct": 3.7
+    },
+    {
+      "fixture": "Slovan Bratislava x Shakhtar Donetsk",
+      "market_family": "asian_handicap",
+      "raw_market_key": "s;0;s;0.0",
+      "line_from_market_key": "s;0;s;0.0",
+      "observed_at": "2026-12-09T05:53:20.197153+00:00",
+      "selections": {
+        "home": 3.83,
+        "away": 1.2874
       },
       "overround_pct": 3.79
     },
     {
-      "fixture": "Roma x Sporting CP",
+      "fixture": "Slovan Bratislava x Shakhtar Donetsk",
       "market_family": "asian_handicap",
-      "raw_market_key": "s;0;s;-2.0",
-      "line_from_market_key": "s;0;s;-2.0",
-      "observed_at": "2026-12-08T18:41:45.947178+00:00",
+      "raw_market_key": "s;0;s;0.25",
+      "line_from_market_key": "s;0;s;0.25",
+      "observed_at": "2026-12-09T05:53:20.197153+00:00",
       "selections": {
-        "home": 3.5,
-        "away": 1.3289
+        "home": 2.78,
+        "away": 1.4831
       },
-      "overround_pct": 3.82
-    },
-    {
-      "fixture": "Roma x Sporting CP",
-      "market_family": "asian_handicap",
-      "raw_market_key": "s;0;s;-1.75",
-      "line_from_market_key": "s;0;s;-1.75",
-      "observed_at": "2026-12-08T18:41:45.947178+00:00",
-      "selections": {
-        "home": 2.76,
-        "away": 1.4762
-      },
-      "overround_pct": 3.97
+      "overround_pct": 3.4
     }
   ],
   "limits": "Sem mercados de cartões/escanteios comprovados, sem volume de bolsa negociado em BRL, sem margem positiva garantida e sem execução."
