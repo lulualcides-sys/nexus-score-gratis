@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-10T05:25:58.451863+00:00",
+  "checked_at": "2026-12-10T21:15:44.841813+00:00",
   "boards_requested": 10,
   "boards_ok": 10,
-  "priority_fixtures_seen": 2,
-  "created_games": 2,
-  "new_quotes": 0,
-  "summary_checks": 0,
-  "summary_with_prices": 0,
+  "priority_fixtures_seen": 6,
+  "created_games": 3,
+  "new_quotes": 3,
+  "summary_checks": 1,
+  "summary_with_prices": 1,
   "errors": [],
   "missing_quote_fixtures": [
     {
@@ -20,6 +20,24 @@
       "fixture": "Académico de Viseu x Arouca",
       "league": "por.1",
       "kickoff": 1797020100,
+      "reason": "no_verified_public_1x2"
+    },
+    {
+      "fixture": "Elche x Sevilla",
+      "league": "esp.1",
+      "kickoff": 1797019200,
+      "reason": "no_verified_public_1x2"
+    },
+    {
+      "fixture": "Udinese x Frosinone",
+      "league": "ita.1",
+      "kickoff": 1797018300,
+      "reason": "no_verified_public_1x2"
+    },
+    {
+      "fixture": "Hamburg SV x Schalke 04",
+      "league": "ger.1",
+      "kickoff": 1797017400,
       "reason": "no_verified_public_1x2"
     }
   ],
