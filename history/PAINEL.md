@@ -2,7 +2,7 @@
 
 **CONFIDENCIAL:** este painel inclui dados financeiros. Mantenha o repositório GitHub privado.
 
-Atualizado pelo GitHub Actions. Último status da coleta: **2026-12-10T06:52:29.961101+00:00**.
+Atualizado pelo GitHub Actions. Último status da coleta: **2026-12-11T00:07:51.523890+00:00**.
 
 Fontes da última execução: **ESPN**. Jogos ao vivo encontrados: **0**.
 
@@ -10,47 +10,47 @@ Fontes da última execução: **ESPN**. Jogos ao vivo encontrados: **0**.
 
 | Dia | Partida | Placar | Pressão (minutos) | Scouts/mercados observáveis |
 |---|---|---|---:|---|
-| 2026-12-10 | Leicester City × Sheffield Wednesday | 0-0 | 0 | Match Odds 1X2: Casa 1,69, Empate 4,20, Fora 4,40 |
-| 2026-12-10 | Al Faisaly × Al Khaleej | 0-0 | 0 | Match Odds 1X2: Casa 2,65, Empate 3,55, Fora 2,55 |
-| 2026-12-10 | Al Diriyah × Al Fayha | 0-0 | 0 | Match Odds 1X2: Casa 1,80, Empate 3,95, Fora 4,10 |
+| 2026-12-10 | Leicester City × Sheffield Wednesday | 2-0 | 0 | Chutes no alvo: 7.0×1.0; Match Odds 1X2: Casa 1,69, Empate 4,20, Fora 4,40 |
+| 2026-12-10 | Al Faisaly × Al Khaleej | 3-1 | 0 | Match Odds 1X2: Casa 2,65, Empate 3,55, Fora 2,55 |
+| 2026-12-10 | Al Diriyah × Al Fayha | 1-1 | 0 | Match Odds 1X2: Casa 1,80, Empate 3,95, Fora 4,10 |
 | 2026-12-10 | Abha × Al Riyadh | 0-0 | 0 | Match Odds 1X2: Casa 2,25, Empate 3,55, Fora 2,95 |
 | 2026-12-10 | Cruz Azul × Guadalajara | 0-0 | 0 | Match Odds 1X2: Casa 2,20, Empate 3,30, Fora 3,30 |
-| 2026-12-10 | Lyon × Union St.-Gilloise | 0-0 | 0 | Match Odds 1X2: Casa 2,45, Empate 3,45, Fora 2,90 |
-| 2026-12-10 | Lech Poznan × Ferencvaros | 0-0 | 0 | Match Odds 1X2: Casa 2,80, Empate 3,60, Fora 2,45 |
-| 2026-12-10 | NK Celje × Olympiacos | 0-0 | 0 | Match Odds 1X2: Casa 6,00, Empate 4,40, Fora 1,51 |
-| 2026-12-10 | AFC Bournemouth × Viktoria Plzen | 0-0 | 0 | Match Odds 1X2: Casa 1,26, Empate 6,50, Fora 10,50 |
-| 2026-12-10 | RB Salzburg × Sparta Prague | 0-0 | 0 | Match Odds 1X2: Casa 2,00, Empate 4,00, Fora 3,35 |
-| 2026-12-10 | Real Sociedad × Torreense | 0-0 | 0 | Match Odds 1X2: Casa 1,13, Empate 9,50, Fora 18,00 |
-| 2026-12-10 | Benfica × OFI Crete | 0-0 | 0 | Match Odds 1X2: Casa 1,13, Empate 10,00, Fora 16,00 |
-| 2026-12-10 | Bayer Leverkusen × Besiktas | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-10 | AC Milan × Sunderland | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-10 | AZ Alkmaar × SK Sturm Graz | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-10 | Marseille × Celta Vigo | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-10 | Jagiellonia Bialystok × Crystal Palace | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-10 | Stade Rennais × Dinamo Zagreb | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-10 | Omonia Nicosia × Celtic | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-10 | Hapoel Be'er × Juventus | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-10 | Ararat-Armenia × NEC Nijmegen | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-10 | Levski Sofia × Lillestrom | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-10 | Anderlecht × TSG Hoffenheim | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-10 | Mjällby AIF × Pafos | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-10 | Egnatia × Kauno Zalgiris | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-10 | Sint-Truidense × Ajax Amsterdam | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-10 | Brighton & Hove Albion × AS Monaco | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-10 | SC Freiburg × Panathinaikos | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-10 | Riga FC × Atalanta | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-10 | KuPS Kuopio × CSKA Sofia | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-10 | Getafe × Inter D'Escaldes | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-10 | Kairat Almaty × Universitatea Craiova | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-10 | Hajduk Split × FC Nordsjælland | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-10 | Heart of Midlothian × Borac Banja Luka | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-10 | FC Thun × KAA Gent | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-10 | AGF × FC Twente | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-10 | Trabzonspor × Jablonec | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-10 | SK Brann × Braga | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-10 | Lincoln Red Imps × FC Midtjylland | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-10 | Iberia 1999 × Red Star Belgrade | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-10 | F.C. København × FC Lugano | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-10 | Lyon × Union St.-Gilloise | 2-2 | 0 | Chutes no alvo: 5.0×9.0; Match Odds 1X2: Casa 2,45, Empate 3,45, Fora 2,90 |
+| 2026-12-10 | Lech Poznan × Ferencvaros | 2-1 | 0 | Chutes no alvo: 2.0×8.0; Match Odds 1X2: Casa 2,80, Empate 3,60, Fora 2,45 |
+| 2026-12-10 | NK Celje × Olympiacos | 1-1 | 0 | Match Odds 1X2: Casa 6,00, Empate 4,40, Fora 1,51 |
+| 2026-12-10 | AFC Bournemouth × Viktoria Plzen | 2-3 | 0 | Chutes no alvo: 6.0×4.0; Match Odds 1X2: Casa 1,26, Empate 6,50, Fora 10,50 |
+| 2026-12-10 | RB Salzburg × Sparta Prague | 1-0 | 0 | Chutes no alvo: 10.0×3.0; Match Odds 1X2: Casa 2,00, Empate 4,00, Fora 3,35 |
+| 2026-12-10 | Real Sociedad × Torreense | 3-2 | 0 | Chutes no alvo: 8.0×4.0; Match Odds 1X2: Casa 1,13, Empate 9,50, Fora 18,00 |
+| 2026-12-10 | Benfica × OFI Crete | 6-1 | 0 | Chutes no alvo: 14.0×2.0; Match Odds 1X2: Casa 1,13, Empate 10,00, Fora 16,00 |
+| 2026-12-10 | Bayer Leverkusen × Besiktas | 4-0 | 0 | Chutes no alvo: 6.0×6.0; Match Odds 1X2: Casa 1,42, Empate 5,25, Fora 6,50 |
+| 2026-12-10 | AC Milan × Sunderland | 3-0 | 0 | Chutes no alvo: 8.0×4.0; Match Odds 1X2: Casa 1,91, Empate 3,55, Fora 4,10 |
+| 2026-12-10 | AZ Alkmaar × SK Sturm Graz | 1-0 | 0 | Match Odds 1X2: Casa 1,43, Empate 5,00, Fora 6,50 |
+| 2026-12-10 | Marseille × Celta Vigo | 1-1 | 0 | Match Odds 1X2: Casa 2,30, Empate 3,55, Fora 3,05 |
+| 2026-12-10 | Jagiellonia Bialystok × Crystal Palace | 2-2 | 0 | Match Odds 1X2: Casa 4,50, Empate 4,10, Fora 1,71 |
+| 2026-12-10 | Stade Rennais × Dinamo Zagreb | 2-1 | 0 | Match Odds 1X2: Casa 1,74, Empate 4,10, Fora 4,30 |
+| 2026-12-10 | Omonia Nicosia × Celtic | 2-3 | 0 | Match Odds 1X2: Casa 3,10, Empate 3,75, Fora 2,20 |
+| 2026-12-10 | Hapoel Be'er × Juventus | 1-5 | 0 | Match Odds 1X2: Casa 10,00, Empate 6,50, Fora 1,26 |
+| 2026-12-10 | Ararat-Armenia × NEC Nijmegen | 2-3 | 0 | Match Odds 1X2: Casa 6,00, Empate 5,00, Fora 1,47 |
+| 2026-12-10 | Levski Sofia × Lillestrom | 3-3 | 0 | Chutes no alvo: 8.0×4.0; Match Odds 1X2: Casa 1,77, Empate 3,80, Fora 4,60 |
+| 2026-12-10 | Anderlecht × TSG Hoffenheim | 1-4 | 0 | Chutes no alvo: 2.0×15.0; Match Odds 1X2: Casa 2,55, Empate 3,75, Fora 2,60 |
+| 2026-12-10 | Mjällby AIF × Pafos | 0-1 | 0 | Chutes no alvo: 2.0×2.0 |
+| 2026-12-10 | Egnatia × Kauno Zalgiris | 3-1 | 0 | Chutes no alvo: 4.0×3.0 |
+| 2026-12-10 | Sint-Truidense × Ajax Amsterdam | 2-0 | 0 | Chutes no alvo: 6.0×4.0 |
+| 2026-12-10 | Brighton & Hove Albion × AS Monaco | 2-2 | 0 | Chutes no alvo: 7.0×2.0 |
+| 2026-12-10 | SC Freiburg × Panathinaikos | 2-1 | 0 | Chutes no alvo: 3.0×2.0 |
+| 2026-12-10 | Riga FC × Atalanta | 1-6 | 0 | Chutes no alvo: 6.0×10.0 |
+| 2026-12-10 | KuPS Kuopio × CSKA Sofia | 0-1 | 0 | Chutes no alvo: 2.0×5.0 |
+| 2026-12-10 | Getafe × Inter D'Escaldes | 4-1 | 0 | Chutes no alvo: 17.0×4.0 |
+| 2026-12-10 | Kairat Almaty × Universitatea Craiova | 0-3 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-10 | Hajduk Split × FC Nordsjælland | 0-4 | 0 | Chutes no alvo: 0.0×6.0 |
+| 2026-12-10 | Heart of Midlothian × Borac Banja Luka | 1-0 | 0 | Chutes no alvo: 6.0×4.0 |
+| 2026-12-10 | FC Thun × KAA Gent | 2-3 | 0 | Chutes no alvo: 4.0×10.0 |
+| 2026-12-10 | AGF × FC Twente | 1-0 | 0 | Chutes no alvo: 2.0×6.0 |
+| 2026-12-10 | Trabzonspor × Jablonec | 2-0 | 0 | Chutes no alvo: 10.0×2.0 |
+| 2026-12-10 | SK Brann × Braga | 1-0 | 0 | Chutes no alvo: 1.0×3.0 |
+| 2026-12-10 | Lincoln Red Imps × FC Midtjylland | 0-4 | 0 | Chutes no alvo: 1.0×9.0 |
+| 2026-12-10 | Iberia 1999 × Red Star Belgrade | 0-1 | 0 | Chutes no alvo: 0.0×8.0 |
+| 2026-12-10 | F.C. København × FC Lugano | 1-1 | 0 | Chutes no alvo: 6.0×3.0 |
 | 2026-12-09 | Independiente Santa Fe × Independiente Medellín | 2-0 | 0 | Chutes no alvo: 6.0×4.0; Match Odds 1X2: Casa 1,87, Empate 3,40, Fora 3,65 |
 | 2026-12-09 | Atlético Nacional × Once Caldas | 2-2 | 0 | Chutes no alvo: 10.0×3.0; Match Odds 1X2: Casa 1,71, Empate 3,45, Fora 4,50 |
 | 2026-12-09 | Southampton × Burnley | 1-1 | 0 | Chutes no alvo: 4.0×6.0; Match Odds 1X2: Casa 1,61, Empate 4,40, Fora 5,00 |
@@ -371,8 +371,8 @@ Regra proveniente do motor 5.29; scouts acumulados são fotografias, não o minu
 
 ## Odds verificadas e EV+ experimental
 
-Jogos com odds registradas nos ultimos dias: **117**.
-Novas cotacoes capturadas na ultima execucao: **36**.
+Jogos com odds registradas nos ultimos dias: **128**.
+Novas cotacoes capturadas na ultima execucao: **0**.
 Sinais pendentes: **0**. Sinais liquidados: **0**. Acertos entre liquidados: **0**.
 Um EV+ estimado nao garante lucro; sem odds e probabilidade validas nenhum sinal e fabricado.
 
