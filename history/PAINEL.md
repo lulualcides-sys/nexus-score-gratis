@@ -2,25 +2,56 @@
 
 **CONFIDENCIAL:** este painel inclui dados financeiros. Mantenha o repositório GitHub privado.
 
-Atualizado pelo GitHub Actions. Último status da coleta: **2026-12-11T00:07:51.523890+00:00**.
+Atualizado pelo GitHub Actions. Último status da coleta: **2026-12-11T15:01:35.907954+00:00**.
 
-Fontes da última execução: **ESPN**. Jogos ao vivo encontrados: **0**.
+Fontes da última execução: **ESPN**. Jogos ao vivo encontrados: **1**.
 
 **Importante:** odds 1X2 reais podem ser salvas por outro módulo; sinais EV+ só existem quando há modelo com dados anteriores ao jogo. P/L da Bolsa é histórico independente, não resultado dos sinais.
 
 | Dia | Partida | Placar | Pressão (minutos) | Scouts/mercados observáveis |
 |---|---|---|---:|---|
+| 2026-12-11 | Austria Lustenau × TSV Hartberg | 0-0 | 0 | Match Odds 1X2: Casa 3,60, Empate 3,85, Fora 1,91 |
+| 2026-12-11 | Racing Genk × OH Leuven | 0-0 | 0 | Match Odds 1X2: Casa 1,62, Empate 4,20, Fora 4,90 |
+| 2026-12-11 | Mushuc Runa × Deportivo Cuenca | 0-0 | 0 | Match Odds 1X2: Casa 3,45, Empate 3,55, Fora 1,95 |
+| 2026-12-11 | Bolton Wanderers × Wrexham | 0-0 | 0 | Match Odds 1X2: Casa 2,70, Empate 3,40, Fora 2,60 |
+| 2026-12-11 | Elche × Sevilla | 0-0 | 0 | Match Odds 1X2: Casa 3,90, Empate 3,65, Fora 1,95 |
+| 2026-12-11 | Almería × Albacete | 0-0 | 0 | Match Odds 1X2: Casa 1,80, Empate 3,90, Fora 4,00 |
+| 2026-12-11 | AJ Auxerre × Toulouse | 0-0 | 0 | Match Odds 1X2: Casa 3,95, Empate 3,80, Fora 1,87 |
+| 2026-12-11 | Nantes × Annecy | 0-0 | 0 | Match Odds 1X2: Casa 1,56, Empate 4,10, Fora 5,75 |
+| 2026-12-11 | AS Nancy Lorraine × Clermont Foot | 0-0 | 0 | Match Odds 1X2: Casa 1,47, Empate 4,20, Fora 7,00 |
+| 2026-12-11 | Stade Laval × Dunkerque | 0-0 | 0 | Match Odds 1X2: Casa 2,25, Empate 3,40, Fora 3,10 |
+| 2026-12-11 | Guingamp × Dijon FCO | 0-0 | 0 | Match Odds 1X2: Casa 2,35, Empate 3,45, Fora 2,90 |
+| 2026-12-11 | Boulogne × Rodez Aveyron | 0-0 | 0 | Match Odds 1X2: Casa 2,15, Empate 3,40, Fora 3,30 |
+| 2026-12-11 | Hamburg SV × Schalke 04 | 0-0 | 0 | Match Odds 1X2: Casa 2,25, Empate 3,40, Fora 2,95 |
+| 2026-12-11 | 1. FC Magdeburg × 1. FC Nürnberg | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-11 | Arminia Bielefeld × Kaiserslautern | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-11 | Udinese × Frosinone | 0-0 | 0 | Match Odds 1X2: Casa 2,95, Empate 3,70, Fora 2,15 |
+| 2026-12-11 | Al Qadsiah × Al Fateh | 2-1 | 0 | Chutes no alvo: 7.0×2.0 |
+| 2026-12-11 | Al Kholood × Al Hilal | 0-0 | 0 | Chutes no alvo: 0.0×0.0 |
+| 2026-12-11 | Al Ittihad × Al Ahli | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-11 | Jong AZ × NAC Breda | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-11 | Jong Ajax × MVV Maastricht | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-11 | Heracles Almelo × FC Volendam | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-11 | De Graafschap × FC Dordrecht | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-11 | FC Emmen × Jong PSV | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-11 | Almere City × VVV-Venlo | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-11 | Jong FC Utrecht × RKC Waalwijk | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-11 | Roda JC Kerkrade × FC Den Bosch | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-11 | TOP Oss × FC Eindhoven | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-11 | Vitesse × Helmond Sport | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-11 | Académico de Viseu × Arouca | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-11 | Çorum FK × Amed SFK | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2026-12-10 | Leicester City × Sheffield Wednesday | 2-0 | 0 | Chutes no alvo: 7.0×1.0; Match Odds 1X2: Casa 1,69, Empate 4,20, Fora 4,40 |
 | 2026-12-10 | Al Faisaly × Al Khaleej | 3-1 | 0 | Match Odds 1X2: Casa 2,65, Empate 3,55, Fora 2,55 |
 | 2026-12-10 | Al Diriyah × Al Fayha | 1-1 | 0 | Match Odds 1X2: Casa 1,80, Empate 3,95, Fora 4,10 |
 | 2026-12-10 | Abha × Al Riyadh | 0-0 | 0 | Match Odds 1X2: Casa 2,25, Empate 3,55, Fora 2,95 |
-| 2026-12-10 | Cruz Azul × Guadalajara | 0-0 | 0 | Match Odds 1X2: Casa 2,20, Empate 3,30, Fora 3,30 |
+| 2026-12-10 | Cruz Azul × Guadalajara | 2-1 | 0 | Chutes no alvo: 8.0×3.0; Match Odds 1X2: Casa 2,20, Empate 3,30, Fora 3,30 |
 | 2026-12-10 | Lyon × Union St.-Gilloise | 2-2 | 0 | Chutes no alvo: 5.0×9.0; Match Odds 1X2: Casa 2,45, Empate 3,45, Fora 2,90 |
-| 2026-12-10 | Lech Poznan × Ferencvaros | 2-1 | 0 | Chutes no alvo: 2.0×8.0; Match Odds 1X2: Casa 2,80, Empate 3,60, Fora 2,45 |
+| 2026-12-10 | Lech Poznan × Ferencvaros | 2-1 | 0 | Chutes no alvo: 1.0×8.0; Match Odds 1X2: Casa 2,80, Empate 3,60, Fora 2,45 |
 | 2026-12-10 | NK Celje × Olympiacos | 1-1 | 0 | Match Odds 1X2: Casa 6,00, Empate 4,40, Fora 1,51 |
 | 2026-12-10 | AFC Bournemouth × Viktoria Plzen | 2-3 | 0 | Chutes no alvo: 6.0×4.0; Match Odds 1X2: Casa 1,26, Empate 6,50, Fora 10,50 |
 | 2026-12-10 | RB Salzburg × Sparta Prague | 1-0 | 0 | Chutes no alvo: 10.0×3.0; Match Odds 1X2: Casa 2,00, Empate 4,00, Fora 3,35 |
-| 2026-12-10 | Real Sociedad × Torreense | 3-2 | 0 | Chutes no alvo: 8.0×4.0; Match Odds 1X2: Casa 1,13, Empate 9,50, Fora 18,00 |
+| 2026-12-10 | Real Sociedad × Torreense | 3-2 | 0 | Chutes no alvo: 7.0×4.0; Match Odds 1X2: Casa 1,13, Empate 9,50, Fora 18,00 |
 | 2026-12-10 | Benfica × OFI Crete | 6-1 | 0 | Chutes no alvo: 14.0×2.0; Match Odds 1X2: Casa 1,13, Empate 10,00, Fora 16,00 |
 | 2026-12-10 | Bayer Leverkusen × Besiktas | 4-0 | 0 | Chutes no alvo: 6.0×6.0; Match Odds 1X2: Casa 1,42, Empate 5,25, Fora 6,50 |
 | 2026-12-10 | AC Milan × Sunderland | 3-0 | 0 | Chutes no alvo: 8.0×4.0; Match Odds 1X2: Casa 1,91, Empate 3,55, Fora 4,10 |
@@ -109,37 +140,6 @@ Fontes da última execução: **ESPN**. Jogos ao vivo encontrados: **0**.
 | 2026-12-09 | Bangkok FC × Buriram United | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2026-12-09 | Nakhon Pathom × Ayutthaya United FC | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2026-12-09 | Nong Bua Pitchaya FC × Uthai Thani FC | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-09 | Songkhla United FC × Pattani FC | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-09 | Mahasarakham Sam Bai Tao × Chiangrai United | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-09 | Muang Thong United × Lamphun Warrior | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-09 | Plymouth Argyle × Peterborough United | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-09 | Antofagasta × San Luis | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-09 | Petrovac × FK Bokelj | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-09 | Sutjeska × Budućnost Podgorica | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-09 | Derby County × Bristol City | 0-0 | 0 | Match Odds 1X2: Casa 2,60, Empate 3,40, Fora 2,70 |
-| 2026-12-09 | Lincoln City × Stoke City | 0-0 | 0 | Match Odds 1X2: Casa 3,15, Empate 3,35, Fora 2,30 |
-| 2026-12-09 | Preston North End × Portsmouth | 0-0 | 0 | Match Odds 1X2: Casa 3,10, Empate 3,35, Fora 2,35 |
-| 2026-12-09 | Southampton × Burnley | 0-0 | 0 | Match Odds 1X2: Casa 1,61, Empate 4,40, Fora 5,00 |
-| 2026-12-09 | Rayo Vallecano × Athletic Club | 0-0 | 0 | Match Odds 1X2: Casa 3,05, Empate 3,25, Fora 2,40 |
-| 2026-12-09 | FC Andorra × Mallorca | 0-0 | 0 | Match Odds 1X2: Casa 2,50, Empate 3,30, Fora 2,80 |
-| 2026-12-09 | Castellón × Eibar | 0-0 | 0 | Match Odds 1X2: Casa 1,62, Empate 4,10, Fora 5,00 |
-| 2026-12-09 | Granada × Tenerife | 0-0 | 0 | Match Odds 1X2: Casa 1,95, Empate 3,35, Fora 4,10 |
-| 2026-12-09 | Holywell Town × Llandudno FC | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-09 | Eibar (W) × Logroño United (W) | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-09 | Deportivo de A Coruña (W) × Real Sociedad (W) | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-09 | Sevilla (W) × Granada (W) | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-09 | HB Køge (W) × FC København (W) | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-09 | FC Nordsjælland (W) × Brøndby IF (W) | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-09 | Scunthorpe United × AFC Fylde | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-09 | Barrow × Tamworth | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-09 | Gateshead FC × FC Halifax Town | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-09 | Yeovil Town × Wealdstone | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-09 | Obolon Kyiv × Kryvbas | 1-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-09 | FC Kolos Kovalivka × Polissya Zhytomyr | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-09 | FC Kharkiv × Karpaty | 1-2 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-09 | AmaZulu FC × Milford FC | 0-2 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-09 | Arezzo × Cesena | 0-0 | 0 | Match Odds 1X2: Casa 3,00, Empate 3,15, Fora 2,45 |
-| 2026-12-09 | Catanzaro × Virtus Entella | 0-0 | 0 | Match Odds 1X2: Casa 2,05, Empate 3,30, Fora 3,80 |
 
 ## P/L real por mercado — Bolsa de Aposta
 
@@ -262,7 +262,7 @@ Taxa descritiva de observações; sinais dentro da mesma partida podem ser corre
 
 ## Alertas automáticos do NEXUS Original 5.29 — execução na nuvem
 
-**Registros:** 12045 | **Jogos monitorados:** 428 | **Ao vivo:** 1 | **Termômetros recentes:** 0.
+**Registros:** 12045 | **Jogos monitorados:** 359 | **Ao vivo:** 2 | **Termômetros recentes:** 0.
 
 Regra proveniente do motor 5.29; scouts acumulados são fotografias, não o minuto real de um lance. Nenhuma odd ao vivo ou EV+ é deduzida de pressão. Registro com PC desligado: GitHub Actions.
 
@@ -372,7 +372,7 @@ Regra proveniente do motor 5.29; scouts acumulados são fotografias, não o minu
 ## Odds verificadas e EV+ experimental
 
 Jogos com odds registradas nos ultimos dias: **128**.
-Novas cotacoes capturadas na ultima execucao: **0**.
+Novas cotacoes capturadas na ultima execucao: **27**.
 Sinais pendentes: **0**. Sinais liquidados: **0**. Acertos entre liquidados: **0**.
 Um EV+ estimado nao garante lucro; sem odds e probabilidade validas nenhum sinal e fabricado.
 
