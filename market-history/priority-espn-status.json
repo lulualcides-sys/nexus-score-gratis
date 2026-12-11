@@ -1,21 +1,15 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-10T21:15:44.841813+00:00",
+  "checked_at": "2026-12-11T11:06:13.792619+00:00",
   "boards_requested": 10,
   "boards_ok": 10,
-  "priority_fixtures_seen": 6,
-  "created_games": 3,
-  "new_quotes": 3,
-  "summary_checks": 1,
-  "summary_with_prices": 1,
+  "priority_fixtures_seen": 11,
+  "created_games": 6,
+  "new_quotes": 0,
+  "summary_checks": 0,
+  "summary_with_prices": 0,
   "errors": [],
   "missing_quote_fixtures": [
-    {
-      "fixture": "AJ Auxerre x Toulouse",
-      "league": "fra.1",
-      "kickoff": 1797018300,
-      "reason": "no_verified_public_1x2"
-    },
     {
       "fixture": "Académico de Viseu x Arouca",
       "league": "por.1",
@@ -23,21 +17,39 @@
       "reason": "no_verified_public_1x2"
     },
     {
-      "fixture": "Elche x Sevilla",
-      "league": "esp.1",
-      "kickoff": 1797019200,
+      "fixture": "Paris Saint-Germain x Paris FC",
+      "league": "fra.1",
+      "kickoff": 1797092100,
       "reason": "no_verified_public_1x2"
     },
     {
-      "fixture": "Udinese x Frosinone",
-      "league": "ita.1",
-      "kickoff": 1797018300,
+      "fixture": "Angers x Strasbourg",
+      "league": "fra.1",
+      "kickoff": 1797104700,
       "reason": "no_verified_public_1x2"
     },
     {
-      "fixture": "Hamburg SV x Schalke 04",
-      "league": "ger.1",
-      "kickoff": 1797017400,
+      "fixture": "Brest x Troyes",
+      "league": "fra.1",
+      "kickoff": 1797104700,
+      "reason": "no_verified_public_1x2"
+    },
+    {
+      "fixture": "Le Havre AC x Le Mans",
+      "league": "fra.1",
+      "kickoff": 1797104700,
+      "reason": "no_verified_public_1x2"
+    },
+    {
+      "fixture": "Nice x Lens",
+      "league": "fra.1",
+      "kickoff": 1797104700,
+      "reason": "no_verified_public_1x2"
+    },
+    {
+      "fixture": "Rosario Central x River Plate",
+      "league": "arg.1",
+      "kickoff": 1797112800,
       "reason": "no_verified_public_1x2"
     }
   ],
