@@ -1,21 +1,15 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-11T11:06:13.792619+00:00",
+  "checked_at": "2026-12-12T04:10:53.198777+00:00",
   "boards_requested": 10,
   "boards_ok": 10,
-  "priority_fixtures_seen": 11,
-  "created_games": 6,
+  "priority_fixtures_seen": 26,
+  "created_games": 20,
   "new_quotes": 0,
   "summary_checks": 0,
   "summary_with_prices": 0,
   "errors": [],
   "missing_quote_fixtures": [
-    {
-      "fixture": "Académico de Viseu x Arouca",
-      "league": "por.1",
-      "kickoff": 1797020100,
-      "reason": "no_verified_public_1x2"
-    },
     {
       "fixture": "Paris Saint-Germain x Paris FC",
       "league": "fra.1",
@@ -50,6 +44,126 @@
       "fixture": "Rosario Central x River Plate",
       "league": "arg.1",
       "kickoff": 1797112800,
+      "reason": "no_verified_public_1x2"
+    },
+    {
+      "fixture": "Arsenal x AFC Bournemouth",
+      "league": "eng.1",
+      "kickoff": 1797170400,
+      "reason": "no_verified_public_1x2"
+    },
+    {
+      "fixture": "Brighton & Hove Albion x Everton",
+      "league": "eng.1",
+      "kickoff": 1797170400,
+      "reason": "no_verified_public_1x2"
+    },
+    {
+      "fixture": "Sunderland x Nottingham Forest",
+      "league": "eng.1",
+      "kickoff": 1797170400,
+      "reason": "no_verified_public_1x2"
+    },
+    {
+      "fixture": "Coventry City x Aston Villa",
+      "league": "eng.1",
+      "kickoff": 1797179400,
+      "reason": "no_verified_public_1x2"
+    },
+    {
+      "fixture": "Crystal Palace x Manchester United",
+      "league": "eng.1",
+      "kickoff": 1797188400,
+      "reason": "no_verified_public_1x2"
+    },
+    {
+      "fixture": "Atlético Madrid x Valencia",
+      "league": "esp.1",
+      "kickoff": 1797166800,
+      "reason": "no_verified_public_1x2"
+    },
+    {
+      "fixture": "Deportivo x Athletic Club",
+      "league": "esp.1",
+      "kickoff": 1797174900,
+      "reason": "no_verified_public_1x2"
+    },
+    {
+      "fixture": "Real Sociedad x Getafe",
+      "league": "esp.1",
+      "kickoff": 1797183000,
+      "reason": "no_verified_public_1x2"
+    },
+    {
+      "fixture": "Real Madrid x Osasuna",
+      "league": "esp.1",
+      "kickoff": 1797192000,
+      "reason": "no_verified_public_1x2"
+    },
+    {
+      "fixture": "Lazio x AS Roma",
+      "league": "ita.1",
+      "kickoff": 1797161400,
+      "reason": "no_verified_public_1x2"
+    },
+    {
+      "fixture": "Internazionale x Torino",
+      "league": "ita.1",
+      "kickoff": 1797170400,
+      "reason": "no_verified_public_1x2"
+    },
+    {
+      "fixture": "Parma x Fiorentina",
+      "league": "ita.1",
+      "kickoff": 1797181200,
+      "reason": "no_verified_public_1x2"
+    },
+    {
+      "fixture": "Napoli x AC Milan",
+      "league": "ita.1",
+      "kickoff": 1797191100,
+      "reason": "no_verified_public_1x2"
+    },
+    {
+      "fixture": "Mainz x SC Freiburg",
+      "league": "ger.1",
+      "kickoff": 1797172200,
+      "reason": "no_verified_public_1x2"
+    },
+    {
+      "fixture": "TSG Hoffenheim x Bayern Munich",
+      "league": "ger.1",
+      "kickoff": 1797179400,
+      "reason": "no_verified_public_1x2"
+    },
+    {
+      "fixture": "Werder Bremen x Bayer Leverkusen",
+      "league": "ger.1",
+      "kickoff": 1797186600,
+      "reason": "no_verified_public_1x2"
+    },
+    {
+      "fixture": "Lorient x Lille",
+      "league": "fra.1",
+      "kickoff": 1797170400,
+      "reason": "no_verified_public_1x2"
+    },
+    {
+      "fixture": "Stade Rennais x AS Monaco",
+      "league": "fra.1",
+      "kickoff": 1797178500,
+      "reason": "no_verified_public_1x2"
+    },
+    {
+      "fixture": "Lyon x Marseille",
+      "league": "fra.1",
+      "kickoff": 1797191100,
+      "reason": "no_verified_public_1x2"
+    },
+    {
+      "fixture": "Guadalajara x Cruz Azul",
+      "league": "mex.1",
+      "kickoff": 1797214020,
       "reason": "no_verified_public_1x2"
     }
   ],
