@@ -1,19 +1,19 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-12T04:10:55.403552+00:00",
+  "checked_at": "2026-12-12T19:38:21.238544+00:00",
   "horizon_hours": 48,
-  "important_games": 51,
-  "verified_bookmaker_games": 0,
+  "important_games": 42,
+  "verified_bookmaker_games": 9,
   "indicative_only_games": 0,
-  "missing_bookmaker_price_games": 51,
+  "missing_bookmaker_price_games": 33,
   "games_with_corners_stats": 0,
   "games_with_yellow_cards_stats": 0,
   "games_with_shots_on_target_stats": 0,
   "tipsaudit": {
     "status": "checked",
-    "matched": 10,
+    "matched": 13,
     "indicative": 0,
-    "new_priority": 25
+    "new_priority": 11
   },
   "pinnacle_guest": {
     "status": "stale",
@@ -148,92 +148,30 @@
       "coverage": "no_bookmaker_price"
     },
     {
-      "home": "Levante",
-      "away": "Alaves",
-      "kickoff_unix": 1797080400.0,
-      "league": "La Liga",
-      "league_code": "esp.1",
-      "phase": "unknown",
-      "verified_quotes": 0,
-      "indicative_bookmaker_quotes": [],
-      "fair_odds_modelled": {
-        "home": 2.89,
-        "draw": 3.57,
-        "away": 2.68
-      },
-      "tipsaudit_source_url": "https://tipsaudit.com/match/24180/levante-vs-alaves-2026-12-12",
-      "tipsaudit_id": "24180",
-      "source_confirmed": "TipsAudit schedule only",
-      "data_sources": [
-        "TipsAudit"
-      ],
-      "coverage": "no_bookmaker_price"
-    },
-    {
-      "home": "Villarreal",
-      "away": "Rayo Vallecano",
-      "kickoff_unix": 1797088500.0,
-      "league": "La Liga",
-      "league_code": "esp.1",
-      "phase": "unknown",
-      "verified_quotes": 0,
-      "indicative_bookmaker_quotes": [],
-      "fair_odds_modelled": {
-        "home": 1.65,
-        "draw": 4.67,
-        "away": 5.57
-      },
-      "tipsaudit_source_url": "https://tipsaudit.com/match/24190/villarreal-vs-rayo-vallecano-2026-12-12",
-      "tipsaudit_id": "24190",
-      "source_confirmed": "TipsAudit schedule only",
-      "data_sources": [
-        "TipsAudit"
-      ],
-      "coverage": "no_bookmaker_price"
-    },
-    {
-      "home": "Malaga",
-      "away": "Barcelona",
-      "kickoff_unix": 1797096600.0,
-      "league": "La Liga",
-      "league_code": "esp.1",
-      "phase": "unknown",
-      "verified_quotes": 0,
-      "indicative_bookmaker_quotes": [],
-      "fair_odds_modelled": {
-        "home": 19.87,
-        "draw": 13.7,
-        "away": 1.14
-      },
-      "tipsaudit_source_url": "https://tipsaudit.com/match/24181/malaga-vs-barcelona-2026-12-12",
-      "tipsaudit_id": "24181",
-      "source_confirmed": "TipsAudit schedule only",
-      "data_sources": [
-        "TipsAudit"
-      ],
-      "coverage": "no_bookmaker_price"
-    },
-    {
       "home": "Real Betis",
       "away": "Racing Santander",
-      "kickoff_unix": 1797105600.0,
-      "league": "La Liga",
+      "league": "esp.1",
       "league_code": "esp.1",
-      "phase": "unknown",
-      "verified_quotes": 0,
+      "kickoff_unix": 1797105600.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "ESPN"
+      ],
+      "verified_quotes": 4,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
       "indicative_bookmaker_quotes": [],
       "fair_odds_modelled": {
-        "home": 1.53,
-        "draw": 5.48,
-        "away": 6.04
+        "home": 1.47,
+        "draw": 5.65,
+        "away": 6.98
       },
       "tipsaudit_source_url": "https://tipsaudit.com/match/24175/real-betis-vs-racing-santander-2026-12-12",
       "tipsaudit_id": "24175",
-      "source_confirmed": "TipsAudit schedule only",
-      "data_sources": [
-        "TipsAudit"
-      ],
-      "coverage": "no_bookmaker_price"
+      "source_confirmed": "NEXUS or ESPN",
+      "coverage": "verified_price"
     },
     {
       "home": "Atlético Madrid",
@@ -252,9 +190,9 @@
       "boxscore_stats_source": "",
       "indicative_bookmaker_quotes": [],
       "fair_odds_modelled": {
-        "home": 1.35,
-        "draw": 6.15,
-        "away": 10.43
+        "home": 1.38,
+        "draw": 5.85,
+        "away": 9.6
       },
       "tipsaudit_source_url": "https://tipsaudit.com/match/24174/atletico-madrid-vs-valencia-2026-12-13",
       "tipsaudit_id": "24174",
@@ -293,8 +231,8 @@
       "verified_quotes": 0,
       "indicative_bookmaker_quotes": [],
       "fair_odds_modelled": {
-        "home": 3.53,
-        "draw": 3.64,
+        "home": 3.51,
+        "draw": 3.67,
         "away": 2.26
       },
       "tipsaudit_source_url": "https://tipsaudit.com/match/24176/deportivo-la-coruna-vs-athletic-club-2026-12-13",
@@ -323,8 +261,8 @@
       "indicative_bookmaker_quotes": [],
       "fair_odds_modelled": {
         "home": 1.59,
-        "draw": 4.63,
-        "away": 6.48
+        "draw": 4.64,
+        "away": 6.47
       },
       "tipsaudit_source_url": "https://tipsaudit.com/match/24189/real-sociedad-vs-getafe-2026-12-13",
       "tipsaudit_id": "24189",
@@ -349,13 +287,35 @@
       "indicative_bookmaker_quotes": [],
       "fair_odds_modelled": {
         "home": 1.13,
-        "draw": 13.24,
-        "away": 24.71
+        "draw": 13.23,
+        "away": 24.61
       },
       "tipsaudit_source_url": "https://tipsaudit.com/match/24187/real-madrid-vs-osasuna-2026-12-13",
       "tipsaudit_id": "24187",
       "source_confirmed": "NEXUS or ESPN",
       "coverage": "no_bookmaker_price"
+    },
+    {
+      "home": "Como",
+      "away": "Bologna",
+      "league": "ita.1",
+      "league_code": "ita.1",
+      "kickoff_unix": 1797104700.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "ESPN"
+      ],
+      "verified_quotes": 7,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
+      "indicative_bookmaker_quotes": [],
+      "fair_odds_modelled": null,
+      "tipsaudit_source_url": null,
+      "tipsaudit_id": null,
+      "source_confirmed": "NEXUS or ESPN",
+      "coverage": "verified_price"
     },
     {
       "home": "Lazio",
@@ -446,116 +406,6 @@
       "coverage": "no_bookmaker_price"
     },
     {
-      "home": "1. FC Köln",
-      "away": "RB Leipzig",
-      "kickoff_unix": 1797085800.0,
-      "league": "Bundesliga",
-      "league_code": "ger.1",
-      "phase": "unknown",
-      "verified_quotes": 0,
-      "indicative_bookmaker_quotes": [],
-      "fair_odds_modelled": {
-        "home": 3.97,
-        "draw": 4.51,
-        "away": 1.9
-      },
-      "tipsaudit_source_url": "https://tipsaudit.com/match/23670/1-fc-koln-vs-rb-leipzig-2026-12-12",
-      "tipsaudit_id": "23670",
-      "source_confirmed": "TipsAudit schedule only",
-      "data_sources": [
-        "TipsAudit"
-      ],
-      "coverage": "no_bookmaker_price"
-    },
-    {
-      "home": "Borussia Dortmund",
-      "away": "FC Augsburg",
-      "kickoff_unix": 1797085800.0,
-      "league": "Bundesliga",
-      "league_code": "ger.1",
-      "phase": "unknown",
-      "verified_quotes": 0,
-      "indicative_bookmaker_quotes": [],
-      "fair_odds_modelled": {
-        "home": 1.58,
-        "draw": 5.18,
-        "away": 5.78
-      },
-      "tipsaudit_source_url": "https://tipsaudit.com/match/23668/borussia-dortmund-vs-fc-augsburg-2026-12-12",
-      "tipsaudit_id": "23668",
-      "source_confirmed": "TipsAudit schedule only",
-      "data_sources": [
-        "TipsAudit"
-      ],
-      "coverage": "no_bookmaker_price"
-    },
-    {
-      "home": "SC Paderborn 07",
-      "away": "SV Elversberg",
-      "kickoff_unix": 1797085800.0,
-      "league": "Bundesliga",
-      "league_code": "ger.1",
-      "phase": "unknown",
-      "verified_quotes": 0,
-      "indicative_bookmaker_quotes": [],
-      "fair_odds_modelled": {
-        "home": 2.48,
-        "draw": 4.04,
-        "away": 2.86
-      },
-      "tipsaudit_source_url": "https://tipsaudit.com/match/23671/sc-paderborn-07-vs-sv-elversberg-2026-12-12",
-      "tipsaudit_id": "23671",
-      "source_confirmed": "TipsAudit schedule only",
-      "data_sources": [
-        "TipsAudit"
-      ],
-      "coverage": "no_bookmaker_price"
-    },
-    {
-      "home": "VfB Stuttgart",
-      "away": "Union Berlin",
-      "kickoff_unix": 1797085800.0,
-      "league": "Bundesliga",
-      "league_code": "ger.1",
-      "phase": "unknown",
-      "verified_quotes": 0,
-      "indicative_bookmaker_quotes": [],
-      "fair_odds_modelled": {
-        "home": 1.45,
-        "draw": 5.81,
-        "away": 7.18
-      },
-      "tipsaudit_source_url": "https://tipsaudit.com/match/23669/vfb-stuttgart-vs-union-berlin-2026-12-12",
-      "tipsaudit_id": "23669",
-      "source_confirmed": "TipsAudit schedule only",
-      "data_sources": [
-        "TipsAudit"
-      ],
-      "coverage": "no_bookmaker_price"
-    },
-    {
-      "home": "Borussia Mönchengladbach",
-      "away": "Eintracht Frankfurt",
-      "kickoff_unix": 1797096600.0,
-      "league": "Bundesliga",
-      "league_code": "ger.1",
-      "phase": "unknown",
-      "verified_quotes": 0,
-      "indicative_bookmaker_quotes": [],
-      "fair_odds_modelled": {
-        "home": 3.13,
-        "draw": 4.16,
-        "away": 2.27
-      },
-      "tipsaudit_source_url": "https://tipsaudit.com/match/23744/borussia-monchengladbach-vs-eintracht-frankfurt-2026-12-12",
-      "tipsaudit_id": "23744",
-      "source_confirmed": "TipsAudit schedule only",
-      "data_sources": [
-        "TipsAudit"
-      ],
-      "coverage": "no_bookmaker_price"
-    },
-    {
       "home": "FSV Mainz 05",
       "away": "SC Freiburg",
       "kickoff_unix": 1797172200.0,
@@ -609,9 +459,9 @@
       "verified_quotes": 0,
       "indicative_bookmaker_quotes": [],
       "fair_odds_modelled": {
-        "home": 4.03,
-        "draw": 4.63,
-        "away": 1.87
+        "home": 4.13,
+        "draw": 4.64,
+        "away": 1.84
       },
       "tipsaudit_source_url": "https://tipsaudit.com/match/24196/1899-hoffenheim-vs-bayern-munchen-2026-12-13",
       "tipsaudit_id": "24196",
@@ -660,38 +510,12 @@
       "boxscore_stats_source": "",
       "indicative_bookmaker_quotes": [],
       "fair_odds_modelled": {
-        "home": 3.93,
-        "draw": 4.47,
+        "home": 3.94,
+        "draw": 4.46,
         "away": 1.92
       },
       "tipsaudit_source_url": "https://tipsaudit.com/match/24209/werder-bremen-vs-bayer-leverkusen-2026-12-13",
       "tipsaudit_id": "24209",
-      "source_confirmed": "NEXUS or ESPN",
-      "coverage": "no_bookmaker_price"
-    },
-    {
-      "home": "Paris Saint-Germain",
-      "away": "Paris FC",
-      "league": "Ligue 1",
-      "league_code": "fra.1",
-      "kickoff_unix": 1797092100.0,
-      "phase": "scheduled",
-      "data_sources": [
-        "ESPN"
-      ],
-      "verified_quotes": 0,
-      "observed_corner_counts": false,
-      "observed_card_counts": false,
-      "observed_shots_on_counts": false,
-      "boxscore_stats_source": "",
-      "indicative_bookmaker_quotes": [],
-      "fair_odds_modelled": {
-        "home": 1.48,
-        "draw": 5.65,
-        "away": 6.74
-      },
-      "tipsaudit_source_url": "https://tipsaudit.com/match/23726/paris-saint-germain-vs-paris-fc-2026-12-12",
-      "tipsaudit_id": "23726",
       "source_confirmed": "NEXUS or ESPN",
       "coverage": "no_bookmaker_price"
     },
@@ -705,21 +529,21 @@
       "data_sources": [
         "ESPN"
       ],
-      "verified_quotes": 0,
+      "verified_quotes": 7,
       "observed_corner_counts": false,
       "observed_card_counts": false,
       "observed_shots_on_counts": false,
       "boxscore_stats_source": "",
       "indicative_bookmaker_quotes": [],
       "fair_odds_modelled": {
-        "home": 4.05,
-        "draw": 3.94,
-        "away": 2.0
+        "home": 4.61,
+        "draw": 3.84,
+        "away": 1.91
       },
       "tipsaudit_source_url": "https://tipsaudit.com/match/23758/angers-vs-strasbourg-2026-12-12",
       "tipsaudit_id": "23758",
       "source_confirmed": "NEXUS or ESPN",
-      "coverage": "no_bookmaker_price"
+      "coverage": "verified_price"
     },
     {
       "home": "Brest",
@@ -731,7 +555,7 @@
       "data_sources": [
         "ESPN"
       ],
-      "verified_quotes": 0,
+      "verified_quotes": 7,
       "observed_corner_counts": false,
       "observed_card_counts": false,
       "observed_shots_on_counts": false,
@@ -741,7 +565,7 @@
       "tipsaudit_source_url": null,
       "tipsaudit_id": null,
       "source_confirmed": "NEXUS or ESPN",
-      "coverage": "no_bookmaker_price"
+      "coverage": "verified_price"
     },
     {
       "home": "Le Havre AC",
@@ -753,21 +577,21 @@
       "data_sources": [
         "ESPN"
       ],
-      "verified_quotes": 0,
+      "verified_quotes": 3,
       "observed_corner_counts": false,
       "observed_card_counts": false,
       "observed_shots_on_counts": false,
       "boxscore_stats_source": "",
       "indicative_bookmaker_quotes": [],
       "fair_odds_modelled": {
-        "home": 2.91,
-        "draw": 3.47,
-        "away": 2.71
+        "home": 2.93,
+        "draw": 3.36,
+        "away": 2.76
       },
       "tipsaudit_source_url": "https://tipsaudit.com/match/23760/le-havre-vs-le-mans-2026-12-12",
       "tipsaudit_id": "23760",
       "source_confirmed": "NEXUS or ESPN",
-      "coverage": "no_bookmaker_price"
+      "coverage": "verified_price"
     },
     {
       "home": "Nice",
@@ -779,21 +603,21 @@
       "data_sources": [
         "ESPN"
       ],
-      "verified_quotes": 0,
+      "verified_quotes": 3,
       "observed_corner_counts": false,
       "observed_card_counts": false,
       "observed_shots_on_counts": false,
       "boxscore_stats_source": "",
       "indicative_bookmaker_quotes": [],
       "fair_odds_modelled": {
-        "home": 2.45,
-        "draw": 3.86,
-        "away": 3.01
+        "home": 2.6,
+        "draw": 3.69,
+        "away": 2.9
       },
       "tipsaudit_source_url": "https://tipsaudit.com/match/23761/nice-vs-lens-2026-12-12",
       "tipsaudit_id": "23761",
       "source_confirmed": "NEXUS or ESPN",
-      "coverage": "no_bookmaker_price"
+      "coverage": "verified_price"
     },
     {
       "home": "Stade Brestois 29",
@@ -805,9 +629,9 @@
       "verified_quotes": 0,
       "indicative_bookmaker_quotes": [],
       "fair_odds_modelled": {
-        "home": 1.78,
-        "draw": 4.23,
-        "away": 4.94
+        "home": 1.96,
+        "draw": 3.91,
+        "away": 4.27
       },
       "tipsaudit_source_url": "https://tipsaudit.com/match/23759/stade-brestois-29-vs-estac-troyes-2026-12-12",
       "tipsaudit_id": "23759",
@@ -834,9 +658,9 @@
       "boxscore_stats_source": "",
       "indicative_bookmaker_quotes": [],
       "fair_odds_modelled": {
-        "home": 3.17,
-        "draw": 3.31,
-        "away": 2.62
+        "home": 3.19,
+        "draw": 3.3,
+        "away": 2.61
       },
       "tipsaudit_source_url": "https://tipsaudit.com/match/24145/lorient-vs-lille-2026-12-13",
       "tipsaudit_id": "24145",
@@ -853,9 +677,9 @@
       "verified_quotes": 0,
       "indicative_bookmaker_quotes": [],
       "fair_odds_modelled": {
-        "home": 2.45,
-        "draw": 3.92,
-        "away": 2.97
+        "home": 2.42,
+        "draw": 3.94,
+        "away": 3.01
       },
       "tipsaudit_source_url": "https://tipsaudit.com/match/24195/rennes-vs-monaco-2026-12-13",
       "tipsaudit_id": "24195",
@@ -945,9 +769,9 @@
       "verified_quotes": 0,
       "indicative_bookmaker_quotes": [],
       "fair_odds_modelled": {
-        "home": 2.31,
-        "draw": 3.48,
-        "away": 3.58
+        "home": 2.28,
+        "draw": 3.44,
+        "away": 3.69
       },
       "tipsaudit_source_url": "https://tipsaudit.com/match/24711/guadalajara-chivas-vs-cruz-azul-2026-12-14",
       "tipsaudit_id": "24711",
@@ -967,6 +791,80 @@
       "data_sources": [
         "ESPN"
       ],
+      "verified_quotes": 3,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
+      "indicative_bookmaker_quotes": [],
+      "fair_odds_modelled": null,
+      "tipsaudit_source_url": null,
+      "tipsaudit_id": null,
+      "source_confirmed": "NEXUS or ESPN",
+      "coverage": "verified_price"
+    },
+    {
+      "home": "New England Revolution",
+      "away": "Charlotte FC",
+      "league": "usa.1",
+      "league_code": "usa.1",
+      "kickoff_unix": 1797118200.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "ESPN"
+      ],
+      "verified_quotes": 3,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
+      "indicative_bookmaker_quotes": [],
+      "fair_odds_modelled": {
+        "home": 2.17,
+        "draw": 3.78,
+        "away": 3.65
+      },
+      "tipsaudit_source_url": "https://tipsaudit.com/match/24612/new-england-revolution-vs-charlotte-2026-12-12",
+      "tipsaudit_id": "24612",
+      "source_confirmed": "NEXUS or ESPN",
+      "coverage": "verified_price"
+    },
+    {
+      "home": "Vancouver Whitecaps",
+      "away": "St. Louis CITY SC",
+      "league": "usa.1",
+      "league_code": "usa.1",
+      "kickoff_unix": 1797127200.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "ESPN"
+      ],
+      "verified_quotes": 4,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
+      "indicative_bookmaker_quotes": [],
+      "fair_odds_modelled": {
+        "home": 1.61,
+        "draw": 4.8,
+        "away": 5.92
+      },
+      "tipsaudit_source_url": "https://tipsaudit.com/match/24613/vancouver-whitecaps-vs-st-louis-city-2026-12-13",
+      "tipsaudit_id": "24613",
+      "source_confirmed": "NEXUS or ESPN",
+      "coverage": "verified_price"
+    },
+    {
+      "home": "Gil Vicente",
+      "away": "Sporting CP",
+      "league": "por.1",
+      "league_code": "por.1",
+      "kickoff_unix": 1797107400.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "ESPN"
+      ],
       "verified_quotes": 0,
       "observed_corner_counts": false,
       "observed_card_counts": false,
@@ -980,113 +878,29 @@
       "coverage": "no_bookmaker_price"
     },
     {
-      "home": "New England Revolution",
-      "away": "Charlotte",
-      "kickoff_unix": 1797118200.0,
-      "league": "MLS",
-      "league_code": "usa.1",
-      "phase": "unknown",
-      "verified_quotes": 0,
-      "indicative_bookmaker_quotes": [],
-      "fair_odds_modelled": {
-        "home": 2.15,
-        "draw": 3.8,
-        "away": 3.69
-      },
-      "tipsaudit_source_url": "https://tipsaudit.com/match/24612/new-england-revolution-vs-charlotte-2026-12-12",
-      "tipsaudit_id": "24612",
-      "source_confirmed": "TipsAudit schedule only",
-      "data_sources": [
-        "TipsAudit"
-      ],
-      "coverage": "no_bookmaker_price"
-    },
-    {
-      "home": "Vancouver Whitecaps",
-      "away": "St. Louis City",
-      "kickoff_unix": 1797127200.0,
-      "league": "MLS",
-      "league_code": "usa.1",
-      "phase": "unknown",
-      "verified_quotes": 0,
-      "indicative_bookmaker_quotes": [],
-      "fair_odds_modelled": {
-        "home": 1.6,
-        "draw": 4.88,
-        "away": 5.84
-      },
-      "tipsaudit_source_url": "https://tipsaudit.com/match/24613/vancouver-whitecaps-vs-st-louis-city-2026-12-13",
-      "tipsaudit_id": "24613",
-      "source_confirmed": "TipsAudit schedule only",
-      "data_sources": [
-        "TipsAudit"
-      ],
-      "coverage": "no_bookmaker_price"
-    },
-    {
-      "home": "Utrecht",
-      "away": "Fortuna Sittard",
-      "kickoff_unix": 1797089400.0,
-      "league": "Eredivisie",
-      "league_code": "ned.1",
-      "phase": "unknown",
-      "verified_quotes": 0,
-      "indicative_bookmaker_quotes": [],
-      "fair_odds_modelled": {
-        "home": 1.72,
-        "draw": 4.5,
-        "away": 5.12
-      },
-      "tipsaudit_source_url": "https://tipsaudit.com/match/23714/utrecht-vs-fortuna-sittard-2026-12-12",
-      "tipsaudit_id": "23714",
-      "source_confirmed": "TipsAudit schedule only",
-      "data_sources": [
-        "TipsAudit"
-      ],
-      "coverage": "no_bookmaker_price"
-    },
-    {
-      "home": "Heerenveen",
-      "away": "GO Ahead Eagles",
-      "kickoff_unix": 1797097500.0,
-      "league": "Eredivisie",
-      "league_code": "ned.1",
-      "phase": "unknown",
-      "verified_quotes": 0,
-      "indicative_bookmaker_quotes": [],
-      "fair_odds_modelled": {
-        "home": 1.64,
-        "draw": 4.96,
-        "away": 5.27
-      },
-      "tipsaudit_source_url": "https://tipsaudit.com/match/23746/heerenveen-vs-go-ahead-eagles-2026-12-12",
-      "tipsaudit_id": "23746",
-      "source_confirmed": "TipsAudit schedule only",
-      "data_sources": [
-        "TipsAudit"
-      ],
-      "coverage": "no_bookmaker_price"
-    },
-    {
       "home": "PEC Zwolle",
       "away": "Excelsior",
-      "kickoff_unix": 1797105600.0,
-      "league": "Eredivisie",
+      "league": "ned.1",
       "league_code": "ned.1",
-      "phase": "unknown",
+      "kickoff_unix": 1797105600.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "ESPN"
+      ],
       "verified_quotes": 0,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
       "indicative_bookmaker_quotes": [],
       "fair_odds_modelled": {
-        "home": 2.36,
-        "draw": 3.77,
-        "away": 3.22
+        "home": 2.49,
+        "draw": 3.62,
+        "away": 3.11
       },
       "tipsaudit_source_url": "https://tipsaudit.com/match/23762/pec-zwolle-vs-excelsior-2026-12-12",
       "tipsaudit_id": "23762",
-      "source_confirmed": "TipsAudit schedule only",
-      "data_sources": [
-        "TipsAudit"
-      ],
+      "source_confirmed": "NEXUS or ESPN",
       "coverage": "no_bookmaker_price"
     },
     {
@@ -1099,9 +913,9 @@
       "verified_quotes": 0,
       "indicative_bookmaker_quotes": [],
       "fair_odds_modelled": {
-        "home": 1.12,
-        "draw": 16.01,
-        "away": 24.23
+        "home": 1.13,
+        "draw": 14.21,
+        "away": 20.69
       },
       "tipsaudit_source_url": "https://tipsaudit.com/match/24124/psv-eindhoven-vs-telstar-2026-12-13",
       "tipsaudit_id": "24124",
@@ -1121,9 +935,9 @@
       "verified_quotes": 0,
       "indicative_bookmaker_quotes": [],
       "fair_odds_modelled": {
-        "home": 3.55,
-        "draw": 4.51,
-        "away": 2.02
+        "home": 3.53,
+        "draw": 4.41,
+        "away": 2.04
       },
       "tipsaudit_source_url": "https://tipsaudit.com/match/24141/groningen-vs-feyenoord-2026-12-13",
       "tipsaudit_id": "24141",
@@ -1143,9 +957,9 @@
       "verified_quotes": 0,
       "indicative_bookmaker_quotes": [],
       "fair_odds_modelled": {
-        "home": 2.81,
-        "draw": 3.8,
-        "away": 2.63
+        "home": 3.03,
+        "draw": 3.85,
+        "away": 2.44
       },
       "tipsaudit_source_url": "https://tipsaudit.com/match/24140/willem-ii-vs-ado-den-haag-2026-12-13",
       "tipsaudit_id": "24140",
@@ -1166,8 +980,8 @@
       "indicative_bookmaker_quotes": [],
       "fair_odds_modelled": {
         "home": 1.71,
-        "draw": 4.72,
-        "away": 4.95
+        "draw": 4.74,
+        "away": 4.93
       },
       "tipsaudit_source_url": "https://tipsaudit.com/match/24162/az-alkmaar-vs-nec-nijmegen-2026-12-13",
       "tipsaudit_id": "24162",
@@ -1188,8 +1002,8 @@
       "indicative_bookmaker_quotes": [],
       "fair_odds_modelled": {
         "home": 1.36,
-        "draw": 6.93,
-        "away": 8.22
+        "draw": 6.87,
+        "away": 8.25
       },
       "tipsaudit_source_url": "https://tipsaudit.com/match/24210/ajax-vs-cambuur-2026-12-13",
       "tipsaudit_id": "24210",
@@ -1307,74 +1121,6 @@
       "coverage": "no_bookmaker_price"
     },
     {
-      "home": "Levante",
-      "away": "Alaves",
-      "kickoff_unix": 1797080400.0,
-      "league": "La Liga",
-      "league_code": "esp.1",
-      "phase": "unknown",
-      "verified_quotes": 0,
-      "indicative_bookmaker_quotes": [],
-      "tipsaudit_source_url": "https://tipsaudit.com/match/24180/levante-vs-alaves-2026-12-12",
-      "tipsaudit_id": "24180",
-      "source_confirmed": "TipsAudit schedule only",
-      "data_sources": [
-        "TipsAudit"
-      ],
-      "coverage": "no_bookmaker_price"
-    },
-    {
-      "home": "Villarreal",
-      "away": "Rayo Vallecano",
-      "kickoff_unix": 1797088500.0,
-      "league": "La Liga",
-      "league_code": "esp.1",
-      "phase": "unknown",
-      "verified_quotes": 0,
-      "indicative_bookmaker_quotes": [],
-      "tipsaudit_source_url": "https://tipsaudit.com/match/24190/villarreal-vs-rayo-vallecano-2026-12-12",
-      "tipsaudit_id": "24190",
-      "source_confirmed": "TipsAudit schedule only",
-      "data_sources": [
-        "TipsAudit"
-      ],
-      "coverage": "no_bookmaker_price"
-    },
-    {
-      "home": "Malaga",
-      "away": "Barcelona",
-      "kickoff_unix": 1797096600.0,
-      "league": "La Liga",
-      "league_code": "esp.1",
-      "phase": "unknown",
-      "verified_quotes": 0,
-      "indicative_bookmaker_quotes": [],
-      "tipsaudit_source_url": "https://tipsaudit.com/match/24181/malaga-vs-barcelona-2026-12-12",
-      "tipsaudit_id": "24181",
-      "source_confirmed": "TipsAudit schedule only",
-      "data_sources": [
-        "TipsAudit"
-      ],
-      "coverage": "no_bookmaker_price"
-    },
-    {
-      "home": "Real Betis",
-      "away": "Racing Santander",
-      "kickoff_unix": 1797105600.0,
-      "league": "La Liga",
-      "league_code": "esp.1",
-      "phase": "unknown",
-      "verified_quotes": 0,
-      "indicative_bookmaker_quotes": [],
-      "tipsaudit_source_url": "https://tipsaudit.com/match/24175/real-betis-vs-racing-santander-2026-12-12",
-      "tipsaudit_id": "24175",
-      "source_confirmed": "TipsAudit schedule only",
-      "data_sources": [
-        "TipsAudit"
-      ],
-      "coverage": "no_bookmaker_price"
-    },
-    {
       "home": "Atlético Madrid",
       "away": "Valencia",
       "league": "La Liga",
@@ -1560,91 +1306,6 @@
       "coverage": "no_bookmaker_price"
     },
     {
-      "home": "1. FC Köln",
-      "away": "RB Leipzig",
-      "kickoff_unix": 1797085800.0,
-      "league": "Bundesliga",
-      "league_code": "ger.1",
-      "phase": "unknown",
-      "verified_quotes": 0,
-      "indicative_bookmaker_quotes": [],
-      "tipsaudit_source_url": "https://tipsaudit.com/match/23670/1-fc-koln-vs-rb-leipzig-2026-12-12",
-      "tipsaudit_id": "23670",
-      "source_confirmed": "TipsAudit schedule only",
-      "data_sources": [
-        "TipsAudit"
-      ],
-      "coverage": "no_bookmaker_price"
-    },
-    {
-      "home": "Borussia Dortmund",
-      "away": "FC Augsburg",
-      "kickoff_unix": 1797085800.0,
-      "league": "Bundesliga",
-      "league_code": "ger.1",
-      "phase": "unknown",
-      "verified_quotes": 0,
-      "indicative_bookmaker_quotes": [],
-      "tipsaudit_source_url": "https://tipsaudit.com/match/23668/borussia-dortmund-vs-fc-augsburg-2026-12-12",
-      "tipsaudit_id": "23668",
-      "source_confirmed": "TipsAudit schedule only",
-      "data_sources": [
-        "TipsAudit"
-      ],
-      "coverage": "no_bookmaker_price"
-    },
-    {
-      "home": "SC Paderborn 07",
-      "away": "SV Elversberg",
-      "kickoff_unix": 1797085800.0,
-      "league": "Bundesliga",
-      "league_code": "ger.1",
-      "phase": "unknown",
-      "verified_quotes": 0,
-      "indicative_bookmaker_quotes": [],
-      "tipsaudit_source_url": "https://tipsaudit.com/match/23671/sc-paderborn-07-vs-sv-elversberg-2026-12-12",
-      "tipsaudit_id": "23671",
-      "source_confirmed": "TipsAudit schedule only",
-      "data_sources": [
-        "TipsAudit"
-      ],
-      "coverage": "no_bookmaker_price"
-    },
-    {
-      "home": "VfB Stuttgart",
-      "away": "Union Berlin",
-      "kickoff_unix": 1797085800.0,
-      "league": "Bundesliga",
-      "league_code": "ger.1",
-      "phase": "unknown",
-      "verified_quotes": 0,
-      "indicative_bookmaker_quotes": [],
-      "tipsaudit_source_url": "https://tipsaudit.com/match/23669/vfb-stuttgart-vs-union-berlin-2026-12-12",
-      "tipsaudit_id": "23669",
-      "source_confirmed": "TipsAudit schedule only",
-      "data_sources": [
-        "TipsAudit"
-      ],
-      "coverage": "no_bookmaker_price"
-    },
-    {
-      "home": "Borussia Mönchengladbach",
-      "away": "Eintracht Frankfurt",
-      "kickoff_unix": 1797096600.0,
-      "league": "Bundesliga",
-      "league_code": "ger.1",
-      "phase": "unknown",
-      "verified_quotes": 0,
-      "indicative_bookmaker_quotes": [],
-      "tipsaudit_source_url": "https://tipsaudit.com/match/23744/borussia-monchengladbach-vs-eintracht-frankfurt-2026-12-12",
-      "tipsaudit_id": "23744",
-      "source_confirmed": "TipsAudit schedule only",
-      "data_sources": [
-        "TipsAudit"
-      ],
-      "coverage": "no_bookmaker_price"
-    },
-    {
       "home": "FSV Mainz 05",
       "away": "SC Freiburg",
       "kickoff_unix": 1797172200.0,
@@ -1738,111 +1399,6 @@
       "indicative_bookmaker_quotes": [],
       "tipsaudit_source_url": "https://tipsaudit.com/match/24209/werder-bremen-vs-bayer-leverkusen-2026-12-13",
       "tipsaudit_id": "24209",
-      "source_confirmed": "NEXUS or ESPN",
-      "coverage": "no_bookmaker_price"
-    },
-    {
-      "home": "Paris Saint-Germain",
-      "away": "Paris FC",
-      "league": "Ligue 1",
-      "league_code": "fra.1",
-      "kickoff_unix": 1797092100.0,
-      "phase": "scheduled",
-      "data_sources": [
-        "ESPN"
-      ],
-      "verified_quotes": 0,
-      "observed_corner_counts": false,
-      "observed_card_counts": false,
-      "observed_shots_on_counts": false,
-      "boxscore_stats_source": "",
-      "indicative_bookmaker_quotes": [],
-      "tipsaudit_source_url": "https://tipsaudit.com/match/23726/paris-saint-germain-vs-paris-fc-2026-12-12",
-      "tipsaudit_id": "23726",
-      "source_confirmed": "NEXUS or ESPN",
-      "coverage": "no_bookmaker_price"
-    },
-    {
-      "home": "Angers",
-      "away": "Strasbourg",
-      "league": "Ligue 1",
-      "league_code": "fra.1",
-      "kickoff_unix": 1797104700.0,
-      "phase": "scheduled",
-      "data_sources": [
-        "ESPN"
-      ],
-      "verified_quotes": 0,
-      "observed_corner_counts": false,
-      "observed_card_counts": false,
-      "observed_shots_on_counts": false,
-      "boxscore_stats_source": "",
-      "indicative_bookmaker_quotes": [],
-      "tipsaudit_source_url": "https://tipsaudit.com/match/23758/angers-vs-strasbourg-2026-12-12",
-      "tipsaudit_id": "23758",
-      "source_confirmed": "NEXUS or ESPN",
-      "coverage": "no_bookmaker_price"
-    },
-    {
-      "home": "Brest",
-      "away": "Troyes",
-      "league": "Ligue 1",
-      "league_code": "fra.1",
-      "kickoff_unix": 1797104700.0,
-      "phase": "scheduled",
-      "data_sources": [
-        "ESPN"
-      ],
-      "verified_quotes": 0,
-      "observed_corner_counts": false,
-      "observed_card_counts": false,
-      "observed_shots_on_counts": false,
-      "boxscore_stats_source": "",
-      "indicative_bookmaker_quotes": [],
-      "tipsaudit_source_url": null,
-      "tipsaudit_id": null,
-      "source_confirmed": "NEXUS or ESPN",
-      "coverage": "no_bookmaker_price"
-    },
-    {
-      "home": "Le Havre AC",
-      "away": "Le Mans",
-      "league": "Ligue 1",
-      "league_code": "fra.1",
-      "kickoff_unix": 1797104700.0,
-      "phase": "scheduled",
-      "data_sources": [
-        "ESPN"
-      ],
-      "verified_quotes": 0,
-      "observed_corner_counts": false,
-      "observed_card_counts": false,
-      "observed_shots_on_counts": false,
-      "boxscore_stats_source": "",
-      "indicative_bookmaker_quotes": [],
-      "tipsaudit_source_url": "https://tipsaudit.com/match/23760/le-havre-vs-le-mans-2026-12-12",
-      "tipsaudit_id": "23760",
-      "source_confirmed": "NEXUS or ESPN",
-      "coverage": "no_bookmaker_price"
-    },
-    {
-      "home": "Nice",
-      "away": "Lens",
-      "league": "Ligue 1",
-      "league_code": "fra.1",
-      "kickoff_unix": 1797104700.0,
-      "phase": "scheduled",
-      "data_sources": [
-        "ESPN"
-      ],
-      "verified_quotes": 0,
-      "observed_corner_counts": false,
-      "observed_card_counts": false,
-      "observed_shots_on_counts": false,
-      "boxscore_stats_source": "",
-      "indicative_bookmaker_quotes": [],
-      "tipsaudit_source_url": "https://tipsaudit.com/match/23761/nice-vs-lens-2026-12-12",
-      "tipsaudit_id": "23761",
       "source_confirmed": "NEXUS or ESPN",
       "coverage": "no_bookmaker_price"
     },
@@ -1982,11 +1538,11 @@
       "coverage": "no_bookmaker_price"
     },
     {
-      "home": "Rosario Central",
-      "away": "River Plate",
-      "league": "Liga Profesional Argentina",
-      "league_code": "arg.1",
-      "kickoff_unix": 1797112800.0,
+      "home": "Gil Vicente",
+      "away": "Sporting CP",
+      "league": "por.1",
+      "league_code": "por.1",
+      "kickoff_unix": 1797107400.0,
       "phase": "scheduled",
       "data_sources": [
         "ESPN"
@@ -2003,88 +1559,24 @@
       "coverage": "no_bookmaker_price"
     },
     {
-      "home": "New England Revolution",
-      "away": "Charlotte",
-      "kickoff_unix": 1797118200.0,
-      "league": "MLS",
-      "league_code": "usa.1",
-      "phase": "unknown",
-      "verified_quotes": 0,
-      "indicative_bookmaker_quotes": [],
-      "tipsaudit_source_url": "https://tipsaudit.com/match/24612/new-england-revolution-vs-charlotte-2026-12-12",
-      "tipsaudit_id": "24612",
-      "source_confirmed": "TipsAudit schedule only",
-      "data_sources": [
-        "TipsAudit"
-      ],
-      "coverage": "no_bookmaker_price"
-    },
-    {
-      "home": "Vancouver Whitecaps",
-      "away": "St. Louis City",
-      "kickoff_unix": 1797127200.0,
-      "league": "MLS",
-      "league_code": "usa.1",
-      "phase": "unknown",
-      "verified_quotes": 0,
-      "indicative_bookmaker_quotes": [],
-      "tipsaudit_source_url": "https://tipsaudit.com/match/24613/vancouver-whitecaps-vs-st-louis-city-2026-12-13",
-      "tipsaudit_id": "24613",
-      "source_confirmed": "TipsAudit schedule only",
-      "data_sources": [
-        "TipsAudit"
-      ],
-      "coverage": "no_bookmaker_price"
-    },
-    {
-      "home": "Utrecht",
-      "away": "Fortuna Sittard",
-      "kickoff_unix": 1797089400.0,
-      "league": "Eredivisie",
-      "league_code": "ned.1",
-      "phase": "unknown",
-      "verified_quotes": 0,
-      "indicative_bookmaker_quotes": [],
-      "tipsaudit_source_url": "https://tipsaudit.com/match/23714/utrecht-vs-fortuna-sittard-2026-12-12",
-      "tipsaudit_id": "23714",
-      "source_confirmed": "TipsAudit schedule only",
-      "data_sources": [
-        "TipsAudit"
-      ],
-      "coverage": "no_bookmaker_price"
-    },
-    {
-      "home": "Heerenveen",
-      "away": "GO Ahead Eagles",
-      "kickoff_unix": 1797097500.0,
-      "league": "Eredivisie",
-      "league_code": "ned.1",
-      "phase": "unknown",
-      "verified_quotes": 0,
-      "indicative_bookmaker_quotes": [],
-      "tipsaudit_source_url": "https://tipsaudit.com/match/23746/heerenveen-vs-go-ahead-eagles-2026-12-12",
-      "tipsaudit_id": "23746",
-      "source_confirmed": "TipsAudit schedule only",
-      "data_sources": [
-        "TipsAudit"
-      ],
-      "coverage": "no_bookmaker_price"
-    },
-    {
       "home": "PEC Zwolle",
       "away": "Excelsior",
-      "kickoff_unix": 1797105600.0,
-      "league": "Eredivisie",
+      "league": "ned.1",
       "league_code": "ned.1",
-      "phase": "unknown",
+      "kickoff_unix": 1797105600.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "ESPN"
+      ],
       "verified_quotes": 0,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
       "indicative_bookmaker_quotes": [],
       "tipsaudit_source_url": "https://tipsaudit.com/match/23762/pec-zwolle-vs-excelsior-2026-12-12",
       "tipsaudit_id": "23762",
-      "source_confirmed": "TipsAudit schedule only",
-      "data_sources": [
-        "TipsAudit"
-      ],
+      "source_confirmed": "NEXUS or ESPN",
       "coverage": "no_bookmaker_price"
     },
     {
@@ -2149,6 +1641,23 @@
       "indicative_bookmaker_quotes": [],
       "tipsaudit_source_url": "https://tipsaudit.com/match/24162/az-alkmaar-vs-nec-nijmegen-2026-12-13",
       "tipsaudit_id": "24162",
+      "source_confirmed": "TipsAudit schedule only",
+      "data_sources": [
+        "TipsAudit"
+      ],
+      "coverage": "no_bookmaker_price"
+    },
+    {
+      "home": "Ajax",
+      "away": "Cambuur",
+      "kickoff_unix": 1797188400.0,
+      "league": "Eredivisie",
+      "league_code": "ned.1",
+      "phase": "unknown",
+      "verified_quotes": 0,
+      "indicative_bookmaker_quotes": [],
+      "tipsaudit_source_url": "https://tipsaudit.com/match/24210/ajax-vs-cambuur-2026-12-13",
+      "tipsaudit_id": "24210",
       "source_confirmed": "TipsAudit schedule only",
       "data_sources": [
         "TipsAudit"
