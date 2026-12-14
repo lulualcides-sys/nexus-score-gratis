@@ -1,35 +1,26 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-14T00:03:12.962733+00:00",
+  "checked_at": "2026-12-14T13:58:12.244471+00:00",
   "horizon_hours": 48,
-  "important_games": 4,
-  "verified_bookmaker_games": 3,
+  "important_games": 5,
+  "verified_bookmaker_games": 5,
   "indicative_only_games": 0,
-  "missing_bookmaker_price_games": 1,
+  "missing_bookmaker_price_games": 0,
   "games_with_corners_stats": 0,
   "games_with_yellow_cards_stats": 0,
   "games_with_shots_on_target_stats": 0,
   "tipsaudit": {
     "status": "checked",
-    "matched": 0,
+    "matched": 1,
     "indicative": 0,
-    "new_priority": 2
+    "new_priority": 0
   },
   "pinnacle_guest": {
-    "status": "checked",
-    "matched": 1,
-    "new_verified_game": 1,
-    "offers": 132,
-    "market_families": {
-      "match_odds": 6,
-      "team_goals": 16,
-      "asian_handicap": 34,
-      "total_goals": 38,
-      "half_time": 3,
-      "first_half_team_goals": 4,
-      "first_half_handicap": 16,
-      "first_half_goals": 16
-    }
+    "status": "stale",
+    "matched": 0,
+    "new_verified_game": 0,
+    "offers": 0,
+    "market_families": {}
   },
   "official_corners_cards": {
     "status": "no_observed_prices",
@@ -40,113 +31,71 @@
     "liquidity_verified": false
   },
   "book_quality": {
-    "status": "fresh",
-    "bookmaker_snapshot_at": "2026-12-13T21:51:36.257088+00:00",
-    "complete_market_lines": 165,
-    "incomplete_market_lines": 0,
-    "odds_eligible_for_quality": 336,
-    "invalid_quote_records": 0,
-    "families": {
-      "asian_handicap": {
-        "games": 3,
-        "odds": 68,
-        "complete_lines": 34,
-        "incomplete_lines": 0,
-        "median_overround_pct": 3.41
-      },
-      "first_half_goals": {
-        "games": 3,
-        "odds": 48,
-        "complete_lines": 24,
-        "incomplete_lines": 0,
-        "median_overround_pct": 5.04
-      },
-      "first_half_handicap": {
-        "games": 3,
-        "odds": 34,
-        "complete_lines": 17,
-        "incomplete_lines": 0,
-        "median_overround_pct": 4.0
-      },
-      "first_half_team_goals": {
-        "games": 3,
-        "odds": 12,
-        "complete_lines": 6,
-        "incomplete_lines": 0,
-        "median_overround_pct": 5.19
-      },
-      "half_time": {
-        "games": 3,
-        "odds": 9,
-        "complete_lines": 3,
-        "incomplete_lines": 0,
-        "median_overround_pct": 4.03
-      },
-      "match_odds": {
-        "games": 3,
-        "odds": 9,
-        "complete_lines": 3,
-        "incomplete_lines": 0,
-        "median_overround_pct": 3.06
-      },
-      "team_goals": {
-        "games": 3,
-        "odds": 46,
-        "complete_lines": 23,
-        "incomplete_lines": 0,
-        "median_overround_pct": 5.2
-      },
-      "total_goals": {
-        "games": 3,
-        "odds": 110,
-        "complete_lines": 55,
-        "incomplete_lines": 0,
-        "median_overround_pct": 4.51
-      }
-    }
+    "status": "stale"
   },
   "price_movements": {
-    "status": "fresh",
-    "selections_with_changes": 0,
-    "historical_snapshots": 6,
-    "top_changes": []
+    "status": "stale"
   },
   "priority_fixtures": [
     {
+      "home": "Hull City",
+      "away": "Tottenham Hotspur",
+      "league": "eng.1",
+      "league_code": "eng.1",
+      "kickoff_unix": 1797278400.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "ESPN"
+      ],
+      "verified_quotes": 10,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
+      "indicative_bookmaker_quotes": [],
+      "fair_odds_modelled": null,
+      "tipsaudit_source_url": null,
+      "tipsaudit_id": null,
+      "source_confirmed": "NEXUS or ESPN",
+      "coverage": "verified_price"
+    },
+    {
       "home": "Espanyol",
       "away": "Celta Vigo",
-      "kickoff_unix": 1797278400.0,
-      "league": "La Liga",
+      "league": "esp.1",
       "league_code": "esp.1",
-      "phase": "unknown",
-      "verified_quotes": 132,
+      "kickoff_unix": 1797278400.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "ESPN"
+      ],
+      "verified_quotes": 6,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
       "indicative_bookmaker_quotes": [],
       "fair_odds_modelled": {
-        "home": 2.69,
-        "draw": 3.29,
-        "away": 3.08
+        "home": 2.82,
+        "draw": 3.25,
+        "away": 2.96
       },
       "tipsaudit_source_url": "https://tipsaudit.com/match/24179/espanyol-vs-celta-vigo-2026-12-14",
       "tipsaudit_id": "24179",
-      "source_confirmed": "TipsAudit schedule only",
-      "data_sources": [
-        "TipsAudit",
-        "Pinnacle guest"
-      ],
-      "pinnacle_guest_quotes": 132,
+      "source_confirmed": "NEXUS or ESPN",
       "coverage": "verified_price"
     },
     {
-      "home": "Guadalajara",
-      "away": "Cruz Azul",
-      "league": "Liga MX",
-      "league_code": "mex.1",
-      "kickoff_unix": 1797214020.0,
+      "home": "Atalanta",
+      "away": "Genoa",
+      "league": "ita.1",
+      "league_code": "ita.1",
+      "kickoff_unix": 1797269400.0,
       "phase": "scheduled",
       "data_sources": [
         "ESPN"
       ],
-      "verified_quotes": 3,
+      "verified_quotes": 9,
       "observed_corner_counts": false,
       "observed_card_counts": false,
       "observed_shots_on_counts": false,
@@ -159,38 +108,38 @@
       "coverage": "verified_price"
     },
     {
-      "home": "Guadalajara Chivas",
-      "away": "Cruz Azul",
-      "kickoff_unix": 1797214020.0,
-      "league": "Liga MX",
-      "league_code": "mex.1",
-      "phase": "unknown",
-      "verified_quotes": 0,
-      "indicative_bookmaker_quotes": [],
-      "fair_odds_modelled": {
-        "home": 2.19,
-        "draw": 3.61,
-        "away": 3.75
-      },
-      "tipsaudit_source_url": "https://tipsaudit.com/match/24711/guadalajara-chivas-vs-cruz-azul-2026-12-14",
-      "tipsaudit_id": "24711",
-      "source_confirmed": "TipsAudit schedule only",
-      "data_sources": [
-        "TipsAudit"
-      ],
-      "coverage": "no_bookmaker_price"
-    },
-    {
-      "home": "Independiente Santa Fe",
-      "away": "Atlético Bucaramanga",
-      "league": "col.1",
-      "league_code": "col.1",
-      "kickoff_unix": 1797204600.0,
+      "home": "Juventus",
+      "away": "Monza",
+      "league": "ita.1",
+      "league_code": "ita.1",
+      "kickoff_unix": 1797277500.0,
       "phase": "scheduled",
       "data_sources": [
         "ESPN"
       ],
-      "verified_quotes": 7,
+      "verified_quotes": 10,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
+      "indicative_bookmaker_quotes": [],
+      "fair_odds_modelled": null,
+      "tipsaudit_source_url": null,
+      "tipsaudit_id": null,
+      "source_confirmed": "NEXUS or ESPN",
+      "coverage": "verified_price"
+    },
+    {
+      "home": "Benfica",
+      "away": "Braga",
+      "league": "por.1",
+      "league_code": "por.1",
+      "kickoff_unix": 1797279300.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "ESPN"
+      ],
+      "verified_quotes": 4,
       "observed_corner_counts": false,
       "observed_card_counts": false,
       "observed_shots_on_counts": false,
@@ -203,24 +152,6 @@
       "coverage": "verified_price"
     }
   ],
-  "top_missing": [
-    {
-      "home": "Guadalajara Chivas",
-      "away": "Cruz Azul",
-      "kickoff_unix": 1797214020.0,
-      "league": "Liga MX",
-      "league_code": "mex.1",
-      "phase": "unknown",
-      "verified_quotes": 0,
-      "indicative_bookmaker_quotes": [],
-      "tipsaudit_source_url": "https://tipsaudit.com/match/24711/guadalajara-chivas-vs-cruz-azul-2026-12-14",
-      "tipsaudit_id": "24711",
-      "source_confirmed": "TipsAudit schedule only",
-      "data_sources": [
-        "TipsAudit"
-      ],
-      "coverage": "no_bookmaker_price"
-    }
-  ],
+  "top_missing": [],
   "explanation": "Verified: timestamped source bookmaker quote. Indicative: bookmaker price from third party without origin timestamp; not accepted as executable odd. Missing: do not invent quote. No volume >3000 BRL inferred."
 }
