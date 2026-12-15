@@ -2,14 +2,25 @@
 
 **CONFIDENCIAL:** este painel inclui dados financeiros. Mantenha o repositório GitHub privado.
 
-Atualizado pelo GitHub Actions. Último status da coleta: **2026-12-14T22:34:42.764943+00:00**.
+Atualizado pelo GitHub Actions. Último status da coleta: **2026-12-15T16:47:31.619305+00:00**.
 
-Fontes da última execução: **ESPN**. Jogos ao vivo encontrados: **3**.
+Fontes da última execução: **ESPN**. Jogos ao vivo encontrados: **0**.
 
 **Importante:** odds 1X2 reais podem ser salvas por outro módulo; sinais EV+ só existem quando há modelo com dados anteriores ao jogo. P/L da Bolsa é histórico independente, não resultado dos sinais.
 
 | Dia | Partida | Placar | Pressão (minutos) | Scouts/mercados observáveis |
 |---|---|---|---:|---|
+| 2026-12-15 | Peterborough United × Notts County | 0-0 | 0 | Match Odds 1X2: Casa 2,40, Empate 3,45, Fora 2,85 |
+| 2026-12-15 | Barnsley × Milton Keynes Dons | 0-0 | 0 | Match Odds 1X2: Casa 2,95, Empate 3,85, Fora 2,15 |
+| 2026-12-15 | Doncaster Rovers × Oxford United | 0-0 | 0 | Match Odds 1X2: Casa 3,05, Empate 3,60, Fora 2,20 |
+| 2026-12-15 | Colchester United × Port Vale | 0-0 | 0 | Match Odds 1X2: Casa 3,30, Empate 3,35, Fora 2,20 |
+| 2026-12-15 | Zamora CF × Real Betis | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-15 | FC Cartagena × Sevilla | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-15 | Real Zaragoza × Barcelona | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-15 | CE Europa × Málaga | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-15 | Antequera CF × Villarreal | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-15 | Al Hazem × Al Qadsiah | 1-6 | 0 | Chutes no alvo: 2.0×11.0 |
+| 2026-12-15 | Al Ahli × Al Ettifaq | 0-0 | 0 | Match Odds 1X2: Casa 1,44, Empate 4,90, Fora 6,00 |
 | 2026-12-14 | Hull City × Tottenham Hotspur | 2-0 | 0 | Chutes no alvo: 5.0×6.0; Match Odds 1X2: Casa 4,30, Empate 3,60, Fora 1,87 |
 | 2026-12-14 | Espanyol × Celta Vigo | 1-1 | 0 | Chutes no alvo: 6.0×4.0; Match Odds 1X2: Casa 2,55, Empate 3,15, Fora 2,95 |
 | 2026-12-14 | Eldense × FC Andorra | 1-2 | 0 | Chutes no alvo: 7.0×2.0; Match Odds 1X2: Casa 2,60, Empate 3,25, Fora 2,75 |
@@ -129,17 +140,6 @@ Fontes da última execução: **ESPN**. Jogos ao vivo encontrados: **3**.
 | 2026-12-12 | Milton Keynes Dons × Cambridge United | 4-1 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2026-12-12 | Mansfield Town × Wycombe Wanderers | 0-1 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2026-12-12 | Luton Town × Wigan Athletic | 1-3 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-12 | Huddersfield Town × Leyton Orient | 1-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-12 | Doncaster Rovers × Bromley | 1-1 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-12 | Burton Albion × Reading | 2-5 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-12 | Bradford City × AFC Wimbledon | 2-1 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-12 | Tranmere Rovers × York City | 3-1 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-12 | Shrewsbury Town × Port Vale | 2-3 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-12 | Salford City × Colchester United | 1-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-12 | Rotherham United × Walsall | 0-2 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-12 | Oldham Athletic × Gillingham | 3-1 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-12 | Fleetwood Town × Swindon Town | 2-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-12 | Exeter City × Rochdale | 3-2 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 
 ## P/L real por mercado — Bolsa de Aposta
 
@@ -262,7 +262,7 @@ Taxa descritiva de observações; sinais dentro da mesma partida podem ser corre
 
 ## Alertas automáticos do NEXUS Original 5.29 — execução na nuvem
 
-**Registros:** 12049 | **Jogos monitorados:** 223 | **Ao vivo:** 0 | **Termômetros recentes:** 0.
+**Registros:** 12049 | **Jogos monitorados:** 203 | **Ao vivo:** 0 | **Termômetros recentes:** 0.
 
 Regra proveniente do motor 5.29; scouts acumulados são fotografias, não o minuto real de um lance. Nenhuma odd ao vivo ou EV+ é deduzida de pressão. Registro com PC desligado: GitHub Actions.
 
@@ -371,8 +371,8 @@ Regra proveniente do motor 5.29; scouts acumulados são fotografias, não o minu
 
 ## Odds verificadas e EV+ experimental
 
-Jogos com odds registradas nos ultimos dias: **96**.
-Novas cotacoes capturadas na ultima execucao: **0**.
+Jogos com odds registradas nos ultimos dias: **86**.
+Novas cotacoes capturadas na ultima execucao: **15**.
 Sinais pendentes: **0**. Sinais liquidados: **0**. Acertos entre liquidados: **0**.
 Um EV+ estimado nao garante lucro; sem odds e probabilidade validas nenhum sinal e fabricado.
 
