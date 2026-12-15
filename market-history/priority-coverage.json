@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-14T13:58:12.244471+00:00",
+  "checked_at": "2026-12-15T11:25:05.226867+00:00",
   "horizon_hours": 48,
-  "important_games": 5,
-  "verified_bookmaker_games": 5,
+  "important_games": 0,
+  "verified_bookmaker_games": 0,
   "indicative_only_games": 0,
   "missing_bookmaker_price_games": 0,
   "games_with_corners_stats": 0,
@@ -11,7 +11,7 @@
   "games_with_shots_on_target_stats": 0,
   "tipsaudit": {
     "status": "checked",
-    "matched": 1,
+    "matched": 0,
     "indicative": 0,
     "new_priority": 0
   },
@@ -36,122 +36,7 @@
   "price_movements": {
     "status": "stale"
   },
-  "priority_fixtures": [
-    {
-      "home": "Hull City",
-      "away": "Tottenham Hotspur",
-      "league": "eng.1",
-      "league_code": "eng.1",
-      "kickoff_unix": 1797278400.0,
-      "phase": "scheduled",
-      "data_sources": [
-        "ESPN"
-      ],
-      "verified_quotes": 10,
-      "observed_corner_counts": false,
-      "observed_card_counts": false,
-      "observed_shots_on_counts": false,
-      "boxscore_stats_source": "",
-      "indicative_bookmaker_quotes": [],
-      "fair_odds_modelled": null,
-      "tipsaudit_source_url": null,
-      "tipsaudit_id": null,
-      "source_confirmed": "NEXUS or ESPN",
-      "coverage": "verified_price"
-    },
-    {
-      "home": "Espanyol",
-      "away": "Celta Vigo",
-      "league": "esp.1",
-      "league_code": "esp.1",
-      "kickoff_unix": 1797278400.0,
-      "phase": "scheduled",
-      "data_sources": [
-        "ESPN"
-      ],
-      "verified_quotes": 6,
-      "observed_corner_counts": false,
-      "observed_card_counts": false,
-      "observed_shots_on_counts": false,
-      "boxscore_stats_source": "",
-      "indicative_bookmaker_quotes": [],
-      "fair_odds_modelled": {
-        "home": 2.82,
-        "draw": 3.25,
-        "away": 2.96
-      },
-      "tipsaudit_source_url": "https://tipsaudit.com/match/24179/espanyol-vs-celta-vigo-2026-12-14",
-      "tipsaudit_id": "24179",
-      "source_confirmed": "NEXUS or ESPN",
-      "coverage": "verified_price"
-    },
-    {
-      "home": "Atalanta",
-      "away": "Genoa",
-      "league": "ita.1",
-      "league_code": "ita.1",
-      "kickoff_unix": 1797269400.0,
-      "phase": "scheduled",
-      "data_sources": [
-        "ESPN"
-      ],
-      "verified_quotes": 9,
-      "observed_corner_counts": false,
-      "observed_card_counts": false,
-      "observed_shots_on_counts": false,
-      "boxscore_stats_source": "",
-      "indicative_bookmaker_quotes": [],
-      "fair_odds_modelled": null,
-      "tipsaudit_source_url": null,
-      "tipsaudit_id": null,
-      "source_confirmed": "NEXUS or ESPN",
-      "coverage": "verified_price"
-    },
-    {
-      "home": "Juventus",
-      "away": "Monza",
-      "league": "ita.1",
-      "league_code": "ita.1",
-      "kickoff_unix": 1797277500.0,
-      "phase": "scheduled",
-      "data_sources": [
-        "ESPN"
-      ],
-      "verified_quotes": 10,
-      "observed_corner_counts": false,
-      "observed_card_counts": false,
-      "observed_shots_on_counts": false,
-      "boxscore_stats_source": "",
-      "indicative_bookmaker_quotes": [],
-      "fair_odds_modelled": null,
-      "tipsaudit_source_url": null,
-      "tipsaudit_id": null,
-      "source_confirmed": "NEXUS or ESPN",
-      "coverage": "verified_price"
-    },
-    {
-      "home": "Benfica",
-      "away": "Braga",
-      "league": "por.1",
-      "league_code": "por.1",
-      "kickoff_unix": 1797279300.0,
-      "phase": "scheduled",
-      "data_sources": [
-        "ESPN"
-      ],
-      "verified_quotes": 4,
-      "observed_corner_counts": false,
-      "observed_card_counts": false,
-      "observed_shots_on_counts": false,
-      "boxscore_stats_source": "",
-      "indicative_bookmaker_quotes": [],
-      "fair_odds_modelled": null,
-      "tipsaudit_source_url": null,
-      "tipsaudit_id": null,
-      "source_confirmed": "NEXUS or ESPN",
-      "coverage": "verified_price"
-    }
-  ],
+  "priority_fixtures": [],
   "top_missing": [],
   "explanation": "Verified: timestamped source bookmaker quote. Indicative: bookmaker price from third party without origin timestamp; not accepted as executable odd. Missing: do not invent quote. No volume >3000 BRL inferred."
 }

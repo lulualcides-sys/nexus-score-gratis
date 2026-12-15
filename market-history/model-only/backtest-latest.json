@@ -1,36 +1,36 @@
 {
   "schema": 1,
   "model_version": "nexus-poisson-segmented-1.0",
-  "evaluated_at": "2026-12-14T13:58:12.777053+00:00",
+  "evaluated_at": "2026-12-15T11:25:05.929947+00:00",
   "status": "diagnostic_sample",
   "walk_forward": true,
   "uses_future_results_in_training": false,
   "only_goals_and_match_outcomes": true,
-  "historical_matches_available": 1038,
-  "historical_fixtures_tested": 106,
+  "historical_matches_available": 1050,
+  "historical_fixtures_tested": 109,
   "leagues_tested": 7,
   "leagues_samples": {
     "ned.2": 20,
     "eng.1": 20,
     "eng.2": 20,
-    "esp.1": 15,
+    "esp.1": 16,
     "fra.1": 12,
     "ger.1": 11,
-    "ita.1": 8
+    "ita.1": 10
   },
   "skipped_reasons": {
-    "insufficient_team_results": 34
+    "insufficient_team_results": 31
   },
   "predictive_comparison": {
     "status": "diagnostic_shadow_only",
-    "paired_matches": 106,
+    "paired_matches": 109,
     "leagues": {
       "eng.1": 20,
       "eng.2": 20,
-      "esp.1": 15,
+      "esp.1": 16,
       "fra.1": 12,
       "ger.1": 11,
-      "ita.1": 8,
+      "ita.1": 10,
       "ned.2": 20
     },
     "candidate": "static 80% Poisson + 20% pre-match historical league frequencies",
@@ -39,15 +39,15 @@
     "score_direction": "lower_is_better",
     "metrics": {
       "poisson_original": {
-        "n": 106,
-        "brier_1x2": 0.66387,
-        "rps_1x2": 0.23141,
-        "log_loss_1x2": 1.09556,
-        "brier_over_2_5": 0.22823,
-        "brier_btts": 0.23436,
+        "n": 109,
+        "brier_1x2": 0.65888,
+        "rps_1x2": 0.23381,
+        "log_loss_1x2": 1.08844,
+        "brier_over_2_5": 0.22613,
+        "brier_btts": 0.23596,
         "calibration_over_2_5": {
-          "n": 106,
-          "ece": 0.05151,
+          "n": 109,
+          "ece": 0.05024,
           "bins": [
             {
               "range_pct": [
@@ -63,27 +63,27 @@
                 20,
                 40
               ],
-              "n": 15,
-              "predicted_pct": 35.68,
-              "observed_pct": 46.67
+              "n": 14,
+              "predicted_pct": 35.69,
+              "observed_pct": 42.86
             },
             {
               "range_pct": [
                 40,
                 60
               ],
-              "n": 46,
-              "predicted_pct": 51.42,
-              "observed_pct": 45.65
+              "n": 48,
+              "predicted_pct": 51.2,
+              "observed_pct": 45.83
             },
             {
               "range_pct": [
                 60,
                 80
               ],
-              "n": 44,
-              "predicted_pct": 68.23,
-              "observed_pct": 70.45
+              "n": 46,
+              "predicted_pct": 68.0,
+              "observed_pct": 71.74
             },
             {
               "range_pct": [
@@ -97,8 +97,8 @@
           ]
         },
         "calibration_btts": {
-          "n": 106,
-          "ece": 0.027,
+          "n": 109,
+          "ece": 0.04176,
           "bins": [
             {
               "range_pct": [
@@ -123,18 +123,18 @@
                 40,
                 60
               ],
-              "n": 62,
-              "predicted_pct": 51.49,
-              "observed_pct": 48.39
+              "n": 64,
+              "predicted_pct": 51.62,
+              "observed_pct": 46.88
             },
             {
               "range_pct": [
                 60,
                 80
               ],
-              "n": 40,
-              "predicted_pct": 65.94,
-              "observed_pct": 65.0
+              "n": 41,
+              "predicted_pct": 65.75,
+              "observed_pct": 63.41
             },
             {
               "range_pct": [
@@ -149,15 +149,15 @@
         }
       },
       "league_frequency_baseline": {
-        "n": 106,
-        "brier_1x2": 0.64528,
-        "rps_1x2": 0.22628,
-        "log_loss_1x2": 1.06874,
-        "brier_over_2_5": 0.22677,
-        "brier_btts": 0.25358,
+        "n": 109,
+        "brier_1x2": 0.63877,
+        "rps_1x2": 0.22728,
+        "log_loss_1x2": 1.05864,
+        "brier_over_2_5": 0.22746,
+        "brier_btts": 0.25411,
         "calibration_over_2_5": {
-          "n": 106,
-          "ece": 0.04104,
+          "n": 109,
+          "ece": 0.02568,
           "bins": [
             {
               "range_pct": [
@@ -182,18 +182,18 @@
                 40,
                 60
               ],
-              "n": 57,
-              "predicted_pct": 50.46,
-              "observed_pct": 45.61
+              "n": 59,
+              "predicted_pct": 50.65,
+              "observed_pct": 47.46
             },
             {
               "range_pct": [
                 60,
                 80
               ],
-              "n": 49,
-              "predicted_pct": 66.15,
-              "observed_pct": 69.39
+              "n": 50,
+              "predicted_pct": 66.16,
+              "observed_pct": 68.0
             },
             {
               "range_pct": [
@@ -207,8 +207,8 @@
           ]
         },
         "calibration_btts": {
-          "n": 106,
-          "ece": 0.03348,
+          "n": 109,
+          "ece": 0.03766,
           "bins": [
             {
               "range_pct": [
@@ -233,18 +233,18 @@
                 40,
                 60
               ],
-              "n": 71,
-              "predicted_pct": 52.78,
-              "observed_pct": 53.52
+              "n": 73,
+              "predicted_pct": 52.68,
+              "observed_pct": 50.68
             },
             {
               "range_pct": [
                 60,
                 80
               ],
-              "n": 35,
+              "n": 36,
               "predicted_pct": 62.92,
-              "observed_pct": 54.29
+              "observed_pct": 55.56
             },
             {
               "range_pct": [
@@ -259,15 +259,15 @@
         }
       },
       "league_blend_20pct_shadow": {
-        "n": 106,
-        "brier_1x2": 0.655,
-        "rps_1x2": 0.22807,
-        "log_loss_1x2": 1.08299,
-        "brier_over_2_5": 0.22564,
-        "brier_btts": 0.23706,
+        "n": 109,
+        "brier_1x2": 0.64967,
+        "rps_1x2": 0.23017,
+        "log_loss_1x2": 1.07494,
+        "brier_over_2_5": 0.22414,
+        "brier_btts": 0.23849,
         "calibration_over_2_5": {
-          "n": 106,
-          "ece": 0.04968,
+          "n": 109,
+          "ece": 0.05319,
           "bins": [
             {
               "range_pct": [
@@ -292,18 +292,18 @@
                 40,
                 60
               ],
-              "n": 50,
-              "predicted_pct": 51.38,
-              "observed_pct": 46.0
+              "n": 52,
+              "predicted_pct": 51.66,
+              "observed_pct": 46.15
             },
             {
               "range_pct": [
                 60,
                 80
               ],
-              "n": 45,
-              "predicted_pct": 67.38,
-              "observed_pct": 71.11
+              "n": 46,
+              "predicted_pct": 67.31,
+              "observed_pct": 71.74
             },
             {
               "range_pct": [
@@ -317,8 +317,8 @@
           ]
         },
         "calibration_btts": {
-          "n": 106,
-          "ece": 0.0488,
+          "n": 109,
+          "ece": 0.04493,
           "bins": [
             {
               "range_pct": [
@@ -343,9 +343,9 @@
                 40,
                 60
               ],
-              "n": 66,
-              "predicted_pct": 51.49,
-              "observed_pct": 45.45
+              "n": 69,
+              "predicted_pct": 51.71,
+              "observed_pct": 44.93
             },
             {
               "range_pct": [
@@ -353,8 +353,8 @@
                 80
               ],
               "n": 40,
-              "predicted_pct": 64.52,
-              "observed_pct": 67.5
+              "predicted_pct": 64.46,
+              "observed_pct": 65.0
             },
             {
               "range_pct": [
@@ -369,15 +369,15 @@
         }
       }
     },
-    "shadow_brier_1x2_improvement": 0.00887,
+    "shadow_brier_1x2_improvement": 0.00921,
     "production_model_unchanged": true,
     "promotion_allowed": false,
     "explanation": "Comparação retrospectiva em mesma amostra não comprova superioridade fora da amostra. O challenger é apenas diagnóstico; não gera odds publicadas nem sinais de aposta. Não existe baseline bookmaker comparável com cotações pré-jogo suficientes e pareadas."
   },
-  "brier_1x2": 0.66387,
-  "rps_1x2": 0.23141,
-  "log_loss_1x2": 1.09556,
-  "brier_over_2_5": 0.22823,
-  "brier_btts": 0.23436,
+  "brier_1x2": 0.65888,
+  "rps_1x2": 0.23381,
+  "log_loss_1x2": 1.08844,
+  "brier_over_2_5": 0.22613,
+  "brier_btts": 0.23596,
   "explanation": "Test retrospective scored without later matches in each fit. Lower metric is better; this alone does not establish calibration, profitability or outperforming bookmakers."
 }
