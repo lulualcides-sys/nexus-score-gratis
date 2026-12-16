@@ -1,15 +1,22 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-15T11:25:01.513502+00:00",
+  "checked_at": "2026-12-16T05:11:35.881729+00:00",
   "boards_requested": 10,
   "boards_ok": 10,
-  "priority_fixtures_seen": 0,
-  "created_games": 0,
+  "priority_fixtures_seen": 1,
+  "created_games": 1,
   "new_quotes": 0,
   "summary_checks": 0,
   "summary_with_prices": 0,
   "errors": [],
-  "missing_quote_fixtures": [],
+  "missing_quote_fixtures": [
+    {
+      "fixture": "Atlético Bucaramanga x Independiente Santa Fe",
+      "league": "col.1",
+      "kickoff": 1797467400,
+      "reason": "no_verified_public_1x2"
+    }
+  ],
   "source": "ESPN public JSON scoreboard no key",
   "scope": "Independent source, no liquidity claim"
 }
