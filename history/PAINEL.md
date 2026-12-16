@@ -2,9 +2,9 @@
 
 **CONFIDENCIAL:** este painel inclui dados financeiros. Mantenha o repositório GitHub privado.
 
-Atualizado pelo GitHub Actions. Último status da coleta: **2026-12-16T08:03:10.214923+00:00**.
+Atualizado pelo GitHub Actions. Último status da coleta: **2026-12-16T18:56:03.991049+00:00**.
 
-Fontes da última execução: **ESPN**. Jogos ao vivo encontrados: **0**.
+Fontes da última execução: **ESPN**. Jogos ao vivo encontrados: **3**.
 
 **Importante:** odds 1X2 reais podem ser salvas por outro módulo; sinais EV+ só existem quando há modelo com dados anteriores ao jogo. P/L da Bolsa é histórico independente, não resultado dos sinais.
 
@@ -13,17 +13,17 @@ Fontes da última execução: **ESPN**. Jogos ao vivo encontrados: **0**.
 | 2026-12-16 | Atlético Bucaramanga × Independiente Santa Fe | 0-0 | 0 | Match Odds 1X2: Casa 2,05, Empate 3,00, Fora 3,65 |
 | 2026-12-16 | Rayo Majadahonda × Osasuna | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2026-12-16 | Sant Andreu × Valencia | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-16 | Arosa × Atlético Madrid | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-16 | Reus FC Reddis × Real Sociedad | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-16 | Arosa × Atlético Madrid | 0-0 | 0 | Match Odds 1X2: Casa 22,59, Empate 13,50, Fora 1,08 |
+| 2026-12-16 | Reus FC Reddis × Real Sociedad | 1-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2026-12-16 | Mirandés × Deportivo | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-16 | Girona × Alavés | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-16 | Castellón × Albacete | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-16 | Atromitos × AEK Athens | 0-0 | 0 | Match Odds 1X2: Casa 7,00, Empate 4,70, Fora 1,43 |
-| 2026-12-16 | Gamba Osaka × Kashiwa Reysol | 0-0 | 0 | Match Odds 1X2: Casa 3,98, Empate 3,87, Fora 1,92 |
-| 2026-12-16 | Kashima Antlers × Machida Zelvia | 0-0 | 0 | Match Odds 1X2: Casa 2,67, Empate 3,40, Fora 2,76 |
-| 2026-12-16 | Al Shabab × Neom SC | 0-0 | 0 | Match Odds 1X2: Casa 2,30, Empate 3,75, Fora 2,80 |
-| 2026-12-16 | Al Fayha × Al Nassr | 0-0 | 0 | Match Odds 1X2: Casa 8,00, Empate 6,00, Fora 1,29 |
-| 2026-12-16 | Al Fateh × Al Kholood | 0-0 | 0 | Match Odds 1X2: Casa 2,75, Empate 3,60, Fora 2,40 |
+| 2026-12-16 | Girona × Alavés | 0-2 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-16 | Castellón × Albacete | 1-1 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-16 | Atromitos × AEK Athens | 0-3 | 0 | Chutes no alvo: 1.0×6.0; Match Odds 1X2: Casa 7,00, Empate 4,70, Fora 1,43 |
+| 2026-12-16 | Gamba Osaka × Kashiwa Reysol | 1-0 | 0 | Chutes no alvo: 7.0×5.0; Match Odds 1X2: Casa 3,98, Empate 3,87, Fora 1,92 |
+| 2026-12-16 | Kashima Antlers × Machida Zelvia | 1-0 | 0 | Chutes no alvo: 1.0×7.0; Match Odds 1X2: Casa 2,67, Empate 3,40, Fora 2,76 |
+| 2026-12-16 | Al Shabab × Neom SC | 4-2 | 0 | Chutes no alvo: 11.0×4.0; Match Odds 1X2: Casa 2,30, Empate 3,75, Fora 2,80 |
+| 2026-12-16 | Al Fayha × Al Nassr | 2-4 | 0 | Chutes no alvo: 3.0×9.0; Match Odds 1X2: Casa 8,00, Empate 6,00, Fora 1,29 |
+| 2026-12-16 | Al Fateh × Al Kholood | 1-2 | 0 | Chutes no alvo: 3.0×4.0; Match Odds 1X2: Casa 2,75, Empate 3,60, Fora 2,40 |
 | 2026-12-15 | Peterborough United × Notts County | 1-4 | 0 | Chutes no alvo: 3.0×7.0; Match Odds 1X2: Casa 2,40, Empate 3,45, Fora 2,85 |
 | 2026-12-15 | Barnsley × Milton Keynes Dons | 1-1 | 0 | Chutes no alvo: 2.0×2.0; Match Odds 1X2: Casa 2,95, Empate 3,85, Fora 2,15 |
 | 2026-12-15 | Doncaster Rovers × Oxford United | 1-0 | 0 | Chutes no alvo: 4.0×5.0; Match Odds 1X2: Casa 3,05, Empate 3,60, Fora 2,20 |
@@ -246,7 +246,7 @@ Taxa descritiva de observações; sinais dentro da mesma partida podem ser corre
 
 ## Alertas automáticos do NEXUS Original 5.29 — execução na nuvem
 
-**Registros:** 12049 | **Jogos monitorados:** 114 | **Ao vivo:** 0 | **Termômetros recentes:** 0.
+**Registros:** 12049 | **Jogos monitorados:** 114 | **Ao vivo:** 3 | **Termômetros recentes:** 0.
 
 Regra proveniente do motor 5.29; scouts acumulados são fotografias, não o minuto real de um lance. Nenhuma odd ao vivo ou EV+ é deduzida de pressão. Registro com PC desligado: GitHub Actions.
 
@@ -355,8 +355,8 @@ Regra proveniente do motor 5.29; scouts acumulados são fotografias, não o minu
 
 ## Odds verificadas e EV+ experimental
 
-Jogos com odds registradas nos ultimos dias: **57**.
-Novas cotacoes capturadas na ultima execucao: **12**.
+Jogos com odds registradas nos ultimos dias: **58**.
+Novas cotacoes capturadas na ultima execucao: **0**.
 Sinais pendentes: **0**. Sinais liquidados: **0**. Acertos entre liquidados: **0**.
 Um EV+ estimado nao garante lucro; sem odds e probabilidade validas nenhum sinal e fabricado.
 
