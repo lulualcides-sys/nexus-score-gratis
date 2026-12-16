@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-16T15:58:44.982867+00:00",
+  "checked_at": "2026-12-16T23:02:27.096386+00:00",
   "horizon_hours": 48,
-  "important_games": 1,
+  "important_games": 3,
   "verified_bookmaker_games": 1,
   "indicative_only_games": 0,
-  "missing_bookmaker_price_games": 0,
+  "missing_bookmaker_price_games": 2,
   "games_with_corners_stats": 0,
   "games_with_yellow_cards_stats": 0,
   "games_with_shots_on_target_stats": 0,
@@ -13,7 +13,7 @@
     "status": "checked",
     "matched": 0,
     "indicative": 0,
-    "new_priority": 0
+    "new_priority": 2
   },
   "pinnacle_guest": {
     "status": "stale",
@@ -38,6 +38,50 @@
   },
   "priority_fixtures": [
     {
+      "home": "Bayern München",
+      "away": "Werder Bremen",
+      "kickoff_unix": 1797622200.0,
+      "league": "Bundesliga",
+      "league_code": "ger.1",
+      "phase": "unknown",
+      "verified_quotes": 0,
+      "indicative_bookmaker_quotes": [],
+      "fair_odds_modelled": {
+        "home": 1.35,
+        "draw": 6.86,
+        "away": 8.85
+      },
+      "tipsaudit_source_url": "https://tipsaudit.com/match/25046/bayern-munchen-vs-werder-bremen-2026-12-18",
+      "tipsaudit_id": "25046",
+      "source_confirmed": "TipsAudit schedule only",
+      "data_sources": [
+        "TipsAudit"
+      ],
+      "coverage": "no_bookmaker_price"
+    },
+    {
+      "home": "Telstar",
+      "away": "Willem II",
+      "kickoff_unix": 1797620400.0,
+      "league": "Eredivisie",
+      "league_code": "ned.1",
+      "phase": "unknown",
+      "verified_quotes": 0,
+      "indicative_bookmaker_quotes": [],
+      "fair_odds_modelled": {
+        "home": 1.85,
+        "draw": 4.3,
+        "away": 4.38
+      },
+      "tipsaudit_source_url": "https://tipsaudit.com/match/25045/telstar-vs-willem-ii-2026-12-18",
+      "tipsaudit_id": "25045",
+      "source_confirmed": "TipsAudit schedule only",
+      "data_sources": [
+        "TipsAudit"
+      ],
+      "coverage": "no_bookmaker_price"
+    },
+    {
       "home": "Atlético Bucaramanga",
       "away": "Independiente Santa Fe",
       "league": "Colômbia Primera A",
@@ -47,7 +91,7 @@
       "data_sources": [
         "ESPN"
       ],
-      "verified_quotes": 3,
+      "verified_quotes": 9,
       "observed_corner_counts": false,
       "observed_card_counts": false,
       "observed_shots_on_counts": false,
@@ -60,6 +104,41 @@
       "coverage": "verified_price"
     }
   ],
-  "top_missing": [],
+  "top_missing": [
+    {
+      "home": "Bayern München",
+      "away": "Werder Bremen",
+      "kickoff_unix": 1797622200.0,
+      "league": "Bundesliga",
+      "league_code": "ger.1",
+      "phase": "unknown",
+      "verified_quotes": 0,
+      "indicative_bookmaker_quotes": [],
+      "tipsaudit_source_url": "https://tipsaudit.com/match/25046/bayern-munchen-vs-werder-bremen-2026-12-18",
+      "tipsaudit_id": "25046",
+      "source_confirmed": "TipsAudit schedule only",
+      "data_sources": [
+        "TipsAudit"
+      ],
+      "coverage": "no_bookmaker_price"
+    },
+    {
+      "home": "Telstar",
+      "away": "Willem II",
+      "kickoff_unix": 1797620400.0,
+      "league": "Eredivisie",
+      "league_code": "ned.1",
+      "phase": "unknown",
+      "verified_quotes": 0,
+      "indicative_bookmaker_quotes": [],
+      "tipsaudit_source_url": "https://tipsaudit.com/match/25045/telstar-vs-willem-ii-2026-12-18",
+      "tipsaudit_id": "25045",
+      "source_confirmed": "TipsAudit schedule only",
+      "data_sources": [
+        "TipsAudit"
+      ],
+      "coverage": "no_bookmaker_price"
+    }
+  ],
   "explanation": "Verified: timestamped source bookmaker quote. Indicative: bookmaker price from third party without origin timestamp; not accepted as executable odd. Missing: do not invent quote. No volume >3000 BRL inferred."
 }
