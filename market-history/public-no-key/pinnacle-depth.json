@@ -1,133 +1,133 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-16T17:22:21.802741+00:00",
-  "bookmaker_snapshot_at": "2026-12-16T17:22:20.295298+00:00",
+  "checked_at": "2026-12-17T00:16:40.785256+00:00",
+  "bookmaker_snapshot_at": "2026-12-17T00:16:40.034570+00:00",
   "status": "fresh",
-  "matches_catalogued": 16,
-  "matches_with_priced_markets": 16,
-  "odds_eligible_for_quality": 1201,
-  "invalid_quote_records": 16,
-  "complete_market_lines": 588,
+  "matches_catalogued": 1,
+  "matches_with_priced_markets": 1,
+  "odds_eligible_for_quality": 70,
+  "invalid_quote_records": 0,
+  "complete_market_lines": 34,
   "incomplete_market_lines": 0,
   "families": {
     "asian_handicap": {
-      "games": 16,
-      "odds": 284,
-      "complete_lines": 142,
+      "games": 1,
+      "odds": 18,
+      "complete_lines": 9,
       "incomplete_lines": 0,
-      "median_overround_pct": 5.22
+      "median_overround_pct": 4.54
     },
     "first_half_goals": {
-      "games": 16,
-      "odds": 196,
-      "complete_lines": 98,
+      "games": 1,
+      "odds": 10,
+      "complete_lines": 5,
       "incomplete_lines": 0,
-      "median_overround_pct": 6.6
+      "median_overround_pct": 6.24
     },
     "first_half_handicap": {
-      "games": 16,
-      "odds": 174,
-      "complete_lines": 87,
+      "games": 1,
+      "odds": 10,
+      "complete_lines": 5,
+      "incomplete_lines": 0,
+      "median_overround_pct": 5.24
+    },
+    "first_half_team_goals": {
+      "games": 1,
+      "odds": 4,
+      "complete_lines": 2,
+      "incomplete_lines": 0,
+      "median_overround_pct": 6.05
+    },
+    "half_time": {
+      "games": 1,
+      "odds": 3,
+      "complete_lines": 1,
       "incomplete_lines": 0,
       "median_overround_pct": 5.81
     },
-    "first_half_team_goals": {
-      "games": 16,
-      "odds": 58,
-      "complete_lines": 29,
-      "incomplete_lines": 0,
-      "median_overround_pct": 6.38
-    },
-    "half_time": {
-      "games": 9,
-      "odds": 27,
-      "complete_lines": 9,
-      "incomplete_lines": 0,
-      "median_overround_pct": 6.07
-    },
     "match_odds": {
-      "games": 16,
-      "odds": 48,
-      "complete_lines": 16,
+      "games": 1,
+      "odds": 3,
+      "complete_lines": 1,
       "incomplete_lines": 0,
-      "median_overround_pct": 6.04
+      "median_overround_pct": 5.35
     },
     "team_goals": {
-      "games": 16,
-      "odds": 118,
-      "complete_lines": 59,
+      "games": 1,
+      "odds": 6,
+      "complete_lines": 3,
       "incomplete_lines": 0,
-      "median_overround_pct": 6.5
+      "median_overround_pct": 5.22
     },
     "total_goals": {
-      "games": 16,
-      "odds": 296,
-      "complete_lines": 148,
+      "games": 1,
+      "odds": 16,
+      "complete_lines": 8,
       "incomplete_lines": 0,
-      "median_overround_pct": 5.67
+      "median_overround_pct": 5.04
     }
   },
   "examples": [
     {
-      "fixture": "Braga x Egnatia Rrogozhine",
+      "fixture": "Mito HollyHock x FC Tokyo",
       "market_family": "match_odds",
       "raw_market_key": "s;0;m",
       "line_from_market_key": "s;0;m",
-      "observed_at": "2026-12-16T17:22:20.295298+00:00",
+      "observed_at": "2026-12-17T00:16:40.034570+00:00",
       "selections": {
-        "home": 1.2309,
-        "away": 11.5,
-        "draw": 6.03
+        "home": 7.59,
+        "away": 1.4255,
+        "draw": 4.54
       },
-      "overround_pct": 6.52
+      "overround_pct": 5.35
     },
     {
-      "fixture": "Braga x Egnatia Rrogozhine",
+      "fixture": "Mito HollyHock x FC Tokyo",
       "market_family": "asian_handicap",
-      "raw_market_key": "s;0;s;-2.0",
-      "line_from_market_key": "s;0;s;-2.0",
-      "observed_at": "2026-12-16T17:22:20.295298+00:00",
+      "raw_market_key": "s;0;s;1.25",
+      "line_from_market_key": "s;0;s;1.25",
+      "observed_at": "2026-12-17T00:16:40.034570+00:00",
       "selections": {
-        "home": 2.03,
-        "away": 1.813
+        "home": 1.8547,
+        "away": 2.0
       },
-      "overround_pct": 4.42
+      "overround_pct": 3.92
     },
     {
-      "fixture": "Braga x Egnatia Rrogozhine",
+      "fixture": "Mito HollyHock x FC Tokyo",
       "market_family": "asian_handicap",
-      "raw_market_key": "s;0;s;-3.0",
-      "line_from_market_key": "s;0;s;-3.0",
-      "observed_at": "2026-12-16T17:22:20.295298+00:00",
+      "raw_market_key": "s;0;s;0.25",
+      "line_from_market_key": "s;0;s;0.25",
+      "observed_at": "2026-12-17T00:16:40.034570+00:00",
       "selections": {
-        "home": 3.95,
-        "away": 1.2463
+        "home": 3.79,
+        "away": 1.2732
       },
-      "overround_pct": 5.55
+      "overround_pct": 4.93
     },
     {
-      "fixture": "Braga x Egnatia Rrogozhine",
+      "fixture": "Mito HollyHock x FC Tokyo",
       "market_family": "asian_handicap",
-      "raw_market_key": "s;0;s;-2.75",
-      "line_from_market_key": "s;0;s;-2.75",
-      "observed_at": "2026-12-16T17:22:20.295298+00:00",
+      "raw_market_key": "s;0;s;0.5",
+      "line_from_market_key": "s;0;s;0.5",
+      "observed_at": "2026-12-17T00:16:40.034570+00:00",
       "selections": {
-        "home": 3.05,
-        "away": 1.3731
+        "home": 2.92,
+        "away": 1.4132
       },
-      "overround_pct": 5.61
+      "overround_pct": 5.01
     },
     {
-      "fixture": "Braga x Egnatia Rrogozhine",
+      "fixture": "Mito HollyHock x FC Tokyo",
       "market_family": "asian_handicap",
-      "raw_market_key": "s;0;s;-2.5",
-      "line_from_market_key": "s;0;s;-2.5",
-      "observed_at": "2026-12-16T17:22:20.295298+00:00",
+      "raw_market_key": "s;0;s;0.75",
+      "line_from_market_key": "s;0;s;0.75",
+      "observed_at": "2026-12-17T00:16:40.034570+00:00",
       "selections": {
         "home": 2.57,
-        "away": 1.5076
+        "away": 1.5236
       },
-      "overround_pct": 5.24
+      "overround_pct": 4.54
     }
   ],
   "limits": "Sem mercados de cartões/escanteios comprovados, sem volume de bolsa negociado em BRL, sem margem positiva garantida e sem execução."
