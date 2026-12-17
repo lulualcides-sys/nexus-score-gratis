@@ -2,22 +2,22 @@
 
 **CONFIDENCIAL:** este painel inclui dados financeiros. Mantenha o repositório GitHub privado.
 
-Atualizado pelo GitHub Actions. Último status da coleta: **2026-12-16T18:56:03.991049+00:00**.
+Atualizado pelo GitHub Actions. Último status da coleta: **2026-12-17T00:56:05.189733+00:00**.
 
-Fontes da última execução: **ESPN**. Jogos ao vivo encontrados: **3**.
+Fontes da última execução: **ESPN**. Jogos ao vivo encontrados: **0**.
 
 **Importante:** odds 1X2 reais podem ser salvas por outro módulo; sinais EV+ só existem quando há modelo com dados anteriores ao jogo. P/L da Bolsa é histórico independente, não resultado dos sinais.
 
 | Dia | Partida | Placar | Pressão (minutos) | Scouts/mercados observáveis |
 |---|---|---|---:|---|
-| 2026-12-16 | Atlético Bucaramanga × Independiente Santa Fe | 0-0 | 0 | Match Odds 1X2: Casa 2,05, Empate 3,00, Fora 3,65 |
-| 2026-12-16 | Rayo Majadahonda × Osasuna | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-16 | Sant Andreu × Valencia | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-16 | Arosa × Atlético Madrid | 0-0 | 0 | Match Odds 1X2: Casa 22,59, Empate 13,50, Fora 1,08 |
-| 2026-12-16 | Reus FC Reddis × Real Sociedad | 1-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-16 | Mirandés × Deportivo | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-16 | Girona × Alavés | 0-2 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-16 | Castellón × Albacete | 1-1 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-16 | Atlético Bucaramanga × Independiente Santa Fe | 0-0 | 0 | Chutes no alvo: 1.0×0.0; Match Odds 1X2: Casa 2,05, Empate 3,00, Fora 3,65 |
+| 2026-12-16 | Rayo Majadahonda × Osasuna | 2-1 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-16 | Sant Andreu × Valencia | 1-2 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-16 | Arosa × Atlético Madrid | 0-5 | 0 | Match Odds 1X2: Casa 22,59, Empate 13,50, Fora 1,08 |
+| 2026-12-16 | Reus FC Reddis × Real Sociedad | 1-2 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-16 | Mirandés × Deportivo | 1-2 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-16 | Girona × Alavés | 0-3 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-16 | Castellón × Albacete | 3-1 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2026-12-16 | Atromitos × AEK Athens | 0-3 | 0 | Chutes no alvo: 1.0×6.0; Match Odds 1X2: Casa 7,00, Empate 4,70, Fora 1,43 |
 | 2026-12-16 | Gamba Osaka × Kashiwa Reysol | 1-0 | 0 | Chutes no alvo: 7.0×5.0; Match Odds 1X2: Casa 3,98, Empate 3,87, Fora 1,92 |
 | 2026-12-16 | Kashima Antlers × Machida Zelvia | 1-0 | 0 | Chutes no alvo: 1.0×7.0; Match Odds 1X2: Casa 2,67, Empate 3,40, Fora 2,76 |
@@ -246,7 +246,7 @@ Taxa descritiva de observações; sinais dentro da mesma partida podem ser corre
 
 ## Alertas automáticos do NEXUS Original 5.29 — execução na nuvem
 
-**Registros:** 12049 | **Jogos monitorados:** 114 | **Ao vivo:** 3 | **Termômetros recentes:** 0.
+**Registros:** 12049 | **Jogos monitorados:** 114 | **Ao vivo:** 1 | **Termômetros recentes:** 0.
 
 Regra proveniente do motor 5.29; scouts acumulados são fotografias, não o minuto real de um lance. Nenhuma odd ao vivo ou EV+ é deduzida de pressão. Registro com PC desligado: GitHub Actions.
 
