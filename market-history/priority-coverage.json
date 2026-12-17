@@ -1,36 +1,26 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-17T20:44:35.302452+00:00",
+  "checked_at": "2026-12-17T23:58:52.731688+00:00",
   "horizon_hours": 48,
   "important_games": 18,
-  "verified_bookmaker_games": 5,
+  "verified_bookmaker_games": 0,
   "indicative_only_games": 0,
-  "missing_bookmaker_price_games": 13,
+  "missing_bookmaker_price_games": 18,
   "games_with_corners_stats": 0,
   "games_with_yellow_cards_stats": 0,
   "games_with_shots_on_target_stats": 0,
   "tipsaudit": {
     "status": "checked",
-    "matched": 1,
+    "matched": 2,
     "indicative": 0,
-    "new_priority": 14
+    "new_priority": 13
   },
   "pinnacle_guest": {
-    "status": "checked",
-    "matched": 5,
-    "new_verified_game": 5,
-    "offers": 621,
-    "market_families": {
-      "half_time": 15,
-      "first_half_team_goals": 20,
-      "first_half_handicap": 80,
-      "first_half_goals": 80,
-      "match_odds": 24,
-      "team_goals": 76,
-      "asian_handicap": 158,
-      "total_goals": 166,
-      "unclassified": 2
-    }
+    "status": "stale",
+    "matched": 0,
+    "new_verified_game": 0,
+    "offers": 0,
+    "market_families": {}
   },
   "official_corners_cards": {
     "status": "no_observed_prices",
@@ -41,107 +31,10 @@
     "liquidity_verified": false
   },
   "book_quality": {
-    "status": "fresh",
-    "bookmaker_snapshot_at": "2026-12-17T19:47:07.286913+00:00",
-    "complete_market_lines": 560,
-    "incomplete_market_lines": 0,
-    "odds_eligible_for_quality": 1140,
-    "invalid_quote_records": 16,
-    "families": {
-      "asian_handicap": {
-        "games": 16,
-        "odds": 276,
-        "complete_lines": 138,
-        "incomplete_lines": 0,
-        "median_overround_pct": 6.1
-      },
-      "first_half_goals": {
-        "games": 16,
-        "odds": 180,
-        "complete_lines": 90,
-        "incomplete_lines": 0,
-        "median_overround_pct": 6.54
-      },
-      "first_half_handicap": {
-        "games": 16,
-        "odds": 168,
-        "complete_lines": 84,
-        "incomplete_lines": 0,
-        "median_overround_pct": 6.52
-      },
-      "first_half_team_goals": {
-        "games": 14,
-        "odds": 46,
-        "complete_lines": 23,
-        "incomplete_lines": 0,
-        "median_overround_pct": 5.79
-      },
-      "half_time": {
-        "games": 6,
-        "odds": 18,
-        "complete_lines": 6,
-        "incomplete_lines": 0,
-        "median_overround_pct": 4.11
-      },
-      "match_odds": {
-        "games": 14,
-        "odds": 42,
-        "complete_lines": 14,
-        "incomplete_lines": 0,
-        "median_overround_pct": 7.46
-      },
-      "team_goals": {
-        "games": 15,
-        "odds": 114,
-        "complete_lines": 57,
-        "incomplete_lines": 0,
-        "median_overround_pct": 6.07
-      },
-      "total_goals": {
-        "games": 16,
-        "odds": 296,
-        "complete_lines": 148,
-        "incomplete_lines": 0,
-        "median_overround_pct": 5.89
-      }
-    }
+    "status": "stale"
   },
   "price_movements": {
-    "status": "fresh",
-    "selections_with_changes": 363,
-    "historical_snapshots": 40,
-    "top_changes": [
-      {
-        "home": "Lecce",
-        "away": "Internazionale",
-        "market_family": "match_odds",
-        "raw_market_key": "s;0;m",
-        "selection": "away",
-        "first_odds": 1.2882,
-        "last_odds": 3.91,
-        "implied_probability_change_pp": -52.052
-      },
-      {
-        "home": "Bayern Munich",
-        "away": "Werder Bremen",
-        "market_family": "match_odds",
-        "raw_market_key": "s;0;m",
-        "selection": "home",
-        "first_odds": 1.3401,
-        "last_odds": 4.0,
-        "implied_probability_change_pp": -49.621
-      },
-      {
-        "home": "Lecce",
-        "away": "Internazionale",
-        "market_family": "match_odds",
-        "raw_market_key": "s;0;m",
-        "selection": "home",
-        "first_odds": 9.58,
-        "last_odds": 1.7692,
-        "implied_probability_change_pp": 46.084
-      }
-    ]
+    "status": "stale"
   },
   "priority_fixtures": [
     {
@@ -151,22 +44,20 @@
       "league": "La Liga",
       "league_code": "esp.1",
       "phase": "unknown",
-      "verified_quotes": 110,
+      "verified_quotes": 0,
       "indicative_bookmaker_quotes": [],
       "fair_odds_modelled": {
-        "home": 1.61,
-        "draw": 5.09,
-        "away": 5.5
+        "home": 1.59,
+        "draw": 5.2,
+        "away": 5.61
       },
       "tipsaudit_source_url": "https://tipsaudit.com/match/25333/sevilla-vs-racing-santander-2026-12-19",
       "tipsaudit_id": "25333",
       "source_confirmed": "TipsAudit schedule only",
       "data_sources": [
-        "TipsAudit",
-        "Pinnacle guest"
+        "TipsAudit"
       ],
-      "pinnacle_guest_quotes": 110,
-      "coverage": "verified_price"
+      "coverage": "no_bookmaker_price"
     },
     {
       "home": "Valencia",
@@ -201,8 +92,8 @@
       "indicative_bookmaker_quotes": [],
       "fair_odds_modelled": {
         "home": 3.34,
-        "draw": 3.83,
-        "away": 2.27
+        "draw": 3.81,
+        "away": 2.28
       },
       "tipsaudit_source_url": "https://tipsaudit.com/match/25400/osasuna-vs-villarreal-2026-12-19",
       "tipsaudit_id": "25400",
@@ -242,10 +133,9 @@
       "kickoff_unix": 1797615000.0,
       "phase": "scheduled",
       "data_sources": [
-        "ESPN",
-        "Pinnacle guest"
+        "ESPN"
       ],
-      "verified_quotes": 133,
+      "verified_quotes": 0,
       "observed_corner_counts": false,
       "observed_card_counts": false,
       "observed_shots_on_counts": false,
@@ -255,8 +145,7 @@
       "tipsaudit_source_url": null,
       "tipsaudit_id": null,
       "source_confirmed": "NEXUS or ESPN",
-      "pinnacle_guest_quotes": 133,
-      "coverage": "verified_price"
+      "coverage": "no_bookmaker_price"
     },
     {
       "home": "Lecce",
@@ -266,10 +155,9 @@
       "kickoff_unix": 1797623100.0,
       "phase": "scheduled",
       "data_sources": [
-        "ESPN",
-        "Pinnacle guest"
+        "ESPN"
       ],
-      "verified_quotes": 135,
+      "verified_quotes": 0,
       "observed_corner_counts": false,
       "observed_card_counts": false,
       "observed_shots_on_counts": false,
@@ -279,8 +167,7 @@
       "tipsaudit_source_url": null,
       "tipsaudit_id": null,
       "source_confirmed": "NEXUS or ESPN",
-      "pinnacle_guest_quotes": 135,
-      "coverage": "verified_price"
+      "coverage": "no_bookmaker_price"
     },
     {
       "home": "Bayern Munich",
@@ -290,10 +177,9 @@
       "kickoff_unix": 1797622200.0,
       "phase": "scheduled",
       "data_sources": [
-        "ESPN",
-        "Pinnacle guest"
+        "ESPN"
       ],
-      "verified_quotes": 135,
+      "verified_quotes": 0,
       "observed_corner_counts": false,
       "observed_card_counts": false,
       "observed_shots_on_counts": false,
@@ -303,8 +189,7 @@
       "tipsaudit_source_url": null,
       "tipsaudit_id": null,
       "source_confirmed": "NEXUS or ESPN",
-      "pinnacle_guest_quotes": 135,
-      "coverage": "verified_price"
+      "coverage": "no_bookmaker_price"
     },
     {
       "home": "Bayern München",
@@ -316,9 +201,9 @@
       "verified_quotes": 0,
       "indicative_bookmaker_quotes": [],
       "fair_odds_modelled": {
-        "home": 1.39,
-        "draw": 6.45,
-        "away": 7.97
+        "home": 1.38,
+        "draw": 6.52,
+        "away": 8.2
       },
       "tipsaudit_source_url": "https://tipsaudit.com/match/25046/bayern-munchen-vs-werder-bremen-2026-12-18",
       "tipsaudit_id": "25046",
@@ -405,8 +290,8 @@
       "indicative_bookmaker_quotes": [],
       "fair_odds_modelled": {
         "home": 1.88,
-        "draw": 4.39,
-        "away": 4.18
+        "draw": 4.36,
+        "away": 4.21
       },
       "tipsaudit_source_url": "https://tipsaudit.com/match/25344/sv-elversberg-vs-hamburger-sv-2026-12-19",
       "tipsaudit_id": "25344",
@@ -426,9 +311,9 @@
       "verified_quotes": 0,
       "indicative_bookmaker_quotes": [],
       "fair_odds_modelled": {
-        "home": 2.18,
-        "draw": 4.38,
-        "away": 3.2
+        "home": 2.1,
+        "draw": 4.39,
+        "away": 3.37
       },
       "tipsaudit_source_url": "https://tipsaudit.com/match/25399/rb-leipzig-vs-borussia-dortmund-2026-12-19",
       "tipsaudit_id": "25399",
@@ -446,10 +331,9 @@
       "kickoff_unix": 1797645600.0,
       "phase": "scheduled",
       "data_sources": [
-        "ESPN",
-        "Pinnacle guest"
+        "ESPN"
       ],
-      "verified_quotes": 108,
+      "verified_quotes": 0,
       "observed_corner_counts": false,
       "observed_card_counts": false,
       "observed_shots_on_counts": false,
@@ -463,29 +347,32 @@
       "tipsaudit_source_url": "https://tipsaudit.com/match/26028/vancouver-whitecaps-vs-new-england-revolution-2026-12-19",
       "tipsaudit_id": "26028",
       "source_confirmed": "NEXUS or ESPN",
-      "pinnacle_guest_quotes": 108,
-      "coverage": "verified_price"
+      "coverage": "no_bookmaker_price"
     },
     {
       "home": "Telstar",
       "away": "Willem II",
-      "kickoff_unix": 1797620400.0,
       "league": "Eredivisie",
       "league_code": "ned.1",
-      "phase": "unknown",
+      "kickoff_unix": 1797620400.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "ESPN"
+      ],
       "verified_quotes": 0,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
       "indicative_bookmaker_quotes": [],
       "fair_odds_modelled": {
-        "home": 1.83,
-        "draw": 4.3,
-        "away": 4.5
+        "home": 1.85,
+        "draw": 4.26,
+        "away": 4.44
       },
       "tipsaudit_source_url": "https://tipsaudit.com/match/25045/telstar-vs-willem-ii-2026-12-18",
       "tipsaudit_id": "25045",
-      "source_confirmed": "TipsAudit schedule only",
-      "data_sources": [
-        "TipsAudit"
-      ],
+      "source_confirmed": "NEXUS or ESPN",
       "coverage": "no_bookmaker_price"
     },
     {
@@ -557,6 +444,23 @@
   ],
   "top_missing": [
     {
+      "home": "Sevilla",
+      "away": "Racing Santander",
+      "kickoff_unix": 1797685200.0,
+      "league": "La Liga",
+      "league_code": "esp.1",
+      "phase": "unknown",
+      "verified_quotes": 0,
+      "indicative_bookmaker_quotes": [],
+      "tipsaudit_source_url": "https://tipsaudit.com/match/25333/sevilla-vs-racing-santander-2026-12-19",
+      "tipsaudit_id": "25333",
+      "source_confirmed": "TipsAudit schedule only",
+      "data_sources": [
+        "TipsAudit"
+      ],
+      "coverage": "no_bookmaker_price"
+    },
+    {
       "home": "Valencia",
       "away": "Espanyol",
       "kickoff_unix": 1797693300.0,
@@ -605,6 +509,69 @@
       "data_sources": [
         "TipsAudit"
       ],
+      "coverage": "no_bookmaker_price"
+    },
+    {
+      "home": "Frosinone",
+      "away": "Lazio",
+      "league": "Serie A Itália",
+      "league_code": "ita.1",
+      "kickoff_unix": 1797615000.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "ESPN"
+      ],
+      "verified_quotes": 0,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
+      "indicative_bookmaker_quotes": [],
+      "tipsaudit_source_url": null,
+      "tipsaudit_id": null,
+      "source_confirmed": "NEXUS or ESPN",
+      "coverage": "no_bookmaker_price"
+    },
+    {
+      "home": "Lecce",
+      "away": "Internazionale",
+      "league": "Serie A Itália",
+      "league_code": "ita.1",
+      "kickoff_unix": 1797623100.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "ESPN"
+      ],
+      "verified_quotes": 0,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
+      "indicative_bookmaker_quotes": [],
+      "tipsaudit_source_url": null,
+      "tipsaudit_id": null,
+      "source_confirmed": "NEXUS or ESPN",
+      "coverage": "no_bookmaker_price"
+    },
+    {
+      "home": "Bayern Munich",
+      "away": "Werder Bremen",
+      "league": "Bundesliga",
+      "league_code": "ger.1",
+      "kickoff_unix": 1797622200.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "ESPN"
+      ],
+      "verified_quotes": 0,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
+      "indicative_bookmaker_quotes": [],
+      "tipsaudit_source_url": null,
+      "tipsaudit_id": null,
+      "source_confirmed": "NEXUS or ESPN",
       "coverage": "no_bookmaker_price"
     },
     {
@@ -710,20 +677,45 @@
       "coverage": "no_bookmaker_price"
     },
     {
+      "home": "Vancouver Whitecaps",
+      "away": "New England Revolution",
+      "league": "MLS",
+      "league_code": "usa.1",
+      "kickoff_unix": 1797645600.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "ESPN"
+      ],
+      "verified_quotes": 0,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
+      "indicative_bookmaker_quotes": [],
+      "tipsaudit_source_url": "https://tipsaudit.com/match/26028/vancouver-whitecaps-vs-new-england-revolution-2026-12-19",
+      "tipsaudit_id": "26028",
+      "source_confirmed": "NEXUS or ESPN",
+      "coverage": "no_bookmaker_price"
+    },
+    {
       "home": "Telstar",
       "away": "Willem II",
-      "kickoff_unix": 1797620400.0,
       "league": "Eredivisie",
       "league_code": "ned.1",
-      "phase": "unknown",
+      "kickoff_unix": 1797620400.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "ESPN"
+      ],
       "verified_quotes": 0,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
       "indicative_bookmaker_quotes": [],
       "tipsaudit_source_url": "https://tipsaudit.com/match/25045/telstar-vs-willem-ii-2026-12-18",
       "tipsaudit_id": "25045",
-      "source_confirmed": "TipsAudit schedule only",
-      "data_sources": [
-        "TipsAudit"
-      ],
+      "source_confirmed": "NEXUS or ESPN",
       "coverage": "no_bookmaker_price"
     },
     {
