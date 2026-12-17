@@ -2,39 +2,39 @@
 
 **CONFIDENCIAL:** este painel inclui dados financeiros. Mantenha o repositório GitHub privado.
 
-Atualizado pelo GitHub Actions. Último status da coleta: **2026-12-17T19:44:12.150393+00:00**.
+Atualizado pelo GitHub Actions. Último status da coleta: **2026-12-17T23:37:21.166796+00:00**.
 
-Fontes da última execução: **ESPN**. Jogos ao vivo encontrados: **2**.
+Fontes da última execução: **ESPN**. Jogos ao vivo encontrados: **0**.
 
 **Importante:** odds 1X2 reais podem ser salvas por outro módulo; sinais EV+ só existem quando há modelo com dados anteriores ao jogo. P/L da Bolsa é histórico independente, não resultado dos sinais.
 
 | Dia | Partida | Placar | Pressão (minutos) | Scouts/mercados observáveis |
 |---|---|---|---:|---|
-| 2026-12-17 | Crewe Alexandra × Salford City | 0-0 | 0 | Match Odds 1X2: Casa 3,10, Empate 3,90, Fora 2,10 |
-| 2026-12-17 | Cádiz × Sporting Gijón | 1-1 | 0 | Match Odds 1X2: Casa 2,71, Empate 3,17, Fora 2,76 |
-| 2026-12-17 | Granada × Athletic Club | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-17 | Crewe Alexandra × Salford City | 1-1 | 0 | Chutes no alvo: 5.0×4.0; Match Odds 1X2: Casa 3,10, Empate 3,90, Fora 2,10 |
+| 2026-12-17 | Cádiz × Sporting Gijón | 2-4 | 0 | Match Odds 1X2: Casa 2,71, Empate 3,17, Fora 2,76 |
+| 2026-12-17 | Granada × Athletic Club | 0-6 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2026-12-17 | FC Andorra × Tenerife | 1-1 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-17 | Real Ávila × Real Madrid | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-17 | Real Ávila × Real Madrid | 1-3 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2026-12-17 | Al Riyadh × Al Ittihad | 0-2 | 0 | Chutes no alvo: 2.0×5.0; Match Odds 1X2: Casa 5,75, Empate 5,00, Fora 1,47 |
 | 2026-12-17 | Al Hilal × Abha | 1-0 | 0 | Chutes no alvo: 5.0×0.0; Match Odds 1X2: Casa 1,06, Empate 15,00, Fora 23,00 |
-| 2026-12-17 | Universitatea Craiova × F.C. København | 0-0 | 0 | Match Odds 1X2: Casa 2,40, Empate 3,45, Fora 2,95 |
-| 2026-12-17 | Braga × Egnatia | 0-0 | 0 | Match Odds 1X2: Casa 1,22, Empate 6,50, Fora 13,00 |
-| 2026-12-17 | CSKA Sofia × FC Thun | 0-0 | 0 | Match Odds 1X2: Casa 1,67, Empate 4,20, Fora 4,70 |
-| 2026-12-17 | Panathinaikos × Brighton & Hove Albion | 0-0 | 0 | Match Odds 1X2: Casa 4,00, Empate 3,75, Fora 1,87 |
-| 2026-12-17 | Pafos × Heart of Midlothian | 0-0 | 0 | Match Odds 1X2: Casa 2,40, Empate 3,95, Fora 2,65 |
-| 2026-12-17 | KAA Gent × SK Brann | 0-0 | 0 | Match Odds 1X2: Casa 1,77, Empate 4,10, Fora 4,20 |
-| 2026-12-17 | Inter D'Escaldes × AGF | 0-0 | 0 | Match Odds 1X2: Casa 5,75, Empate 4,80, Fora 1,51 |
-| 2026-12-17 | Kauno Zalgiris × SC Freiburg | 0-0 | 0 | Match Odds 1X2: Casa 13,00, Empate 7,00, Fora 1,21 |
-| 2026-12-17 | Jablonec × Iberia 1999 | 0-0 | 0 | Match Odds 1X2: Casa 1,43, Empate 4,80, Fora 7,00 |
-| 2026-12-17 | Red Star Belgrade × Trabzonspor | 0-0 | 0 | Match Odds 1X2: Casa 2,00, Empate 3,85, Fora 3,45 |
-| 2026-12-17 | Borac Banja Luka × Riga FC | 0-0 | 0 | Match Odds 1X2: Casa 1,91, Empate 3,90, Fora 3,70 |
-| 2026-12-17 | FC Twente × Kairat Almaty | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-17 | FC Lugano × Sint-Truidense | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-17 | Atalanta × Mjällby AIF | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-17 | AS Monaco × Lincoln Red Imps | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-17 | FC Nordsjælland × KuPS Kuopio | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-17 | FC Midtjylland × Hajduk Split | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-17 | Ajax Amsterdam × Getafe | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-17 | Universitatea Craiova × F.C. København | 0-3 | 0 | Chutes no alvo: 0.0×5.0; Match Odds 1X2: Casa 2,40, Empate 3,45, Fora 2,95 |
+| 2026-12-17 | Braga × Egnatia | 4-2 | 0 | Chutes no alvo: 9.0×4.0; Match Odds 1X2: Casa 1,22, Empate 6,50, Fora 13,00 |
+| 2026-12-17 | CSKA Sofia × FC Thun | 4-1 | 0 | Chutes no alvo: 10.0×2.0; Match Odds 1X2: Casa 1,67, Empate 4,20, Fora 4,70 |
+| 2026-12-17 | Panathinaikos × Brighton & Hove Albion | 1-1 | 0 | Chutes no alvo: 4.0×4.0; Match Odds 1X2: Casa 4,00, Empate 3,75, Fora 1,87 |
+| 2026-12-17 | Pafos × Heart of Midlothian | 0-2 | 0 | Chutes no alvo: 2.0×9.0; Match Odds 1X2: Casa 2,40, Empate 3,95, Fora 2,65 |
+| 2026-12-17 | KAA Gent × SK Brann | 2-0 | 0 | Chutes no alvo: 9.0×5.0; Match Odds 1X2: Casa 1,77, Empate 4,10, Fora 4,20 |
+| 2026-12-17 | Inter D'Escaldes × AGF | 0-0 | 0 | Chutes no alvo: 5.0×5.0; Match Odds 1X2: Casa 5,75, Empate 4,80, Fora 1,51 |
+| 2026-12-17 | Kauno Zalgiris × SC Freiburg | 0-3 | 0 | Chutes no alvo: 1.0×3.0; Match Odds 1X2: Casa 13,00, Empate 7,00, Fora 1,21 |
+| 2026-12-17 | Jablonec × Iberia 1999 | 1-0 | 0 | Chutes no alvo: 5.0×1.0; Match Odds 1X2: Casa 1,43, Empate 4,80, Fora 7,00 |
+| 2026-12-17 | Red Star Belgrade × Trabzonspor | 2-1 | 0 | Chutes no alvo: 6.0×2.0; Match Odds 1X2: Casa 2,00, Empate 3,85, Fora 3,45 |
+| 2026-12-17 | Borac Banja Luka × Riga FC | 0-6 | 0 | Chutes no alvo: 5.0×9.0; Match Odds 1X2: Casa 1,91, Empate 3,90, Fora 3,70 |
+| 2026-12-17 | FC Twente × Kairat Almaty | 1-0 | 0 | Chutes no alvo: 6.0×2.0 |
+| 2026-12-17 | FC Lugano × Sint-Truidense | 2-0 | 0 | Chutes no alvo: 6.0×4.0 |
+| 2026-12-17 | Atalanta × Mjällby AIF | 4-0 | 0 | Chutes no alvo: 10.0×1.0 |
+| 2026-12-17 | AS Monaco × Lincoln Red Imps | 6-0 | 0 | Chutes no alvo: 15.0×1.0 |
+| 2026-12-17 | FC Nordsjælland × KuPS Kuopio | 5-1 | 0 | Chutes no alvo: 12.0×3.0 |
+| 2026-12-17 | FC Midtjylland × Hajduk Split | 0-0 | 0 | Chutes no alvo: 2.0×1.0 |
+| 2026-12-17 | Ajax Amsterdam × Getafe | 1-2 | 0 | Chutes no alvo: 6.0×9.0 |
 | 2026-12-16 | Atlético Bucaramanga × Independiente Santa Fe | 1-3 | 0 | Chutes no alvo: 6.0×6.0; Match Odds 1X2: Casa 2,05, Empate 3,00, Fora 3,65 |
 | 2026-12-16 | Rayo Majadahonda × Osasuna | 2-1 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2026-12-16 | Sant Andreu × Valencia | 1-2 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
@@ -193,7 +193,7 @@ Taxa descritiva de observações; sinais dentro da mesma partida podem ser corre
 
 ## Alertas automáticos do NEXUS Original 5.29 — execução na nuvem
 
-**Registros:** 12049 | **Jogos monitorados:** 61 | **Ao vivo:** 2 | **Termômetros recentes:** 0.
+**Registros:** 12049 | **Jogos monitorados:** 61 | **Ao vivo:** 0 | **Termômetros recentes:** 0.
 
 Regra proveniente do motor 5.29; scouts acumulados são fotografias, não o minuto real de um lance. Nenhuma odd ao vivo ou EV+ é deduzida de pressão. Registro com PC desligado: GitHub Actions.
 
@@ -303,7 +303,7 @@ Regra proveniente do motor 5.29; scouts acumulados são fotografias, não o minu
 ## Odds verificadas e EV+ experimental
 
 Jogos com odds registradas nos ultimos dias: **40**.
-Novas cotacoes capturadas na ultima execucao: **6**.
+Novas cotacoes capturadas na ultima execucao: **0**.
 Sinais pendentes: **0**. Sinais liquidados: **0**. Acertos entre liquidados: **0**.
 Um EV+ estimado nao garante lucro; sem odds e probabilidade validas nenhum sinal e fabricado.
 
