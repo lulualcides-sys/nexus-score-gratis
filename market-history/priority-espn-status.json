@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-17T23:58:49.709463+00:00",
+  "checked_at": "2026-12-18T05:16:26.356463+00:00",
   "boards_requested": 10,
   "boards_ok": 10,
-  "priority_fixtures_seen": 5,
-  "created_games": 1,
+  "priority_fixtures_seen": 10,
+  "created_games": 5,
   "new_quotes": 0,
   "summary_checks": 0,
   "summary_with_prices": 0,
@@ -23,6 +23,12 @@
       "reason": "no_verified_public_1x2"
     },
     {
+      "fixture": "Telstar x Willem II",
+      "league": "ned.1",
+      "kickoff": 1797620400,
+      "reason": "no_verified_public_1x2"
+    },
+    {
       "fixture": "Bayern Munich x Werder Bremen",
       "league": "ger.1",
       "kickoff": 1797622200,
@@ -35,9 +41,33 @@
       "reason": "no_verified_public_1x2"
     },
     {
-      "fixture": "Telstar x Willem II",
-      "league": "ned.1",
-      "kickoff": 1797620400,
+      "fixture": "Brentford x Newcastle United",
+      "league": "eng.1",
+      "kickoff": 1797683400,
+      "reason": "no_verified_public_1x2"
+    },
+    {
+      "fixture": "AFC Bournemouth x Coventry City",
+      "league": "eng.1",
+      "kickoff": 1797692400,
+      "reason": "no_verified_public_1x2"
+    },
+    {
+      "fixture": "Leeds United x Fulham",
+      "league": "eng.1",
+      "kickoff": 1797692400,
+      "reason": "no_verified_public_1x2"
+    },
+    {
+      "fixture": "Manchester City x Hull City",
+      "league": "eng.1",
+      "kickoff": 1797692400,
+      "reason": "no_verified_public_1x2"
+    },
+    {
+      "fixture": "Liverpool x Tottenham Hotspur",
+      "league": "eng.1",
+      "kickoff": 1797701400,
       "reason": "no_verified_public_1x2"
     }
   ],

@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-17T23:58:52.731688+00:00",
+  "checked_at": "2026-12-18T05:16:29.459676+00:00",
   "horizon_hours": 48,
-  "important_games": 18,
+  "important_games": 23,
   "verified_bookmaker_games": 0,
   "indicative_only_games": 0,
-  "missing_bookmaker_price_games": 18,
+  "missing_bookmaker_price_games": 23,
   "games_with_corners_stats": 0,
   "games_with_yellow_cards_stats": 0,
   "games_with_shots_on_target_stats": 0,
@@ -37,6 +37,116 @@
     "status": "stale"
   },
   "priority_fixtures": [
+    {
+      "home": "Brentford",
+      "away": "Newcastle United",
+      "league": "Premier League",
+      "league_code": "eng.1",
+      "kickoff_unix": 1797683400.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "ESPN"
+      ],
+      "verified_quotes": 0,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
+      "indicative_bookmaker_quotes": [],
+      "fair_odds_modelled": null,
+      "tipsaudit_source_url": null,
+      "tipsaudit_id": null,
+      "source_confirmed": "NEXUS or ESPN",
+      "coverage": "no_bookmaker_price"
+    },
+    {
+      "home": "AFC Bournemouth",
+      "away": "Coventry City",
+      "league": "Premier League",
+      "league_code": "eng.1",
+      "kickoff_unix": 1797692400.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "ESPN"
+      ],
+      "verified_quotes": 0,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
+      "indicative_bookmaker_quotes": [],
+      "fair_odds_modelled": null,
+      "tipsaudit_source_url": null,
+      "tipsaudit_id": null,
+      "source_confirmed": "NEXUS or ESPN",
+      "coverage": "no_bookmaker_price"
+    },
+    {
+      "home": "Leeds United",
+      "away": "Fulham",
+      "league": "Premier League",
+      "league_code": "eng.1",
+      "kickoff_unix": 1797692400.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "ESPN"
+      ],
+      "verified_quotes": 0,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
+      "indicative_bookmaker_quotes": [],
+      "fair_odds_modelled": null,
+      "tipsaudit_source_url": null,
+      "tipsaudit_id": null,
+      "source_confirmed": "NEXUS or ESPN",
+      "coverage": "no_bookmaker_price"
+    },
+    {
+      "home": "Manchester City",
+      "away": "Hull City",
+      "league": "Premier League",
+      "league_code": "eng.1",
+      "kickoff_unix": 1797692400.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "ESPN"
+      ],
+      "verified_quotes": 0,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
+      "indicative_bookmaker_quotes": [],
+      "fair_odds_modelled": null,
+      "tipsaudit_source_url": null,
+      "tipsaudit_id": null,
+      "source_confirmed": "NEXUS or ESPN",
+      "coverage": "no_bookmaker_price"
+    },
+    {
+      "home": "Liverpool",
+      "away": "Tottenham Hotspur",
+      "league": "Premier League",
+      "league_code": "eng.1",
+      "kickoff_unix": 1797701400.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "ESPN"
+      ],
+      "verified_quotes": 0,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
+      "indicative_bookmaker_quotes": [],
+      "fair_odds_modelled": null,
+      "tipsaudit_source_url": null,
+      "tipsaudit_id": null,
+      "source_confirmed": "NEXUS or ESPN",
+      "coverage": "no_bookmaker_price"
+    },
     {
       "home": "Sevilla",
       "away": "Racing Santander",
@@ -114,8 +224,8 @@
       "indicative_bookmaker_quotes": [],
       "fair_odds_modelled": {
         "home": 1.14,
-        "draw": 12.99,
-        "away": 21.79
+        "draw": 12.95,
+        "away": 21.83
       },
       "tipsaudit_source_url": "https://tipsaudit.com/match/25411/barcelona-vs-real-sociedad-2026-12-19",
       "tipsaudit_id": "25411",
@@ -201,9 +311,9 @@
       "verified_quotes": 0,
       "indicative_bookmaker_quotes": [],
       "fair_odds_modelled": {
-        "home": 1.38,
-        "draw": 6.52,
-        "away": 8.2
+        "home": 1.35,
+        "draw": 6.82,
+        "away": 8.92
       },
       "tipsaudit_source_url": "https://tipsaudit.com/match/25046/bayern-munchen-vs-werder-bremen-2026-12-18",
       "tipsaudit_id": "25046",
@@ -289,9 +399,9 @@
       "verified_quotes": 0,
       "indicative_bookmaker_quotes": [],
       "fair_odds_modelled": {
-        "home": 1.88,
-        "draw": 4.36,
-        "away": 4.21
+        "home": 1.82,
+        "draw": 4.44,
+        "away": 4.42
       },
       "tipsaudit_source_url": "https://tipsaudit.com/match/25344/sv-elversberg-vs-hamburger-sv-2026-12-19",
       "tipsaudit_id": "25344",
@@ -311,9 +421,9 @@
       "verified_quotes": 0,
       "indicative_bookmaker_quotes": [],
       "fair_odds_modelled": {
-        "home": 2.1,
-        "draw": 4.39,
-        "away": 3.37
+        "home": 2.03,
+        "draw": 4.52,
+        "away": 3.48
       },
       "tipsaudit_source_url": "https://tipsaudit.com/match/25399/rb-leipzig-vs-borussia-dortmund-2026-12-19",
       "tipsaudit_id": "25399",
@@ -340,9 +450,9 @@
       "boxscore_stats_source": "",
       "indicative_bookmaker_quotes": [],
       "fair_odds_modelled": {
-        "home": 1.52,
-        "draw": 5.03,
-        "away": 7.02
+        "home": 1.58,
+        "draw": 4.79,
+        "away": 6.31
       },
       "tipsaudit_source_url": "https://tipsaudit.com/match/26028/vancouver-whitecaps-vs-new-england-revolution-2026-12-19",
       "tipsaudit_id": "26028",
@@ -367,8 +477,8 @@
       "indicative_bookmaker_quotes": [],
       "fair_odds_modelled": {
         "home": 1.85,
-        "draw": 4.26,
-        "away": 4.44
+        "draw": 4.19,
+        "away": 4.52
       },
       "tipsaudit_source_url": "https://tipsaudit.com/match/25045/telstar-vs-willem-ii-2026-12-18",
       "tipsaudit_id": "25045",
@@ -443,6 +553,111 @@
     }
   ],
   "top_missing": [
+    {
+      "home": "Brentford",
+      "away": "Newcastle United",
+      "league": "Premier League",
+      "league_code": "eng.1",
+      "kickoff_unix": 1797683400.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "ESPN"
+      ],
+      "verified_quotes": 0,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
+      "indicative_bookmaker_quotes": [],
+      "tipsaudit_source_url": null,
+      "tipsaudit_id": null,
+      "source_confirmed": "NEXUS or ESPN",
+      "coverage": "no_bookmaker_price"
+    },
+    {
+      "home": "AFC Bournemouth",
+      "away": "Coventry City",
+      "league": "Premier League",
+      "league_code": "eng.1",
+      "kickoff_unix": 1797692400.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "ESPN"
+      ],
+      "verified_quotes": 0,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
+      "indicative_bookmaker_quotes": [],
+      "tipsaudit_source_url": null,
+      "tipsaudit_id": null,
+      "source_confirmed": "NEXUS or ESPN",
+      "coverage": "no_bookmaker_price"
+    },
+    {
+      "home": "Leeds United",
+      "away": "Fulham",
+      "league": "Premier League",
+      "league_code": "eng.1",
+      "kickoff_unix": 1797692400.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "ESPN"
+      ],
+      "verified_quotes": 0,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
+      "indicative_bookmaker_quotes": [],
+      "tipsaudit_source_url": null,
+      "tipsaudit_id": null,
+      "source_confirmed": "NEXUS or ESPN",
+      "coverage": "no_bookmaker_price"
+    },
+    {
+      "home": "Manchester City",
+      "away": "Hull City",
+      "league": "Premier League",
+      "league_code": "eng.1",
+      "kickoff_unix": 1797692400.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "ESPN"
+      ],
+      "verified_quotes": 0,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
+      "indicative_bookmaker_quotes": [],
+      "tipsaudit_source_url": null,
+      "tipsaudit_id": null,
+      "source_confirmed": "NEXUS or ESPN",
+      "coverage": "no_bookmaker_price"
+    },
+    {
+      "home": "Liverpool",
+      "away": "Tottenham Hotspur",
+      "league": "Premier League",
+      "league_code": "eng.1",
+      "kickoff_unix": 1797701400.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "ESPN"
+      ],
+      "verified_quotes": 0,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
+      "indicative_bookmaker_quotes": [],
+      "tipsaudit_source_url": null,
+      "tipsaudit_id": null,
+      "source_confirmed": "NEXUS or ESPN",
+      "coverage": "no_bookmaker_price"
+    },
     {
       "home": "Sevilla",
       "away": "Racing Santander",
