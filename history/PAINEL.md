@@ -2,38 +2,38 @@
 
 **CONFIDENCIAL:** este painel inclui dados financeiros. Mantenha o repositório GitHub privado.
 
-Atualizado pelo GitHub Actions. Último status da coleta: **2026-12-18T18:06:02.384485+00:00**.
+Atualizado pelo GitHub Actions. Último status da coleta: **2026-12-18T21:57:13.802225+00:00**.
 
-Fontes da última execução: **ESPN**. Jogos ao vivo encontrados: **5**.
+Fontes da última execução: **ESPN**. Jogos ao vivo encontrados: **3**.
 
 **Importante:** odds 1X2 reais podem ser salvas por outro módulo; sinais EV+ só existem quando há modelo com dados anteriores ao jogo. P/L da Bolsa é histórico independente, não resultado dos sinais.
 
 | Dia | Partida | Placar | Pressão (minutos) | Scouts/mercados observáveis |
 |---|---|---|---:|---|
-| 2026-12-18 | Antwerp × OH Leuven | 0-0 | 0 | Match Odds 1X2: Casa 2,50, Empate 3,60, Fora 2,60 |
-| 2026-12-18 | West Bromwich Albion × Sheffield United | 0-0 | 0 | Match Odds 1X2: Casa 2,15, Empate 3,40, Fora 3,55 |
-| 2026-12-18 | Cambridge United × Stevenage | 0-0 | 0 | Match Odds 1X2: Casa 2,10, Empate 3,35, Fora 3,50 |
-| 2026-12-18 | Bayern Munich × Werder Bremen | 0-0 | 0 | Match Odds 1X2: Casa 1,31, Empate 5,75, Fora 7,00 |
-| 2026-12-18 | Energie Cottbus × Holstein Kiel | 0-0 | 0 | Chutes no alvo: 0.0×1.0; Match Odds 1X2: Casa 3,70, Empate 4,00, Fora 1,87 |
-| 2026-12-18 | 1. FC Nürnberg × VfL Osnabruck | 1-0 | 0 | Chutes no alvo: 3.0×1.0; Match Odds 1X2: Casa 1,87, Empate 3,85, Fora 3,85 |
-| 2026-12-18 | Lecce × Internazionale | 0-0 | 0 | Match Odds 1X2: Casa 8,00, Empate 5,75, Fora 1,28 |
-| 2026-12-18 | Frosinone × Lazio | 0-1 | 0 | Chutes no alvo: 4.0×3.0; Match Odds 1X2: Casa 3,00, Empate 3,90, Fora 2,05 |
-| 2026-12-18 | Hellas Verona × Cremonese | 0-0 | 0 | Match Odds 1X2: Casa 1,95, Empate 3,45, Fora 3,95 |
+| 2026-12-18 | Antwerp × OH Leuven | 1-0 | 0 | Chutes no alvo: 2.0×3.0; Match Odds 1X2: Casa 2,50, Empate 3,60, Fora 2,60 |
+| 2026-12-18 | West Bromwich Albion × Sheffield United | 2-0 | 0 | Chutes no alvo: 7.0×0.0; Match Odds 1X2: Casa 2,15, Empate 3,40, Fora 3,55 |
+| 2026-12-18 | Cambridge United × Stevenage | 1-0 | 0 | Chutes no alvo: 2.0×1.0; Match Odds 1X2: Casa 2,10, Empate 3,35, Fora 3,50 |
+| 2026-12-18 | Bayern Munich × Werder Bremen | 2-0 | 0 | Chutes no alvo: 9.0×4.0; Match Odds 1X2: Casa 1,31, Empate 5,75, Fora 7,00 |
+| 2026-12-18 | Energie Cottbus × Holstein Kiel | 1-0 | 0 | Chutes no alvo: 2.0×2.0; Match Odds 1X2: Casa 3,70, Empate 4,00, Fora 1,87 |
+| 2026-12-18 | 1. FC Nürnberg × VfL Osnabruck | 2-2 | 0 | Chutes no alvo: 7.0×4.0; Match Odds 1X2: Casa 1,87, Empate 3,85, Fora 3,85 |
+| 2026-12-18 | Lecce × Internazionale | 1-5 | 0 | Chutes no alvo: 8.0×7.0; Match Odds 1X2: Casa 8,00, Empate 5,75, Fora 1,28 |
+| 2026-12-18 | Frosinone × Lazio | 2-6 | 0 | Chutes no alvo: 8.0×10.0; Match Odds 1X2: Casa 3,00, Empate 3,90, Fora 2,05 |
+| 2026-12-18 | Hellas Verona × Cremonese | 2-2 | 0 | Chutes no alvo: 5.0×4.0; Match Odds 1X2: Casa 1,95, Empate 3,45, Fora 3,95 |
 | 2026-12-18 | Kyoto Sanga × Fagiano Okayama | 0-0 | 0 | Match Odds 1X2: Casa 2,45, Empate 3,20, Fora 2,95 |
 | 2026-12-18 | JEF United Ichihara-Chiba × Cerezo Osaka | 0-0 | 0 | Match Odds 1X2: Casa 2,50, Empate 3,40, Fora 2,75 |
 | 2026-12-18 | Al Taawoun × Al Faisaly | 2-0 | 0 | Chutes no alvo: 3.0×3.0; Match Odds 1X2: Casa 2,00, Empate 3,60, Fora 3,50 |
 | 2026-12-18 | Al Khaleej × Al Diriyah | 1-5 | 0 | Chutes no alvo: 0.0×0.0 |
-| 2026-12-18 | Telstar × Willem II | 0-0 | 0 | Match Odds 1X2: Casa 1,67, Empate 3,95, Fora 4,80 |
-| 2026-12-18 | Helmond Sport × Jong AZ | 0-0 | 0 | Match Odds 1X2: Casa 2,20, Empate 4,20, Fora 2,75 |
-| 2026-12-18 | FC Dordrecht × FC Den Bosch | 0-0 | 0 | Match Odds 1X2: Casa 2,60, Empate 3,55, Fora 2,55 |
-| 2026-12-18 | De Graafschap × Heracles Almelo | 0-0 | 0 | Match Odds 1X2: Casa 4,20, Empate 4,80, Fora 1,62 |
-| 2026-12-18 | FC Volendam × FC Emmen | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-18 | MVV Maastricht × TOP Oss | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-18 | NAC Breda × Roda JC Kerkrade | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-18 | RKC Waalwijk × Jong Ajax | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-18 | Jong PSV × FC Eindhoven | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-18 | Telstar × Willem II | 2-0 | 0 | Chutes no alvo: 2.0×4.0; Match Odds 1X2: Casa 1,67, Empate 3,95, Fora 4,80 |
+| 2026-12-18 | Helmond Sport × Jong AZ | 1-0 | 0 | Chutes no alvo: 4.0×2.0; Match Odds 1X2: Casa 2,20, Empate 4,20, Fora 2,75 |
+| 2026-12-18 | FC Dordrecht × FC Den Bosch | 2-2 | 0 | Chutes no alvo: 5.0×8.0; Match Odds 1X2: Casa 2,60, Empate 3,55, Fora 2,55 |
+| 2026-12-18 | De Graafschap × Heracles Almelo | 0-3 | 0 | Chutes no alvo: 6.0×7.0; Match Odds 1X2: Casa 4,20, Empate 4,80, Fora 1,62 |
+| 2026-12-18 | FC Volendam × FC Emmen | 1-1 | 0 | Chutes no alvo: 5.0×3.0; Match Odds 1X2: Casa 1,62, Empate 4,70, Fora 4,30 |
+| 2026-12-18 | MVV Maastricht × TOP Oss | 1-6 | 0 | Chutes no alvo: 3.0×13.0; Match Odds 1X2: Casa 2,20, Empate 3,65, Fora 3,00 |
+| 2026-12-18 | NAC Breda × Roda JC Kerkrade | 2-0 | 0 | Chutes no alvo: 7.0×3.0; Match Odds 1X2: Casa 1,42, Empate 4,80, Fora 7,00 |
+| 2026-12-18 | RKC Waalwijk × Jong Ajax | 6-1 | 0 | Chutes no alvo: 11.0×4.0; Match Odds 1X2: Casa 1,56, Empate 4,60, Fora 5,00 |
+| 2026-12-18 | Jong PSV × FC Eindhoven | 1-2 | 0 | Chutes no alvo: 3.0×3.0; Match Odds 1X2: Casa 1,91, Empate 4,20, Fora 3,35 |
 | 2026-12-18 | Kasimpasa × Fenerbahce | 0-0 | 0 | Chutes no alvo: 1.0×0.0 |
-| 2026-12-18 | Amed SFK × Goztepe | 3-0 | 0 | Chutes no alvo: 6.0×3.0 |
+| 2026-12-18 | Amed SFK × Goztepe | 3-0 | 0 | Chutes no alvo: 9.0×5.0 |
 | 2026-12-18 | Vancouver Whitecaps × New England Revolution | 0-0 | 0 | Match Odds 1X2: Casa 1,51, Empate 4,30, Fora 5,50 |
 | 2026-12-17 | Crewe Alexandra × Salford City | 1-1 | 0 | Chutes no alvo: 5.0×4.0; Match Odds 1X2: Casa 3,10, Empate 3,90, Fora 2,10 |
 | 2026-12-17 | Cádiz × Sporting Gijón | 2-4 | 0 | Match Odds 1X2: Casa 2,71, Empate 3,17, Fora 2,76 |
@@ -113,8 +113,8 @@ Ainda sem snapshot de operacoes importadas. Nenhum resultado inferido.
 
 ## Análise descritiva de alertas — janela de 10 minutos
 
-**Observações:** 12050 | **Jogos distintos:** 3802 | **Resultados verificáveis:** 6624 | **Com gol:** 2601 | **Sem gol:** 4023 | **Taxa observada:** 39.3%.
-**Evolução da amostra:** 60 datas com coletas | 103 pendentes | 2282 indeterminados | 3041 incompletos.
+**Observações:** 12050 | **Jogos distintos:** 3802 | **Resultados verificáveis:** 6625 | **Com gol:** 2601 | **Sem gol:** 4024 | **Taxa observada:** 39.3%.
+**Evolução da amostra:** 60 datas com coletas | 102 pendentes | 2282 indeterminados | 3041 incompletos.
 Taxa descritiva de observações; sinais dentro da mesma partida podem ser correlacionados. Sem odds de entrada e resultados individuais, não calcular lucro real em unidades.
 
 ### Tipo de sinal
@@ -123,7 +123,7 @@ Taxa descritiva de observações; sinais dentro da mesma partida podem ser corre
 |---|---:|---:|---:|---:|---:|
 | 🥶 jogo_frio | 2283 | 1524 | 613 | 911 | 40.2% |
 | ⚡ pressao_ofensiva_18 | 1862 | 1242 | 470 | 772 | 37.8% |
-| 🎯 chutes_no_alvo_5 | 2102 | 974 | 370 | 604 | 38.0% |
+| 🎯 chutes_no_alvo_5 | 2102 | 975 | 370 | 605 | 37.9% |
 | 🟥 expulsao_confirmada | 1776 | 792 | 272 | 520 | 34.3% |
 | 🚩 escanteios_6 | 1512 | 683 | 288 | 395 | 42.2% |
 | 💣 grandes_chances_3 | 1238 | 639 | 278 | 361 | 43.5% |
@@ -199,7 +199,7 @@ Taxa descritiva de observações; sinais dentro da mesma partida podem ser corre
 | 1–15′ | 304 | 219 | 75 | 144 | 34.2% |
 | 16–30′ | 761 | 565 | 191 | 374 | 33.8% |
 | 31–45′ | 2533 | 1910 | 812 | 1098 | 42.5% |
-| 46–60′ | 1584 | 1095 | 440 | 655 | 40.2% |
+| 46–60′ | 1584 | 1096 | 440 | 656 | 40.1% |
 | 61–75′ | 2519 | 1783 | 683 | 1100 | 38.3% |
 | 76–90′ | 3172 | 1041 | 396 | 645 | 38.0% |
 | 91+′ | 1177 | 11 | 4 | 7 | 36.4% |
@@ -207,13 +207,13 @@ Taxa descritiva de observações; sinais dentro da mesma partida podem ser corre
 
 ## Alertas automáticos do NEXUS Original 5.29 — execução na nuvem
 
-**Registros:** 12050 | **Jogos monitorados:** 75 | **Ao vivo:** 5 | **Termômetros recentes:** 0.
+**Registros:** 12050 | **Jogos monitorados:** 75 | **Ao vivo:** 0 | **Termômetros recentes:** 0.
 
 Regra proveniente do motor 5.29; scouts acumulados são fotografias, não o minuto real de um lance. Nenhuma odd ao vivo ou EV+ é deduzida de pressão. Registro com PC desligado: GitHub Actions.
 
 | Momento UTC | Partida | Equipe | Regra / origem | Gol 5min | Gol 10min | Gol 15min | EV+ |
 |---|---|---|---|---|---|---|---|
-| 2026-12-18T18:06:09.457642+00:00 | Amed SFK × Goztepe | Amed SFK (47') | 🎯 chutes_no_alvo_5 · scout acumulado | pendente | pendente | pendente | indisponível |
+| 2026-12-18T18:06:09.457642+00:00 | Amed SFK × Goztepe | Amed SFK (47') | 🎯 chutes_no_alvo_5 · scout acumulado | sem_gol_confirmado | sem_gol_confirmado | sem_gol_confirmado | indisponível |
 | 2026-12-14T05:04:05.634185+00:00 | Guadalajara × Cruz Azul | Guadalajara (120') | 🎯 chutes_no_alvo_5 · scout acumulado | janela_incompleta | janela_incompleta | janela_incompleta | indisponível |
 | 2026-12-13T13:26:22.739328+00:00 | VfL Osnabruck × St. Pauli | St. Pauli (45') | 🟥 expulsao_confirmada · evento confirmado | sem_gol_confirmado | sem_gol_confirmado | sem_gol_confirmado | indisponível |
 | 2026-12-13T13:26:22.739328+00:00 | VfL Bochum × 1. FC Heidenheim 1846 | VfL Bochum (45') | 🎯 chutes_no_alvo_5 · scout acumulado | indeterminado | indeterminado | indeterminado | indisponível |
@@ -316,8 +316,8 @@ Regra proveniente do motor 5.29; scouts acumulados são fotografias, não o minu
 
 ## Odds verificadas e EV+ experimental
 
-Jogos com odds registradas nos ultimos dias: **46**.
-Novas cotacoes capturadas na ultima execucao: **12**.
+Jogos com odds registradas nos ultimos dias: **51**.
+Novas cotacoes capturadas na ultima execucao: **0**.
 Sinais pendentes: **0**. Sinais liquidados: **0**. Acertos entre liquidados: **0**.
 Um EV+ estimado nao garante lucro; sem odds e probabilidade validas nenhum sinal e fabricado.
 
