@@ -2,7 +2,7 @@
 
 **CONFIDENCIAL:** este painel inclui dados financeiros. Mantenha o repositório GitHub privado.
 
-Atualizado pelo GitHub Actions. Último status da coleta: **2026-12-18T05:18:14.075746+00:00**.
+Atualizado pelo GitHub Actions. Último status da coleta: **2026-12-18T12:41:09.488448+00:00**.
 
 Fontes da última execução: **ESPN**. Jogos ao vivo encontrados: **0**.
 
@@ -34,7 +34,7 @@ Fontes da última execução: **ESPN**. Jogos ao vivo encontrados: **0**.
 | 2026-12-18 | Jong PSV × FC Eindhoven | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2026-12-18 | Kasimpasa × Fenerbahce | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2026-12-18 | Amed SFK × Goztepe | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-18 | Vancouver Whitecaps × New England Revolution | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-18 | Vancouver Whitecaps × New England Revolution | 0-0 | 0 | Match Odds 1X2: Casa 1,51, Empate 4,30, Fora 5,50 |
 | 2026-12-17 | Crewe Alexandra × Salford City | 1-1 | 0 | Chutes no alvo: 5.0×4.0; Match Odds 1X2: Casa 3,10, Empate 3,90, Fora 2,10 |
 | 2026-12-17 | Cádiz × Sporting Gijón | 2-4 | 0 | Match Odds 1X2: Casa 2,71, Empate 3,17, Fora 2,76 |
 | 2026-12-17 | Granada × Athletic Club | 0-6 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
@@ -316,8 +316,8 @@ Regra proveniente do motor 5.29; scouts acumulados são fotografias, não o minu
 
 ## Odds verificadas e EV+ experimental
 
-Jogos com odds registradas nos ultimos dias: **41**.
-Novas cotacoes capturadas na ultima execucao: **36**.
+Jogos com odds registradas nos ultimos dias: **42**.
+Novas cotacoes capturadas na ultima execucao: **0**.
 Sinais pendentes: **0**. Sinais liquidados: **0**. Acertos entre liquidados: **0**.
 Um EV+ estimado nao garante lucro; sem odds e probabilidade validas nenhum sinal e fabricado.
 
