@@ -1,133 +1,133 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-18T17:44:57.321031+00:00",
-  "bookmaker_snapshot_at": "2026-12-18T17:44:55.648521+00:00",
+  "checked_at": "2026-12-18T22:08:02.987399+00:00",
+  "bookmaker_snapshot_at": "2026-12-18T22:08:02.393999+00:00",
   "status": "fresh",
-  "matches_catalogued": 16,
-  "matches_with_priced_markets": 16,
-  "odds_eligible_for_quality": 1191,
-  "invalid_quote_records": 16,
-  "complete_market_lines": 586,
+  "matches_catalogued": 12,
+  "matches_with_priced_markets": 12,
+  "odds_eligible_for_quality": 1067,
+  "invalid_quote_records": 8,
+  "complete_market_lines": 524,
   "incomplete_market_lines": 0,
   "families": {
     "asian_handicap": {
-      "games": 16,
-      "odds": 290,
-      "complete_lines": 145,
+      "games": 12,
+      "odds": 242,
+      "complete_lines": 121,
       "incomplete_lines": 0,
-      "median_overround_pct": 6.49
+      "median_overround_pct": 4.75
     },
     "first_half_goals": {
-      "games": 16,
-      "odds": 190,
-      "complete_lines": 95,
+      "games": 12,
+      "odds": 162,
+      "complete_lines": 81,
       "incomplete_lines": 0,
-      "median_overround_pct": 6.85
+      "median_overround_pct": 6.41
     },
     "first_half_handicap": {
-      "games": 16,
-      "odds": 176,
-      "complete_lines": 88,
+      "games": 12,
+      "odds": 140,
+      "complete_lines": 70,
       "incomplete_lines": 0,
-      "median_overround_pct": 6.77
+      "median_overround_pct": 5.69
     },
     "first_half_team_goals": {
-      "games": 16,
-      "odds": 50,
-      "complete_lines": 25,
+      "games": 12,
+      "odds": 42,
+      "complete_lines": 21,
       "incomplete_lines": 0,
-      "median_overround_pct": 6.81
+      "median_overround_pct": 5.41
     },
     "half_time": {
-      "games": 5,
-      "odds": 15,
-      "complete_lines": 5,
+      "games": 7,
+      "odds": 21,
+      "complete_lines": 7,
       "incomplete_lines": 0,
-      "median_overround_pct": 4.07
+      "median_overround_pct": 3.92
     },
     "match_odds": {
-      "games": 14,
-      "odds": 42,
-      "complete_lines": 14,
+      "games": 12,
+      "odds": 36,
+      "complete_lines": 12,
       "incomplete_lines": 0,
-      "median_overround_pct": 7.91
+      "median_overround_pct": 3.77
     },
     "team_goals": {
-      "games": 16,
-      "odds": 116,
-      "complete_lines": 58,
+      "games": 12,
+      "odds": 118,
+      "complete_lines": 59,
       "incomplete_lines": 0,
-      "median_overround_pct": 6.13
+      "median_overround_pct": 6.02
     },
     "total_goals": {
-      "games": 16,
-      "odds": 312,
-      "complete_lines": 156,
+      "games": 12,
+      "odds": 306,
+      "complete_lines": 153,
       "incomplete_lines": 0,
-      "median_overround_pct": 6.17
+      "median_overround_pct": 5.4
     }
   },
   "examples": [
     {
-      "fixture": "Brentford x Newcastle United",
+      "fixture": "Manchester City x Hull City",
       "market_family": "match_odds",
       "raw_market_key": "s;0;m",
       "line_from_market_key": "s;0;m",
-      "observed_at": "2026-12-18T17:44:55.648521+00:00",
+      "observed_at": "2026-12-18T22:08:02.393999+00:00",
       "selections": {
-        "home": 1.9524,
-        "away": 3.74,
-        "draw": 3.96
+        "home": 1.2288,
+        "away": 10.98,
+        "draw": 7.37
       },
-      "overround_pct": 3.21
+      "overround_pct": 4.06
     },
     {
-      "fixture": "Brentford x Newcastle United",
+      "fixture": "Manchester City x Hull City",
       "market_family": "asian_handicap",
-      "raw_market_key": "s;0;s;-0.5",
-      "line_from_market_key": "s;0;s;-0.5",
-      "observed_at": "2026-12-18T17:44:55.648521+00:00",
+      "raw_market_key": "s;0;s;-1.75",
+      "line_from_market_key": "s;0;s;-1.75",
+      "observed_at": "2026-12-18T22:08:02.393999+00:00",
       "selections": {
-        "home": 1.9615,
-        "away": 1.9434
+        "home": 1.8197,
+        "away": 2.08
       },
-      "overround_pct": 2.44
+      "overround_pct": 3.03
     },
     {
-      "fixture": "Brentford x Newcastle United",
+      "fixture": "Manchester City x Hull City",
       "market_family": "asian_handicap",
-      "raw_market_key": "s;0;s;-1.5",
-      "line_from_market_key": "s;0;s;-1.5",
-      "observed_at": "2026-12-18T17:44:55.648521+00:00",
+      "raw_market_key": "s;0;s;-2.75",
+      "line_from_market_key": "s;0;s;-2.75",
+      "observed_at": "2026-12-18T22:08:02.393999+00:00",
       "selections": {
-        "home": 3.41,
-        "away": 1.3472
+        "home": 3.1,
+        "away": 1.3788
       },
-      "overround_pct": 3.55
+      "overround_pct": 4.78
     },
     {
-      "fixture": "Brentford x Newcastle United",
+      "fixture": "Manchester City x Hull City",
       "market_family": "asian_handicap",
-      "raw_market_key": "s;0;s;-1.25",
-      "line_from_market_key": "s;0;s;-1.25",
-      "observed_at": "2026-12-18T17:44:55.648521+00:00",
+      "raw_market_key": "s;0;s;-2.5",
+      "line_from_market_key": "s;0;s;-2.5",
+      "observed_at": "2026-12-18T22:08:02.393999+00:00",
       "selections": {
-        "home": 3.05,
-        "away": 1.4132
+        "home": 2.61,
+        "away": 1.5051
       },
-      "overround_pct": 3.55
+      "overround_pct": 4.75
     },
     {
-      "fixture": "Brentford x Newcastle United",
+      "fixture": "Manchester City x Hull City",
       "market_family": "asian_handicap",
-      "raw_market_key": "s;0;s;-1.0",
-      "line_from_market_key": "s;0;s;-1.0",
-      "observed_at": "2026-12-18T17:44:55.648521+00:00",
+      "raw_market_key": "s;0;s;-2.25",
+      "line_from_market_key": "s;0;s;-2.25",
+      "observed_at": "2026-12-18T22:08:02.393999+00:00",
       "selections": {
-        "home": 2.69,
-        "away": 1.5128
+        "home": 2.33,
+        "away": 1.6173
       },
-      "overround_pct": 3.28
+      "overround_pct": 4.75
     }
   ],
   "limits": "Sem mercados de cartões/escanteios comprovados, sem volume de bolsa negociado em BRL, sem margem positiva garantida e sem execução."
