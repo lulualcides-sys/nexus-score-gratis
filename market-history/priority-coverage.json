@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-18T05:16:29.459676+00:00",
+  "checked_at": "2026-12-18T11:34:27.602044+00:00",
   "horizon_hours": 48,
-  "important_games": 23,
-  "verified_bookmaker_games": 0,
+  "important_games": 24,
+  "verified_bookmaker_games": 6,
   "indicative_only_games": 0,
-  "missing_bookmaker_price_games": 23,
+  "missing_bookmaker_price_games": 18,
   "games_with_corners_stats": 0,
   "games_with_yellow_cards_stats": 0,
   "games_with_shots_on_target_stats": 0,
@@ -13,14 +13,24 @@
     "status": "checked",
     "matched": 2,
     "indicative": 0,
-    "new_priority": 13
+    "new_priority": 14
   },
   "pinnacle_guest": {
-    "status": "stale",
-    "matched": 0,
-    "new_verified_game": 0,
-    "offers": 0,
-    "market_families": {}
+    "status": "checked",
+    "matched": 5,
+    "new_verified_game": 1,
+    "offers": 669,
+    "market_families": {
+      "half_time": 15,
+      "first_half_team_goals": 20,
+      "first_half_handicap": 80,
+      "first_half_goals": 80,
+      "match_odds": 30,
+      "team_goals": 84,
+      "asian_handicap": 170,
+      "total_goals": 188,
+      "unclassified": 2
+    }
   },
   "official_corners_cards": {
     "status": "no_observed_prices",
@@ -31,10 +41,76 @@
     "liquidity_verified": false
   },
   "book_quality": {
-    "status": "stale"
+    "status": "fresh",
+    "bookmaker_snapshot_at": "2026-12-18T09:47:47.295360+00:00",
+    "complete_market_lines": 846,
+    "incomplete_market_lines": 0,
+    "odds_eligible_for_quality": 1724,
+    "invalid_quote_records": 2,
+    "families": {
+      "asian_handicap": {
+        "games": 16,
+        "odds": 396,
+        "complete_lines": 198,
+        "incomplete_lines": 0,
+        "median_overround_pct": 3.54
+      },
+      "first_half_goals": {
+        "games": 16,
+        "odds": 252,
+        "complete_lines": 126,
+        "incomplete_lines": 0,
+        "median_overround_pct": 5.02
+      },
+      "first_half_handicap": {
+        "games": 16,
+        "odds": 206,
+        "complete_lines": 103,
+        "incomplete_lines": 0,
+        "median_overround_pct": 4.03
+      },
+      "first_half_team_goals": {
+        "games": 16,
+        "odds": 64,
+        "complete_lines": 32,
+        "incomplete_lines": 0,
+        "median_overround_pct": 5.2
+      },
+      "half_time": {
+        "games": 16,
+        "odds": 48,
+        "complete_lines": 16,
+        "incomplete_lines": 0,
+        "median_overround_pct": 3.94
+      },
+      "match_odds": {
+        "games": 16,
+        "odds": 48,
+        "complete_lines": 16,
+        "incomplete_lines": 0,
+        "median_overround_pct": 3.12
+      },
+      "team_goals": {
+        "games": 16,
+        "odds": 210,
+        "complete_lines": 105,
+        "incomplete_lines": 0,
+        "median_overround_pct": 5.15
+      },
+      "total_goals": {
+        "games": 16,
+        "odds": 500,
+        "complete_lines": 250,
+        "incomplete_lines": 0,
+        "median_overround_pct": 4.3
+      }
+    }
   },
   "price_movements": {
-    "status": "stale"
+    "status": "fresh",
+    "selections_with_changes": 0,
+    "historical_snapshots": 16,
+    "top_changes": []
   },
   "priority_fixtures": [
     {
@@ -45,9 +121,10 @@
       "kickoff_unix": 1797683400.0,
       "phase": "scheduled",
       "data_sources": [
-        "ESPN"
+        "ESPN",
+        "Pinnacle guest"
       ],
-      "verified_quotes": 0,
+      "verified_quotes": 133,
       "observed_corner_counts": false,
       "observed_card_counts": false,
       "observed_shots_on_counts": false,
@@ -57,7 +134,8 @@
       "tipsaudit_source_url": null,
       "tipsaudit_id": null,
       "source_confirmed": "NEXUS or ESPN",
-      "coverage": "no_bookmaker_price"
+      "pinnacle_guest_quotes": 133,
+      "coverage": "verified_price"
     },
     {
       "home": "AFC Bournemouth",
@@ -157,9 +235,9 @@
       "verified_quotes": 0,
       "indicative_bookmaker_quotes": [],
       "fair_odds_modelled": {
-        "home": 1.59,
-        "draw": 5.2,
-        "away": 5.61
+        "home": 1.6,
+        "draw": 5.15,
+        "away": 5.57
       },
       "tipsaudit_source_url": "https://tipsaudit.com/match/25333/sevilla-vs-racing-santander-2026-12-19",
       "tipsaudit_id": "25333",
@@ -179,9 +257,9 @@
       "verified_quotes": 0,
       "indicative_bookmaker_quotes": [],
       "fair_odds_modelled": {
-        "home": 2.24,
-        "draw": 3.54,
-        "away": 3.69
+        "home": 2.25,
+        "draw": 3.53,
+        "away": 3.67
       },
       "tipsaudit_source_url": "https://tipsaudit.com/match/25380/valencia-vs-espanyol-2026-12-19",
       "tipsaudit_id": "25380",
@@ -201,8 +279,8 @@
       "verified_quotes": 0,
       "indicative_bookmaker_quotes": [],
       "fair_odds_modelled": {
-        "home": 3.34,
-        "draw": 3.81,
+        "home": 3.35,
+        "draw": 3.8,
         "away": 2.28
       },
       "tipsaudit_source_url": "https://tipsaudit.com/match/25400/osasuna-vs-villarreal-2026-12-19",
@@ -224,8 +302,8 @@
       "indicative_bookmaker_quotes": [],
       "fair_odds_modelled": {
         "home": 1.14,
-        "draw": 12.95,
-        "away": 21.83
+        "draw": 12.96,
+        "away": 21.94
       },
       "tipsaudit_source_url": "https://tipsaudit.com/match/25411/barcelona-vs-real-sociedad-2026-12-19",
       "tipsaudit_id": "25411",
@@ -243,9 +321,10 @@
       "kickoff_unix": 1797615000.0,
       "phase": "scheduled",
       "data_sources": [
-        "ESPN"
+        "ESPN",
+        "Pinnacle guest"
       ],
-      "verified_quotes": 0,
+      "verified_quotes": 142,
       "observed_corner_counts": false,
       "observed_card_counts": false,
       "observed_shots_on_counts": false,
@@ -255,7 +334,8 @@
       "tipsaudit_source_url": null,
       "tipsaudit_id": null,
       "source_confirmed": "NEXUS or ESPN",
-      "coverage": "no_bookmaker_price"
+      "pinnacle_guest_quotes": 133,
+      "coverage": "verified_price"
     },
     {
       "home": "Lecce",
@@ -265,9 +345,10 @@
       "kickoff_unix": 1797623100.0,
       "phase": "scheduled",
       "data_sources": [
-        "ESPN"
+        "ESPN",
+        "Pinnacle guest"
       ],
-      "verified_quotes": 0,
+      "verified_quotes": 142,
       "observed_corner_counts": false,
       "observed_card_counts": false,
       "observed_shots_on_counts": false,
@@ -277,7 +358,8 @@
       "tipsaudit_source_url": null,
       "tipsaudit_id": null,
       "source_confirmed": "NEXUS or ESPN",
-      "coverage": "no_bookmaker_price"
+      "pinnacle_guest_quotes": 135,
+      "coverage": "verified_price"
     },
     {
       "home": "Bayern Munich",
@@ -287,9 +369,10 @@
       "kickoff_unix": 1797622200.0,
       "phase": "scheduled",
       "data_sources": [
-        "ESPN"
+        "ESPN",
+        "Pinnacle guest"
       ],
-      "verified_quotes": 0,
+      "verified_quotes": 145,
       "observed_corner_counts": false,
       "observed_card_counts": false,
       "observed_shots_on_counts": false,
@@ -299,7 +382,8 @@
       "tipsaudit_source_url": null,
       "tipsaudit_id": null,
       "source_confirmed": "NEXUS or ESPN",
-      "coverage": "no_bookmaker_price"
+      "pinnacle_guest_quotes": 135,
+      "coverage": "verified_price"
     },
     {
       "home": "Bayern München",
@@ -311,9 +395,9 @@
       "verified_quotes": 0,
       "indicative_bookmaker_quotes": [],
       "fair_odds_modelled": {
-        "home": 1.35,
-        "draw": 6.82,
-        "away": 8.92
+        "home": 1.37,
+        "draw": 6.67,
+        "away": 8.51
       },
       "tipsaudit_source_url": "https://tipsaudit.com/match/25046/bayern-munchen-vs-werder-bremen-2026-12-18",
       "tipsaudit_id": "25046",
@@ -355,9 +439,9 @@
       "verified_quotes": 0,
       "indicative_bookmaker_quotes": [],
       "fair_odds_modelled": {
-        "home": 1.67,
-        "draw": 4.99,
-        "away": 4.99
+        "home": 1.68,
+        "draw": 4.89,
+        "away": 5.02
       },
       "tipsaudit_source_url": "https://tipsaudit.com/match/25343/fc-augsburg-vs-sc-paderborn-07-2026-12-19",
       "tipsaudit_id": "25343",
@@ -399,9 +483,9 @@
       "verified_quotes": 0,
       "indicative_bookmaker_quotes": [],
       "fair_odds_modelled": {
-        "home": 1.82,
-        "draw": 4.44,
-        "away": 4.42
+        "home": 1.79,
+        "draw": 4.49,
+        "away": 4.55
       },
       "tipsaudit_source_url": "https://tipsaudit.com/match/25344/sv-elversberg-vs-hamburger-sv-2026-12-19",
       "tipsaudit_id": "25344",
@@ -421,9 +505,9 @@
       "verified_quotes": 0,
       "indicative_bookmaker_quotes": [],
       "fair_odds_modelled": {
-        "home": 2.03,
-        "draw": 4.52,
-        "away": 3.48
+        "home": 2.08,
+        "draw": 4.56,
+        "away": 3.32
       },
       "tipsaudit_source_url": "https://tipsaudit.com/match/25399/rb-leipzig-vs-borussia-dortmund-2026-12-19",
       "tipsaudit_id": "25399",
@@ -441,23 +525,25 @@
       "kickoff_unix": 1797645600.0,
       "phase": "scheduled",
       "data_sources": [
-        "ESPN"
+        "ESPN",
+        "Pinnacle guest"
       ],
-      "verified_quotes": 0,
+      "verified_quotes": 137,
       "observed_corner_counts": false,
       "observed_card_counts": false,
       "observed_shots_on_counts": false,
       "boxscore_stats_source": "",
       "indicative_bookmaker_quotes": [],
       "fair_odds_modelled": {
-        "home": 1.58,
-        "draw": 4.79,
-        "away": 6.31
+        "home": 1.57,
+        "draw": 4.81,
+        "away": 6.42
       },
       "tipsaudit_source_url": "https://tipsaudit.com/match/26028/vancouver-whitecaps-vs-new-england-revolution-2026-12-19",
       "tipsaudit_id": "26028",
       "source_confirmed": "NEXUS or ESPN",
-      "coverage": "no_bookmaker_price"
+      "pinnacle_guest_quotes": 133,
+      "coverage": "verified_price"
     },
     {
       "home": "Telstar",
@@ -469,21 +555,21 @@
       "data_sources": [
         "ESPN"
       ],
-      "verified_quotes": 0,
+      "verified_quotes": 3,
       "observed_corner_counts": false,
       "observed_card_counts": false,
       "observed_shots_on_counts": false,
       "boxscore_stats_source": "",
       "indicative_bookmaker_quotes": [],
       "fair_odds_modelled": {
-        "home": 1.85,
-        "draw": 4.19,
-        "away": 4.52
+        "home": 1.69,
+        "draw": 4.36,
+        "away": 5.59
       },
       "tipsaudit_source_url": "https://tipsaudit.com/match/25045/telstar-vs-willem-ii-2026-12-18",
       "tipsaudit_id": "25045",
       "source_confirmed": "NEXUS or ESPN",
-      "coverage": "no_bookmaker_price"
+      "coverage": "verified_price"
     },
     {
       "home": "Excelsior",
@@ -495,8 +581,8 @@
       "verified_quotes": 0,
       "indicative_bookmaker_quotes": [],
       "fair_odds_modelled": {
-        "home": 4.38,
-        "draw": 4.37,
+        "home": 4.4,
+        "draw": 4.34,
         "away": 1.84
       },
       "tipsaudit_source_url": "https://tipsaudit.com/match/25383/excelsior-vs-az-alkmaar-2026-12-19",
@@ -550,30 +636,31 @@
         "TipsAudit"
       ],
       "coverage": "no_bookmaker_price"
+    },
+    {
+      "home": "NEC Nijmegen",
+      "away": "ADO Den Haag",
+      "kickoff_unix": 1797765300.0,
+      "league": "Eredivisie",
+      "league_code": "ned.1",
+      "phase": "unknown",
+      "verified_quotes": 0,
+      "indicative_bookmaker_quotes": [],
+      "fair_odds_modelled": {
+        "home": 1.5,
+        "draw": 5.44,
+        "away": 6.78
+      },
+      "tipsaudit_source_url": "https://tipsaudit.com/match/25743/nec-nijmegen-vs-ado-den-haag-2026-12-20",
+      "tipsaudit_id": "25743",
+      "source_confirmed": "TipsAudit schedule only",
+      "data_sources": [
+        "TipsAudit"
+      ],
+      "coverage": "no_bookmaker_price"
     }
   ],
   "top_missing": [
-    {
-      "home": "Brentford",
-      "away": "Newcastle United",
-      "league": "Premier League",
-      "league_code": "eng.1",
-      "kickoff_unix": 1797683400.0,
-      "phase": "scheduled",
-      "data_sources": [
-        "ESPN"
-      ],
-      "verified_quotes": 0,
-      "observed_corner_counts": false,
-      "observed_card_counts": false,
-      "observed_shots_on_counts": false,
-      "boxscore_stats_source": "",
-      "indicative_bookmaker_quotes": [],
-      "tipsaudit_source_url": null,
-      "tipsaudit_id": null,
-      "source_confirmed": "NEXUS or ESPN",
-      "coverage": "no_bookmaker_price"
-    },
     {
       "home": "AFC Bournemouth",
       "away": "Coventry City",
@@ -727,69 +814,6 @@
       "coverage": "no_bookmaker_price"
     },
     {
-      "home": "Frosinone",
-      "away": "Lazio",
-      "league": "Serie A Itália",
-      "league_code": "ita.1",
-      "kickoff_unix": 1797615000.0,
-      "phase": "scheduled",
-      "data_sources": [
-        "ESPN"
-      ],
-      "verified_quotes": 0,
-      "observed_corner_counts": false,
-      "observed_card_counts": false,
-      "observed_shots_on_counts": false,
-      "boxscore_stats_source": "",
-      "indicative_bookmaker_quotes": [],
-      "tipsaudit_source_url": null,
-      "tipsaudit_id": null,
-      "source_confirmed": "NEXUS or ESPN",
-      "coverage": "no_bookmaker_price"
-    },
-    {
-      "home": "Lecce",
-      "away": "Internazionale",
-      "league": "Serie A Itália",
-      "league_code": "ita.1",
-      "kickoff_unix": 1797623100.0,
-      "phase": "scheduled",
-      "data_sources": [
-        "ESPN"
-      ],
-      "verified_quotes": 0,
-      "observed_corner_counts": false,
-      "observed_card_counts": false,
-      "observed_shots_on_counts": false,
-      "boxscore_stats_source": "",
-      "indicative_bookmaker_quotes": [],
-      "tipsaudit_source_url": null,
-      "tipsaudit_id": null,
-      "source_confirmed": "NEXUS or ESPN",
-      "coverage": "no_bookmaker_price"
-    },
-    {
-      "home": "Bayern Munich",
-      "away": "Werder Bremen",
-      "league": "Bundesliga",
-      "league_code": "ger.1",
-      "kickoff_unix": 1797622200.0,
-      "phase": "scheduled",
-      "data_sources": [
-        "ESPN"
-      ],
-      "verified_quotes": 0,
-      "observed_corner_counts": false,
-      "observed_card_counts": false,
-      "observed_shots_on_counts": false,
-      "boxscore_stats_source": "",
-      "indicative_bookmaker_quotes": [],
-      "tipsaudit_source_url": null,
-      "tipsaudit_id": null,
-      "source_confirmed": "NEXUS or ESPN",
-      "coverage": "no_bookmaker_price"
-    },
-    {
       "home": "Bayern München",
       "away": "Werder Bremen",
       "kickoff_unix": 1797622200.0,
@@ -892,48 +916,6 @@
       "coverage": "no_bookmaker_price"
     },
     {
-      "home": "Vancouver Whitecaps",
-      "away": "New England Revolution",
-      "league": "MLS",
-      "league_code": "usa.1",
-      "kickoff_unix": 1797645600.0,
-      "phase": "scheduled",
-      "data_sources": [
-        "ESPN"
-      ],
-      "verified_quotes": 0,
-      "observed_corner_counts": false,
-      "observed_card_counts": false,
-      "observed_shots_on_counts": false,
-      "boxscore_stats_source": "",
-      "indicative_bookmaker_quotes": [],
-      "tipsaudit_source_url": "https://tipsaudit.com/match/26028/vancouver-whitecaps-vs-new-england-revolution-2026-12-19",
-      "tipsaudit_id": "26028",
-      "source_confirmed": "NEXUS or ESPN",
-      "coverage": "no_bookmaker_price"
-    },
-    {
-      "home": "Telstar",
-      "away": "Willem II",
-      "league": "Eredivisie",
-      "league_code": "ned.1",
-      "kickoff_unix": 1797620400.0,
-      "phase": "scheduled",
-      "data_sources": [
-        "ESPN"
-      ],
-      "verified_quotes": 0,
-      "observed_corner_counts": false,
-      "observed_card_counts": false,
-      "observed_shots_on_counts": false,
-      "boxscore_stats_source": "",
-      "indicative_bookmaker_quotes": [],
-      "tipsaudit_source_url": "https://tipsaudit.com/match/25045/telstar-vs-willem-ii-2026-12-18",
-      "tipsaudit_id": "25045",
-      "source_confirmed": "NEXUS or ESPN",
-      "coverage": "no_bookmaker_price"
-    },
-    {
       "home": "Excelsior",
       "away": "AZ Alkmaar",
       "kickoff_unix": 1797694200.0,
@@ -978,6 +960,23 @@
       "indicative_bookmaker_quotes": [],
       "tipsaudit_source_url": "https://tipsaudit.com/match/25412/utrecht-vs-heerenveen-2026-12-19",
       "tipsaudit_id": "25412",
+      "source_confirmed": "TipsAudit schedule only",
+      "data_sources": [
+        "TipsAudit"
+      ],
+      "coverage": "no_bookmaker_price"
+    },
+    {
+      "home": "NEC Nijmegen",
+      "away": "ADO Den Haag",
+      "kickoff_unix": 1797765300.0,
+      "league": "Eredivisie",
+      "league_code": "ned.1",
+      "phase": "unknown",
+      "verified_quotes": 0,
+      "indicative_bookmaker_quotes": [],
+      "tipsaudit_source_url": "https://tipsaudit.com/match/25743/nec-nijmegen-vs-ado-den-haag-2026-12-20",
+      "tipsaudit_id": "25743",
       "source_confirmed": "TipsAudit schedule only",
       "data_sources": [
         "TipsAudit"

@@ -1,45 +1,15 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-18T05:16:26.356463+00:00",
+  "checked_at": "2026-12-18T11:34:24.627251+00:00",
   "boards_requested": 10,
   "boards_ok": 10,
   "priority_fixtures_seen": 10,
-  "created_games": 5,
-  "new_quotes": 0,
-  "summary_checks": 0,
-  "summary_with_prices": 0,
+  "created_games": 0,
+  "new_quotes": 9,
+  "summary_checks": 3,
+  "summary_with_prices": 3,
   "errors": [],
   "missing_quote_fixtures": [
-    {
-      "fixture": "Frosinone x Lazio",
-      "league": "ita.1",
-      "kickoff": 1797615000,
-      "reason": "no_verified_public_1x2"
-    },
-    {
-      "fixture": "Lecce x Internazionale",
-      "league": "ita.1",
-      "kickoff": 1797623100,
-      "reason": "no_verified_public_1x2"
-    },
-    {
-      "fixture": "Telstar x Willem II",
-      "league": "ned.1",
-      "kickoff": 1797620400,
-      "reason": "no_verified_public_1x2"
-    },
-    {
-      "fixture": "Bayern Munich x Werder Bremen",
-      "league": "ger.1",
-      "kickoff": 1797622200,
-      "reason": "no_verified_public_1x2"
-    },
-    {
-      "fixture": "Vancouver Whitecaps x New England Revolution",
-      "league": "usa.1",
-      "kickoff": 1797645600,
-      "reason": "no_verified_public_1x2"
-    },
     {
       "fixture": "Brentford x Newcastle United",
       "league": "eng.1",
