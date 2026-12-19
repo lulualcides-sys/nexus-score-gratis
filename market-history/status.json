@@ -1,15 +1,15 @@
 {
   "schema": 1,
-  "collected_at": "2026-12-19T15:54:35+00:00",
-  "nexus_exported_at": "2026-12-19T13:14:13.107277+00:00",
+  "collected_at": "2026-12-19T19:27:10+00:00",
+  "nexus_exported_at": "2026-12-19T17:38:23.181271+00:00",
   "games_in_feed": 144,
-  "live_games_in_feed": 15,
-  "finished_games_in_feed": 59,
-  "new_observations": 45,
-  "quotes_observed": 710,
+  "live_games_in_feed": 10,
+  "finished_games_in_feed": 121,
+  "new_observations": 83,
+  "quotes_observed": 766,
   "market_families": {
     "match_odds": {
-      "prices_observed": 508,
+      "prices_observed": 564,
       "status": "odds_observed"
     },
     "double_chance": {
@@ -118,7 +118,7 @@
     }
   },
   "quoted_market_names": {
-    "1x2": 508,
+    "1x2": 564,
     "over_under_25": 28,
     "over_under_15": 26,
     "btts": 26,

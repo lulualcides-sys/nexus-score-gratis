@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-19T15:54:35.497089+00:00",
+  "checked_at": "2026-12-19T19:27:10.847654+00:00",
   "boards_requested": 10,
   "boards_ok": 10,
   "priority_fixtures_seen": 25,
-  "created_games": 3,
+  "created_games": 0,
   "new_quotes": 9,
   "summary_checks": 3,
   "summary_with_prices": 3,
@@ -14,30 +14,6 @@
       "fixture": "Excelsior x AZ Alkmaar",
       "league": "ned.1",
       "kickoff": 1797694200,
-      "reason": "no_verified_public_1x2"
-    },
-    {
-      "fixture": "Fortuna Sittard x Sparta Rotterdam",
-      "league": "ned.1",
-      "kickoff": 1797702300,
-      "reason": "no_verified_public_1x2"
-    },
-    {
-      "fixture": "FC Utrecht x Heerenveen",
-      "league": "ned.1",
-      "kickoff": 1797710400,
-      "reason": "no_verified_public_1x2"
-    },
-    {
-      "fixture": "Alverca x Gil Vicente",
-      "league": "por.1",
-      "kickoff": 1797703200,
-      "reason": "no_verified_public_1x2"
-    },
-    {
-      "fixture": "Arouca x Casa Pia",
-      "league": "por.1",
-      "kickoff": 1797712200,
       "reason": "no_verified_public_1x2"
     },
     {
