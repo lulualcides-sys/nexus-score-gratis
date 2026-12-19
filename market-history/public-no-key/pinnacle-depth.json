@@ -1,133 +1,133 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-19T12:25:49.623154+00:00",
-  "bookmaker_snapshot_at": "2026-12-19T12:25:48.854376+00:00",
+  "checked_at": "2026-12-19T19:09:04.858349+00:00",
+  "bookmaker_snapshot_at": "2026-12-19T19:09:04.365830+00:00",
   "status": "fresh",
-  "matches_catalogued": 6,
-  "matches_with_priced_markets": 6,
-  "odds_eligible_for_quality": 622,
+  "matches_catalogued": 4,
+  "matches_with_priced_markets": 4,
+  "odds_eligible_for_quality": 418,
   "invalid_quote_records": 0,
-  "complete_market_lines": 305,
+  "complete_market_lines": 205,
   "incomplete_market_lines": 0,
   "families": {
     "asian_handicap": {
-      "games": 6,
-      "odds": 138,
-      "complete_lines": 69,
+      "games": 4,
+      "odds": 82,
+      "complete_lines": 41,
       "incomplete_lines": 0,
-      "median_overround_pct": 3.54
+      "median_overround_pct": 3.49
     },
     "first_half_goals": {
-      "games": 6,
-      "odds": 94,
-      "complete_lines": 47,
+      "games": 4,
+      "odds": 64,
+      "complete_lines": 32,
       "incomplete_lines": 0,
-      "median_overround_pct": 5.04
+      "median_overround_pct": 5.01
     },
     "first_half_handicap": {
-      "games": 6,
-      "odds": 74,
-      "complete_lines": 37,
+      "games": 4,
+      "odds": 48,
+      "complete_lines": 24,
       "incomplete_lines": 0,
-      "median_overround_pct": 4.05
+      "median_overround_pct": 4.03
     },
     "first_half_team_goals": {
-      "games": 6,
-      "odds": 24,
-      "complete_lines": 12,
+      "games": 4,
+      "odds": 16,
+      "complete_lines": 8,
       "incomplete_lines": 0,
-      "median_overround_pct": 5.25
+      "median_overround_pct": 5.26
     },
     "half_time": {
-      "games": 6,
-      "odds": 18,
-      "complete_lines": 6,
+      "games": 4,
+      "odds": 12,
+      "complete_lines": 4,
       "incomplete_lines": 0,
-      "median_overround_pct": 4.01
+      "median_overround_pct": 3.99
     },
     "match_odds": {
-      "games": 6,
-      "odds": 18,
-      "complete_lines": 6,
+      "games": 4,
+      "odds": 12,
+      "complete_lines": 4,
       "incomplete_lines": 0,
-      "median_overround_pct": 3.3
+      "median_overround_pct": 3.14
     },
     "team_goals": {
-      "games": 6,
-      "odds": 78,
-      "complete_lines": 39,
+      "games": 4,
+      "odds": 52,
+      "complete_lines": 26,
       "incomplete_lines": 0,
-      "median_overround_pct": 5.18
+      "median_overround_pct": 5.19
     },
     "total_goals": {
-      "games": 6,
-      "odds": 178,
-      "complete_lines": 89,
+      "games": 4,
+      "odds": 132,
+      "complete_lines": 66,
       "incomplete_lines": 0,
-      "median_overround_pct": 4.14
+      "median_overround_pct": 4.57
     }
   },
   "examples": [
     {
-      "fixture": "Rayo Vallecano x Malaga",
+      "fixture": "Celta Vigo x Atletico Madrid",
       "market_family": "match_odds",
       "raw_market_key": "s;0;m",
       "line_from_market_key": "s;0;m",
-      "observed_at": "2026-12-19T12:25:48.854376+00:00",
+      "observed_at": "2026-12-19T19:09:04.365830+00:00",
       "selections": {
-        "home": 1.5882,
-        "away": 5.54,
-        "draw": 4.46
+        "home": 3.72,
+        "away": 2.12,
+        "draw": 3.44
       },
-      "overround_pct": 3.44
+      "overround_pct": 3.12
     },
     {
-      "fixture": "Rayo Vallecano x Malaga",
+      "fixture": "Celta Vigo x Atletico Madrid",
       "market_family": "asian_handicap",
-      "raw_market_key": "s;0;s;-1.0",
-      "line_from_market_key": "s;0;s;-1.0",
-      "observed_at": "2026-12-19T12:25:48.854376+00:00",
+      "raw_market_key": "s;0;s;0.5",
+      "line_from_market_key": "s;0;s;0.5",
+      "observed_at": "2026-12-19T19:09:04.365830+00:00",
       "selections": {
-        "home": 2.0,
-        "away": 1.9091
+        "home": 1.8065,
+        "away": 2.13
       },
-      "overround_pct": 2.38
+      "overround_pct": 2.3
     },
     {
-      "fixture": "Rayo Vallecano x Malaga",
+      "fixture": "Celta Vigo x Atletico Madrid",
       "market_family": "asian_handicap",
-      "raw_market_key": "s;0;s;-2.0",
-      "line_from_market_key": "s;0;s;-2.0",
-      "observed_at": "2026-12-19T12:25:48.854376+00:00",
+      "raw_market_key": "s;0;s;-0.5",
+      "line_from_market_key": "s;0;s;-0.5",
+      "observed_at": "2026-12-19T19:09:04.365830+00:00",
       "selections": {
-        "home": 4.22,
-        "away": 1.2525
+        "home": 3.68,
+        "away": 1.3086
       },
-      "overround_pct": 3.54
+      "overround_pct": 3.59
     },
     {
-      "fixture": "Rayo Vallecano x Malaga",
+      "fixture": "Celta Vigo x Atletico Madrid",
       "market_family": "asian_handicap",
-      "raw_market_key": "s;0;s;-1.75",
-      "line_from_market_key": "s;0;s;-1.75",
-      "observed_at": "2026-12-19T12:25:48.854376+00:00",
+      "raw_market_key": "s;0;s;-0.25",
+      "line_from_market_key": "s;0;s;-0.25",
+      "observed_at": "2026-12-19T19:09:04.365830+00:00",
       "selections": {
-        "home": 3.14,
-        "away": 1.3922
+        "home": 3.18,
+        "away": 1.3861
       },
-      "overround_pct": 3.68
+      "overround_pct": 3.59
     },
     {
-      "fixture": "Rayo Vallecano x Malaga",
+      "fixture": "Celta Vigo x Atletico Madrid",
       "market_family": "asian_handicap",
-      "raw_market_key": "s;0;s;-1.5",
-      "line_from_market_key": "s;0;s;-1.5",
-      "observed_at": "2026-12-19T12:25:48.854376+00:00",
+      "raw_market_key": "s;0;s;0.0",
+      "line_from_market_key": "s;0;s;0.0",
+      "observed_at": "2026-12-19T19:09:04.365830+00:00",
       "selections": {
-        "home": 2.61,
-        "away": 1.5405
+        "home": 2.68,
+        "away": 1.5181
       },
-      "overround_pct": 3.23
+      "overround_pct": 3.19
     }
   ],
   "limits": "Sem mercados de cartões/escanteios comprovados, sem volume de bolsa negociado em BRL, sem margem positiva garantida e sem execução."
