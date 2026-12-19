@@ -1,1 +1,1 @@
-{"checked_at":"2026-12-18T21:57:15.018946+00:00","days":["2026-12-18","2026-12-17","2026-12-16"],"details":28,"errors":[],"events":4,"failed_leagues":0,"games":64,"with_stats":28}
+{"checked_at":"2026-12-19T01:16:10.622900+00:00","days":["2026-12-18","2026-12-17","2026-12-16"],"details":28,"errors":["gre.1/2026-12-17: The read operation timed out"],"events":4,"failed_leagues":1,"games":64,"with_stats":28}

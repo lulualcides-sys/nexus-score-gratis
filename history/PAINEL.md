@@ -2,9 +2,9 @@
 
 **CONFIDENCIAL:** este painel inclui dados financeiros. Mantenha o repositório GitHub privado.
 
-Atualizado pelo GitHub Actions. Último status da coleta: **2026-12-18T21:57:13.802225+00:00**.
+Atualizado pelo GitHub Actions. Último status da coleta: **2026-12-19T01:16:08.919699+00:00**.
 
-Fontes da última execução: **ESPN**. Jogos ao vivo encontrados: **3**.
+Fontes da última execução: **ESPN**. Jogos ao vivo encontrados: **0**.
 
 **Importante:** odds 1X2 reais podem ser salvas por outro módulo; sinais EV+ só existem quando há modelo com dados anteriores ao jogo. P/L da Bolsa é histórico independente, não resultado dos sinais.
 
