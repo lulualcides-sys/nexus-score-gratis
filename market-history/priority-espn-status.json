@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-19T11:05:08.590378+00:00",
+  "checked_at": "2026-12-19T15:54:35.497089+00:00",
   "boards_requested": 10,
   "boards_ok": 10,
-  "priority_fixtures_seen": 22,
-  "created_games": 0,
+  "priority_fixtures_seen": 25,
+  "created_games": 3,
   "new_quotes": 9,
   "summary_checks": 3,
   "summary_with_prices": 3,
@@ -38,6 +38,24 @@
       "fixture": "Arouca x Casa Pia",
       "league": "por.1",
       "kickoff": 1797712200,
+      "reason": "no_verified_public_1x2"
+    },
+    {
+      "fixture": "C.D. Nacional x Moreirense",
+      "league": "por.1",
+      "kickoff": 1797780600,
+      "reason": "no_verified_public_1x2"
+    },
+    {
+      "fixture": "Estrela x Maritimo",
+      "league": "por.1",
+      "kickoff": 1797789600,
+      "reason": "no_verified_public_1x2"
+    },
+    {
+      "fixture": "Santa Clara x Vitória de Guimaraes",
+      "league": "por.1",
+      "kickoff": 1797798600,
       "reason": "no_verified_public_1x2"
     }
   ],
