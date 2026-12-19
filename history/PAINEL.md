@@ -2,16 +2,16 @@
 
 **CONFIDENCIAL:** este painel inclui dados financeiros. Mantenha o repositório GitHub privado.
 
-Atualizado pelo GitHub Actions. Último status da coleta: **2026-12-19T21:15:05.563527+00:00**.
+Atualizado pelo GitHub Actions. Último status da coleta: **2026-12-19T23:53:13.603116+00:00**.
 
-Fontes da última execução: **ESPN**. Jogos ao vivo encontrados: **10**.
+Fontes da última execução: **ESPN**. Jogos ao vivo encontrados: **2**.
 
 **Importante:** odds 1X2 reais podem ser salvas por outro módulo; sinais EV+ só existem quando há modelo com dados anteriores ao jogo. P/L da Bolsa é histórico independente, não resultado dos sinais.
 
 | Dia | Partida | Placar | Pressão (minutos) | Scouts/mercados observáveis |
 |---|---|---|---:|---|
-| 2026-12-19 | Lommel SK × RAAL La Louvière | 2-1 | 0 | Chutes no alvo: 6.0×2.0; Match Odds 1X2: Casa 2,55, Empate 3,45, Fora 2,65 |
-| 2026-12-19 | Royal Charleroi SC × Racing Genk | 1-3 | 0 | Chutes no alvo: 4.0×6.0; Match Odds 1X2: Casa 2,30, Empate 3,60, Fora 2,90 |
+| 2026-12-19 | Lommel SK × RAAL La Louvière | 3-3 | 0 | Chutes no alvo: 7.0×5.0; Match Odds 1X2: Casa 2,55, Empate 3,45, Fora 2,65 |
+| 2026-12-19 | Royal Charleroi SC × Racing Genk | 2-3 | 0 | Chutes no alvo: 7.0×7.0; Match Odds 1X2: Casa 2,30, Empate 3,60, Fora 2,90 |
 | 2026-12-19 | Cercle Brugge KSV × Zulte-Waregem | 3-3 | 0 | Chutes no alvo: 7.0×13.0; Match Odds 1X2: Casa 2,40, Empate 3,60, Fora 2,75 |
 | 2026-12-19 | Waasland-Beveren × KV Mechelen | 1-1 | 0 | Match Odds 1X2: Casa 1,95, Empate 3,80, Fora 3,45 |
 | 2026-12-19 | AFC Bournemouth × Coventry City | 1-1 | 0 | Chutes no alvo: 8.0×3.0; Match Odds 1X2: Casa 1,40, Empate 5,00, Fora 7,50 |
@@ -54,25 +54,25 @@ Fontes da última execução: **ESPN**. Jogos ao vivo encontrados: **10**.
 | 2026-12-19 | Valencia × Espanyol | 0-2 | 0 | Chutes no alvo: 4.0×6.0; Match Odds 1X2: Casa 2,15, Empate 3,35, Fora 3,50 |
 | 2026-12-19 | Sevilla × Racing Santander | 4-0 | 0 | Chutes no alvo: 0.0×0.0; Match Odds 1X2: Casa 1,51, Empate 4,90, Fora 5,50 |
 | 2026-12-19 | Osasuna × Villarreal | 1-3 | 0 | Chutes no alvo: 6.0×6.0; Match Odds 1X2: Casa 3,20, Empate 3,65, Fora 2,20 |
-| 2026-12-19 | Barcelona × Real Sociedad | 2-0 | 0 | Chutes no alvo: 6.0×1.0; Match Odds 1X2: Casa 1,15, Empate 9,50, Fora 14,00 |
+| 2026-12-19 | Barcelona × Real Sociedad | 3-0 | 0 | Chutes no alvo: 7.0×4.0; Match Odds 1X2: Casa 1,15, Empate 9,50, Fora 14,00 |
 | 2026-12-19 | Real Sociedad II × Córdoba | 2-2 | 0 | Chutes no alvo: 3.0×6.0; Match Odds 1X2: Casa 2,70, Empate 3,80, Fora 2,35 |
 | 2026-12-19 | CD Sabadell × Las Palmas | 2-1 | 0 | Chutes no alvo: 1.0×0.0; Match Odds 1X2: Casa 1,87, Empate 3,45, Fora 4,30 |
 | 2026-12-19 | Ceuta × Eibar | 0-2 | 0 | Chutes no alvo: 2.0×4.0 |
 | 2026-12-19 | Burgos × Girona | 3-1 | 0 | Chutes no alvo: 4.0×3.0; Match Odds 1X2: Casa 3,00, Empate 3,10, Fora 2,45 |
-| 2026-12-19 | Almería × Real Valladolid | 0-3 | 0 | Chutes no alvo: 2.0×3.0; Match Odds 1X2: Casa 1,74, Empate 3,85, Fora 4,40 |
+| 2026-12-19 | Almería × Real Valladolid | 1-3 | 0 | Chutes no alvo: 9.0×3.0; Match Odds 1X2: Casa 1,74, Empate 3,85, Fora 4,40 |
 | 2026-12-19 | SV Elversberg × Hamburg SV | 1-1 | 0 | Match Odds 1X2: Casa 1,69, Empate 4,00, Fora 4,10 |
 | 2026-12-19 | Mainz × FC Cologne | 2-2 | 0 | Match Odds 1X2: Casa 2,00, Empate 3,70, Fora 3,20 |
 | 2026-12-19 | FC Augsburg × SC Paderborn 07 | 3-2 | 0 | Match Odds 1X2: Casa 1,53, Empate 4,60, Fora 4,80 |
 | 2026-12-19 | Bayer Leverkusen × Eintracht Frankfurt | 4-1 | 0 | Match Odds 1X2: Casa 1,42, Empate 5,25, Fora 5,50 |
 | 2026-12-19 | RB Leipzig × Borussia Dortmund | 2-0 | 0 | Chutes no alvo: 8.0×0.0; Match Odds 1X2: Casa 1,69, Empate 4,30, Fora 3,85 |
 | 2026-12-19 | Karlsruher SC × Dynamo Dresden | 3-4 | 0 | Chutes no alvo: 1.0×4.0 |
-| 2026-12-19 | VfL Bochum × 1. FC Magdeburg | 2-2 | 0 | Chutes no alvo: 3.0×8.0; Match Odds 1X2: Casa 2,35, Empate 3,60, Fora 2,85 |
+| 2026-12-19 | VfL Bochum × 1. FC Magdeburg | 2-3 | 0 | Chutes no alvo: 3.0×10.0; Match Odds 1X2: Casa 2,35, Empate 3,60, Fora 2,85 |
 | 2026-12-19 | St. Pauli × Hertha Berlin | 1-4 | 0 | Chutes no alvo: 1.0×5.0 |
 | 2026-12-19 | VfL Wolfsburg × Arminia Bielefeld | 1-1 | 0 | Chutes no alvo: 5.0×2.0 |
 | 2026-12-19 | Kifisia × Atromitos | 2-1 | 0 | Chutes no alvo: 5.0×1.0; Match Odds 1X2: Casa 2,15, Empate 3,35, Fora 3,35 |
 | 2026-12-19 | Volos NFC × Levadiakos | 2-2 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2026-12-19 | Asteras Tripoli × PAOK | 1-2 | 0 | Chutes no alvo: 3.0×5.0; Match Odds 1X2: Casa 5,50, Empate 4,00, Fora 1,59 |
-| 2026-12-19 | AS Roma × Juventus | 0-2 | 0 | Chutes no alvo: 3.0×5.0; Match Odds 1X2: Casa 1,95, Empate 3,45, Fora 3,55 |
+| 2026-12-19 | AS Roma × Juventus | 0-3 | 0 | Chutes no alvo: 5.0×10.0; Match Odds 1X2: Casa 1,95, Empate 3,45, Fora 3,55 |
 | 2026-12-19 | Sassuolo × Parma | 4-1 | 0 | Match Odds 1X2: Casa 1,80, Empate 3,55, Fora 4,00 |
 | 2026-12-19 | AC Milan × Como | 1-1 | 0 | Chutes no alvo: 4.0×3.0; Match Odds 1X2: Casa 2,55, Empate 3,35, Fora 2,55 |
 | 2026-12-19 | Padova × Cesena | 2-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
@@ -95,7 +95,7 @@ Fontes da última execução: **ESPN**. Jogos ao vivo encontrados: **10**.
 | 2026-12-19 | Excelsior × AZ Alkmaar | 1-3 | 0 | Chutes no alvo: 3.0×3.0 |
 | 2026-12-19 | Almere City × Vitesse | 0-1 | 0 | Chutes no alvo: 3.0×6.0; Match Odds 1X2: Casa 1,57, Empate 4,60, Fora 4,90 |
 | 2026-12-19 | VVV-Venlo × Jong FC Utrecht | 2-3 | 0 | Chutes no alvo: 5.0×7.0 |
-| 2026-12-19 | Arouca × Casa Pia | 1-1 | 0 | Chutes no alvo: 2.0×2.0; Match Odds 1X2: Casa 2,10, Empate 3,30, Fora 3,60 |
+| 2026-12-19 | Arouca × Casa Pia | 1-1 | 0 | Chutes no alvo: 4.0×5.0; Match Odds 1X2: Casa 2,10, Empate 3,30, Fora 3,60 |
 | 2026-12-19 | Alverca × Gil Vicente | 0-1 | 0 | Chutes no alvo: 3.0×4.0; Match Odds 1X2: Casa 2,35, Empate 3,15, Fora 3,20 |
 | 2026-12-19 | St Mirren × Falkirk | 2-2 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2026-12-19 | Motherwell × Dundee | 2-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
@@ -168,8 +168,8 @@ Ainda sem snapshot de operacoes importadas. Nenhum resultado inferido.
 
 ## Análise descritiva de alertas — janela de 10 minutos
 
-**Observações:** 12063 | **Jogos distintos:** 3814 | **Resultados verificáveis:** 6627 | **Com gol:** 2601 | **Sem gol:** 4026 | **Taxa observada:** 39.2%.
-**Evolução da amostra:** 61 datas com coletas | 109 pendentes | 2286 indeterminados | 3041 incompletos.
+**Observações:** 12065 | **Jogos distintos:** 3816 | **Resultados verificáveis:** 6628 | **Com gol:** 2601 | **Sem gol:** 4027 | **Taxa observada:** 39.2%.
+**Evolução da amostra:** 61 datas com coletas | 102 pendentes | 2292 indeterminados | 3043 incompletos.
 Taxa descritiva de observações; sinais dentro da mesma partida podem ser correlacionados. Sem odds de entrada e resultados individuais, não calcular lucro real em unidades.
 
 ### Tipo de sinal
@@ -178,8 +178,8 @@ Taxa descritiva de observações; sinais dentro da mesma partida podem ser corre
 |---|---:|---:|---:|---:|---:|
 | 🥶 jogo_frio | 2283 | 1524 | 613 | 911 | 40.2% |
 | ⚡ pressao_ofensiva_18 | 1862 | 1242 | 470 | 772 | 37.8% |
-| 🎯 chutes_no_alvo_5 | 2112 | 977 | 370 | 607 | 37.9% |
-| 🟥 expulsao_confirmada | 1779 | 792 | 272 | 520 | 34.3% |
+| 🎯 chutes_no_alvo_5 | 2113 | 978 | 370 | 608 | 37.8% |
+| 🟥 expulsao_confirmada | 1780 | 792 | 272 | 520 | 34.3% |
 | 🚩 escanteios_6 | 1512 | 683 | 288 | 395 | 42.2% |
 | 💣 grandes_chances_3 | 1238 | 639 | 278 | 361 | 43.5% |
 | 🔥 pressao_forte_10min | 639 | 410 | 163 | 247 | 39.8% |
@@ -254,27 +254,29 @@ Taxa descritiva de observações; sinais dentro da mesma partida podem ser corre
 | 1–15′ | 304 | 219 | 75 | 144 | 34.2% |
 | 16–30′ | 761 | 565 | 191 | 374 | 33.8% |
 | 31–45′ | 2535 | 1910 | 812 | 1098 | 42.5% |
-| 46–60′ | 1590 | 1098 | 440 | 658 | 40.1% |
+| 46–60′ | 1591 | 1099 | 440 | 659 | 40.0% |
 | 61–75′ | 2523 | 1783 | 683 | 1100 | 38.3% |
-| 76–90′ | 3173 | 1041 | 396 | 645 | 38.0% |
+| 76–90′ | 3174 | 1041 | 396 | 645 | 38.0% |
 | 91+′ | 1177 | 11 | 4 | 7 | 36.4% |
 
 
 ## Alertas automáticos do NEXUS Original 5.29 — execução na nuvem
 
-**Registros:** 12063 | **Jogos monitorados:** 158 | **Ao vivo:** 8 | **Termômetros recentes:** 0.
+**Registros:** 12065 | **Jogos monitorados:** 158 | **Ao vivo:** 0 | **Termômetros recentes:** 0.
 
 Regra proveniente do motor 5.29; scouts acumulados são fotografias, não o minuto real de um lance. Nenhuma odd ao vivo ou EV+ é deduzida de pressão. Registro com PC desligado: GitHub Actions.
 
 | Momento UTC | Partida | Equipe | Regra / origem | Gol 5min | Gol 10min | Gol 15min | EV+ |
 |---|---|---|---|---|---|---|---|
-| 2026-12-19T21:15:18.340739+00:00 | Lommel SK × RAAL La Louvière | Lommel SK (72') | 🎯 chutes_no_alvo_5 · scout acumulado | pendente | pendente | pendente | indisponível |
-| 2026-12-19T21:15:18.340739+00:00 | Royal Charleroi SC × Racing Genk | Racing Genk (72') | 🎯 chutes_no_alvo_5 · scout acumulado | pendente | pendente | pendente | indisponível |
-| 2026-12-19T21:15:18.340739+00:00 | Barcelona × Real Sociedad | Barcelona (48') | 🎯 chutes_no_alvo_5 · scout acumulado | pendente | pendente | pendente | indisponível |
-| 2026-12-19T21:15:18.340739+00:00 | Barcelona × Real Sociedad | Barcelona (48') | 🟥 expulsao_confirmada · evento confirmado | pendente | pendente | pendente | indisponível |
-| 2026-12-19T21:15:18.340739+00:00 | VfL Bochum × 1. FC Magdeburg | 1. FC Magdeburg (84') | 🎯 chutes_no_alvo_5 · scout acumulado | pendente | pendente | pendente | indisponível |
-| 2026-12-19T21:15:18.340739+00:00 | AS Roma × Juventus | Juventus (70') | 🎯 chutes_no_alvo_5 · scout acumulado | pendente | pendente | pendente | indisponível |
-| 2026-12-19T21:15:18.340739+00:00 | FC Utrecht × Heerenveen | Heerenveen (53') | 🎯 chutes_no_alvo_5 · scout acumulado | pendente | pendente | pendente | indisponível |
+| 2026-12-19T23:03:32.576265+00:00 | Ascoli × Modena | Ascoli (83') | 🟥 expulsao_confirmada · evento confirmado | sem_gol_confirmado | janela_incompleta | janela_incompleta | indisponível |
+| 2026-12-19T23:03:32.576265+00:00 | Almere City × Vitesse | Vitesse (58') | 🎯 chutes_no_alvo_5 · scout acumulado | indeterminado | indeterminado | indeterminado | indisponível |
+| 2026-12-19T21:15:18.340739+00:00 | Lommel SK × RAAL La Louvière | Lommel SK (72') | 🎯 chutes_no_alvo_5 · scout acumulado | indeterminado | indeterminado | indeterminado | indisponível |
+| 2026-12-19T21:15:18.340739+00:00 | Royal Charleroi SC × Racing Genk | Racing Genk (72') | 🎯 chutes_no_alvo_5 · scout acumulado | indeterminado | indeterminado | indeterminado | indisponível |
+| 2026-12-19T21:15:18.340739+00:00 | Barcelona × Real Sociedad | Barcelona (48') | 🎯 chutes_no_alvo_5 · scout acumulado | indeterminado | indeterminado | indeterminado | indisponível |
+| 2026-12-19T21:15:18.340739+00:00 | Barcelona × Real Sociedad | Barcelona (48') | 🟥 expulsao_confirmada · evento confirmado | indeterminado | indeterminado | indeterminado | indisponível |
+| 2026-12-19T21:15:18.340739+00:00 | VfL Bochum × 1. FC Magdeburg | 1. FC Magdeburg (84') | 🎯 chutes_no_alvo_5 · scout acumulado | indeterminado | janela_incompleta | janela_incompleta | indisponível |
+| 2026-12-19T21:15:18.340739+00:00 | AS Roma × Juventus | Juventus (70') | 🎯 chutes_no_alvo_5 · scout acumulado | indeterminado | indeterminado | indeterminado | indisponível |
+| 2026-12-19T21:15:18.340739+00:00 | FC Utrecht × Heerenveen | Heerenveen (53') | 🎯 chutes_no_alvo_5 · scout acumulado | sem_gol_confirmado | sem_gol_confirmado | sem_gol_confirmado | indisponível |
 | 2026-12-19T17:38:10.375591+00:00 | Empoli × Sampdoria | Sampdoria (65') | 🟥 expulsao_confirmada · evento confirmado | indeterminado | indeterminado | indeterminado | indisponível |
 | 2026-12-19T13:14:01.535068+00:00 | Brentford × Newcastle United | Brentford (44') | 🟥 expulsao_confirmada · evento confirmado | indeterminado | indeterminado | indeterminado | indisponível |
 | 2026-12-19T13:14:01.535068+00:00 | Watford × Bolton Wanderers | Watford (44') | 🎯 chutes_no_alvo_5 · scout acumulado | indeterminado | indeterminado | indeterminado | indisponível |
@@ -366,8 +368,6 @@ Regra proveniente do motor 5.29; scouts acumulados são fotografias, não o minu
 | 2026-11-29T20:22:47.141644+00:00 | NEC Nijmegen × FC Twente | NEC Nijmegen (62') | 💣 grandes_chances_3 · scout acumulado | sem_gol_confirmado | sem_gol_confirmado | sem_gol_confirmado | indisponível |
 | 2026-11-29T20:22:47.141644+00:00 | Real Sociedad × Sevilla | Real Sociedad (19') | ⚡ pressao_ofensiva_18 · pressão observada | sem_gol_confirmado | sem_gol_confirmado | sem_gol_confirmado | indisponível |
 | 2026-11-29T20:22:47.141644+00:00 | Borussia Dortmund × Bayer Leverkusen | Bayer Leverkusen (92') | 🎯 chutes_no_alvo_5 · scout acumulado | janela_incompleta | janela_incompleta | janela_incompleta | indisponível |
-| 2026-11-29T20:22:47.141644+00:00 | Real Murcia × Sant Andreu | Real Murcia (45') | 🟥 expulsao_confirmada · evento confirmado | sem_gol_confirmado | sem_gol_confirmado | sem_gol_confirmado | indisponível |
-| 2026-11-29T20:22:47.141644+00:00 | AEK Athens × PAOK Thessaloniki | PAOK Thessaloniki (62') | 🔥 pressao_forte_10min · pressão observada | indeterminado | indeterminado | gol_confirmado | indisponível |
 
 ## Odds verificadas e EV+ experimental
 
