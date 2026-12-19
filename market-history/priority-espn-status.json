@@ -1,103 +1,43 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-19T05:40:12.603691+00:00",
+  "checked_at": "2026-12-19T11:05:08.590378+00:00",
   "boards_requested": 10,
   "boards_ok": 10,
-  "priority_fixtures_seen": 17,
-  "created_games": 12,
-  "new_quotes": 6,
-  "summary_checks": 2,
-  "summary_with_prices": 2,
+  "priority_fixtures_seen": 22,
+  "created_games": 0,
+  "new_quotes": 9,
+  "summary_checks": 3,
+  "summary_with_prices": 3,
   "errors": [],
   "missing_quote_fixtures": [
     {
-      "fixture": "AFC Bournemouth x Coventry City",
-      "league": "eng.1",
-      "kickoff": 1797692400,
+      "fixture": "Excelsior x AZ Alkmaar",
+      "league": "ned.1",
+      "kickoff": 1797694200,
       "reason": "no_verified_public_1x2"
     },
     {
-      "fixture": "Leeds United x Fulham",
-      "league": "eng.1",
-      "kickoff": 1797692400,
+      "fixture": "Fortuna Sittard x Sparta Rotterdam",
+      "league": "ned.1",
+      "kickoff": 1797702300,
       "reason": "no_verified_public_1x2"
     },
     {
-      "fixture": "Manchester City x Hull City",
-      "league": "eng.1",
-      "kickoff": 1797692400,
-      "reason": "no_verified_public_1x2"
-    },
-    {
-      "fixture": "Liverpool x Tottenham Hotspur",
-      "league": "eng.1",
-      "kickoff": 1797701400,
-      "reason": "no_verified_public_1x2"
-    },
-    {
-      "fixture": "Valencia x Espanyol",
-      "league": "esp.1",
-      "kickoff": 1797693300,
-      "reason": "no_verified_public_1x2"
-    },
-    {
-      "fixture": "Osasuna x Villarreal",
-      "league": "esp.1",
-      "kickoff": 1797701400,
-      "reason": "no_verified_public_1x2"
-    },
-    {
-      "fixture": "Barcelona x Real Sociedad",
-      "league": "esp.1",
+      "fixture": "FC Utrecht x Heerenveen",
+      "league": "ned.1",
       "kickoff": 1797710400,
       "reason": "no_verified_public_1x2"
     },
     {
-      "fixture": "Sassuolo x Parma",
-      "league": "ita.1",
-      "kickoff": 1797688800,
+      "fixture": "Alverca x Gil Vicente",
+      "league": "por.1",
+      "kickoff": 1797703200,
       "reason": "no_verified_public_1x2"
     },
     {
-      "fixture": "AC Milan x Como",
-      "league": "ita.1",
-      "kickoff": 1797699600,
-      "reason": "no_verified_public_1x2"
-    },
-    {
-      "fixture": "AS Roma x Juventus",
-      "league": "ita.1",
-      "kickoff": 1797709500,
-      "reason": "no_verified_public_1x2"
-    },
-    {
-      "fixture": "Bayer Leverkusen x Eintracht Frankfurt",
-      "league": "ger.1",
-      "kickoff": 1797690600,
-      "reason": "no_verified_public_1x2"
-    },
-    {
-      "fixture": "FC Augsburg x SC Paderborn 07",
-      "league": "ger.1",
-      "kickoff": 1797690600,
-      "reason": "no_verified_public_1x2"
-    },
-    {
-      "fixture": "Mainz x FC Cologne",
-      "league": "ger.1",
-      "kickoff": 1797690600,
-      "reason": "no_verified_public_1x2"
-    },
-    {
-      "fixture": "SV Elversberg x Hamburg SV",
-      "league": "ger.1",
-      "kickoff": 1797690600,
-      "reason": "no_verified_public_1x2"
-    },
-    {
-      "fixture": "RB Leipzig x Borussia Dortmund",
-      "league": "ger.1",
-      "kickoff": 1797701400,
+      "fixture": "Arouca x Casa Pia",
+      "league": "por.1",
+      "kickoff": 1797712200,
       "reason": "no_verified_public_1x2"
     }
   ],
