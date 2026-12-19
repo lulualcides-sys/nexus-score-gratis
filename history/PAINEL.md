@@ -2,9 +2,9 @@
 
 **CONFIDENCIAL:** este painel inclui dados financeiros. Mantenha o repositório GitHub privado.
 
-Atualizado pelo GitHub Actions. Último status da coleta: **2026-12-19T06:18:25.417272+00:00**.
+Atualizado pelo GitHub Actions. Último status da coleta: **2026-12-19T13:13:49.267700+00:00**.
 
-Fontes da última execução: **ESPN**. Jogos ao vivo encontrados: **4**.
+Fontes da última execução: **ESPN**. Jogos ao vivo encontrados: **15**.
 
 **Importante:** odds 1X2 reais podem ser salvas por outro módulo; sinais EV+ só existem quando há modelo com dados anteriores ao jogo. P/L da Bolsa é histórico independente, não resultado dos sinais.
 
@@ -18,63 +18,63 @@ Fontes da última execução: **ESPN**. Jogos ao vivo encontrados: **4**.
 | 2026-12-19 | Manchester City × Hull City | 0-0 | 0 | Match Odds 1X2: Casa 1,21, Empate 7,00, Fora 12,00 |
 | 2026-12-19 | Liverpool × Tottenham Hotspur | 0-0 | 0 | Match Odds 1X2: Casa 1,91, Empate 3,85, Fora 3,85 |
 | 2026-12-19 | Leeds United × Fulham | 0-0 | 0 | Match Odds 1X2: Casa 1,87, Empate 3,50, Fora 4,30 |
-| 2026-12-19 | Brentford × Newcastle United | 0-0 | 0 | Match Odds 1X2: Casa 2,00, Empate 3,75, Fora 3,50 |
+| 2026-12-19 | Brentford × Newcastle United | 1-1 | 0 | Chutes no alvo: 2.0×2.0; Match Odds 1X2: Casa 2,00, Empate 3,75, Fora 3,50 |
 | 2026-12-19 | Wrexham × Queens Park Rangers | 0-0 | 0 | Match Odds 1X2: Casa 2,35, Empate 3,30, Fora 3,10 |
-| 2026-12-19 | Watford × Bolton Wanderers | 0-0 | 0 | Match Odds 1X2: Casa 2,40, Empate 3,60, Fora 2,80 |
-| 2026-12-19 | Swansea City × Preston North End | 0-0 | 0 | Match Odds 1X2: Casa 1,54, Empate 4,50, Fora 5,50 |
-| 2026-12-19 | Southampton × Blackburn Rovers | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-19 | Norwich City × Wolverhampton Wanderers | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-19 | Millwall × Charlton Athletic | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-19 | Middlesbrough × Portsmouth | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-19 | Derby County × Lincoln City | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-19 | Burnley × Stoke City | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-19 | Bristol City × Cardiff City | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-19 | Birmingham City × West Ham United | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-19 | Watford × Bolton Wanderers | 3-1 | 0 | Chutes no alvo: 5.0×3.0; Match Odds 1X2: Casa 2,40, Empate 3,60, Fora 2,80 |
+| 2026-12-19 | Swansea City × Preston North End | 1-0 | 0 | Chutes no alvo: 4.0×0.0; Match Odds 1X2: Casa 1,54, Empate 4,50, Fora 5,50 |
+| 2026-12-19 | Southampton × Blackburn Rovers | 0-0 | 0 | Match Odds 1X2: Casa 1,59, Empate 4,40, Fora 5,25 |
+| 2026-12-19 | Norwich City × Wolverhampton Wanderers | 0-0 | 0 | Match Odds 1X2: Casa 3,15, Empate 3,60, Fora 2,25 |
+| 2026-12-19 | Millwall × Charlton Athletic | 1-1 | 0 | Chutes no alvo: 1.0×2.0; Match Odds 1X2: Casa 1,87, Empate 3,70, Fora 4,10 |
+| 2026-12-19 | Middlesbrough × Portsmouth | 0-0 | 0 | Match Odds 1X2: Casa 1,43, Empate 4,70, Fora 7,00 |
+| 2026-12-19 | Derby County × Lincoln City | 0-0 | 0 | Match Odds 1X2: Casa 2,45, Empate 3,35, Fora 2,90 |
+| 2026-12-19 | Burnley × Stoke City | 0-0 | 0 | Match Odds 1X2: Casa 2,55, Empate 3,50, Fora 2,70 |
+| 2026-12-19 | Bristol City × Cardiff City | 0-1 | 0 | Chutes no alvo: 2.0×4.0; Match Odds 1X2: Casa 2,70, Empate 3,80, Fora 2,40 |
+| 2026-12-19 | Birmingham City × West Ham United | 0-1 | 0 | Chutes no alvo: 0.0×2.0; Match Odds 1X2: Casa 2,75, Empate 3,50, Fora 2,50 |
 | 2026-12-19 | Wycombe Wanderers × Doncaster Rovers | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2026-12-19 | Wigan Athletic × Peterborough United | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2026-12-19 | Stockport County × Milton Keynes Dons | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-19 | Sheffield Wednesday × Luton Town | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-19 | Sheffield Wednesday × Luton Town | 0-1 | 0 | Chutes no alvo: 0.0×3.0; Match Odds 1X2: Casa 3,10, Empate 3,70, Fora 2,15 |
 | 2026-12-19 | Reading × Leicester City | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2026-12-19 | Plymouth Argyle × Mansfield Town | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2026-12-19 | Leyton Orient × Notts County | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2026-12-19 | Bromley × Bradford City | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2026-12-19 | Blackpool × Burton Albion | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-19 | Barnsley × Huddersfield Town | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-19 | Barnsley × Huddersfield Town | 2-1 | 0 | Chutes no alvo: 4.0×1.0; Match Odds 1X2: Casa 4,00, Empate 4,10, Fora 1,77 |
 | 2026-12-19 | AFC Wimbledon × Oxford United | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2026-12-19 | York City × Crawley Town | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2026-12-19 | Walsall × Shrewsbury Town | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2026-12-19 | Swindon Town × Tranmere Rovers | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2026-12-19 | Rochdale × Bristol Rovers | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2026-12-19 | Port Vale × Rotherham United | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-19 | Northampton Town × Exeter City | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-19 | Northampton Town × Exeter City | 1-2 | 0 | Chutes no alvo: 1.0×2.0; Match Odds 1X2: Casa 2,25, Empate 3,20, Fora 3,35 |
 | 2026-12-19 | Newport County × Oldham Athletic | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2026-12-19 | Grimsby Town × Barnet | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2026-12-19 | Gillingham × Cheltenham Town | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2026-12-19 | Accrington Stanley × Chesterfield | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-19 | Valencia × Espanyol | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-19 | Sevilla × Racing Santander | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-19 | Osasuna × Villarreal | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-19 | Barcelona × Real Sociedad | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-19 | Valencia × Espanyol | 0-0 | 0 | Match Odds 1X2: Casa 2,15, Empate 3,35, Fora 3,50 |
+| 2026-12-19 | Sevilla × Racing Santander | 0-0 | 0 | Chutes no alvo: 0.0×0.0; Match Odds 1X2: Casa 1,51, Empate 4,90, Fora 5,50 |
+| 2026-12-19 | Osasuna × Villarreal | 0-0 | 0 | Match Odds 1X2: Casa 3,20, Empate 3,65, Fora 2,20 |
+| 2026-12-19 | Barcelona × Real Sociedad | 0-0 | 0 | Match Odds 1X2: Casa 1,15, Empate 9,50, Fora 14,00 |
 | 2026-12-19 | Real Sociedad II × Córdoba | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-19 | CD Sabadell × Las Palmas | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-19 | CD Sabadell × Las Palmas | 0-0 | 0 | Chutes no alvo: 1.0×0.0; Match Odds 1X2: Casa 1,87, Empate 3,45, Fora 4,30 |
 | 2026-12-19 | Ceuta × Eibar | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2026-12-19 | Burgos × Girona | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2026-12-19 | Almería × Real Valladolid | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-19 | SV Elversberg × Hamburg SV | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-19 | Mainz × FC Cologne | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-19 | FC Augsburg × SC Paderborn 07 | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-19 | Bayer Leverkusen × Eintracht Frankfurt | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-19 | RB Leipzig × Borussia Dortmund | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-19 | Karlsruher SC × Dynamo Dresden | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-19 | SV Elversberg × Hamburg SV | 0-0 | 0 | Match Odds 1X2: Casa 1,69, Empate 4,00, Fora 4,10 |
+| 2026-12-19 | Mainz × FC Cologne | 0-0 | 0 | Match Odds 1X2: Casa 2,00, Empate 3,70, Fora 3,20 |
+| 2026-12-19 | FC Augsburg × SC Paderborn 07 | 0-0 | 0 | Match Odds 1X2: Casa 1,53, Empate 4,60, Fora 4,80 |
+| 2026-12-19 | Bayer Leverkusen × Eintracht Frankfurt | 0-0 | 0 | Match Odds 1X2: Casa 1,42, Empate 5,25, Fora 5,50 |
+| 2026-12-19 | RB Leipzig × Borussia Dortmund | 0-0 | 0 | Match Odds 1X2: Casa 1,69, Empate 4,30, Fora 3,85 |
+| 2026-12-19 | Karlsruher SC × Dynamo Dresden | 1-3 | 0 | Chutes no alvo: 1.0×4.0 |
 | 2026-12-19 | VfL Bochum × 1. FC Magdeburg | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-19 | St. Pauli × Hertha Berlin | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-19 | VfL Wolfsburg × Arminia Bielefeld | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-19 | St. Pauli × Hertha Berlin | 0-2 | 0 | Chutes no alvo: 1.0×5.0 |
+| 2026-12-19 | VfL Wolfsburg × Arminia Bielefeld | 1-1 | 0 | Chutes no alvo: 5.0×2.0 |
 | 2026-12-19 | Kifisia × Atromitos | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2026-12-19 | Volos NFC × Levadiakos | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2026-12-19 | Asteras Tripoli × PAOK | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-19 | AS Roma × Juventus | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-19 | Sassuolo × Parma | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-19 | AC Milan × Como | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-19 | AS Roma × Juventus | 0-0 | 0 | Match Odds 1X2: Casa 1,95, Empate 3,45, Fora 3,55 |
+| 2026-12-19 | Sassuolo × Parma | 0-0 | 0 | Match Odds 1X2: Casa 1,80, Empate 3,55, Fora 4,00 |
+| 2026-12-19 | AC Milan × Como | 0-0 | 0 | Match Odds 1X2: Casa 2,55, Empate 3,35, Fora 2,55 |
 | 2026-12-19 | Padova × Cesena | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2026-12-19 | Vicenza × Sudtirol | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2026-12-19 | Juve Stabia × Mantova | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
@@ -82,14 +82,14 @@ Fontes da última execução: **ESPN**. Jogos ao vivo encontrados: **4**.
 | 2026-12-19 | Carrarese × US Avellino | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2026-12-19 | Benevento × Pisa | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2026-12-19 | Ascoli × Modena | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-19 | Avispa Fukuoka × Shimizu S-Pulse | 0-0 | 0 | Chutes no alvo: 0.0×2.0 |
-| 2026-12-19 | Vissel Kobe × Yokohama F. Marinos | 0-1 | 0 | Chutes no alvo: 0.0×1.0 |
-| 2026-12-19 | Gamba Osaka × Machida Zelvia | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-19 | V-Varen Nagasaki × Urawa Red Diamonds | 0-0 | 0 | Chutes no alvo: 3.0×1.0 |
-| 2026-12-19 | Nagoya Grampus × Sanfrecce Hiroshima | 0-4 | 0 | Chutes no alvo: 0.0×6.0 |
-| 2026-12-19 | Kawasaki Frontale × Kashiwa Reysol | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-19 | Avispa Fukuoka × Shimizu S-Pulse | 1-1 | 0 | Chutes no alvo: 2.0×4.0 |
+| 2026-12-19 | Vissel Kobe × Yokohama F. Marinos | 2-1 | 0 | Chutes no alvo: 2.0×4.0 |
+| 2026-12-19 | Gamba Osaka × Machida Zelvia | 1-0 | 0 | Chutes no alvo: 2.0×4.0; Match Odds 1X2: Casa 3,40, Empate 3,25, Fora 2,20 |
+| 2026-12-19 | V-Varen Nagasaki × Urawa Red Diamonds | 1-1 | 0 | Chutes no alvo: 11.0×3.0 |
+| 2026-12-19 | Nagoya Grampus × Sanfrecce Hiroshima | 0-4 | 0 | Chutes no alvo: 2.0×6.0 |
+| 2026-12-19 | Kawasaki Frontale × Kashiwa Reysol | 4-0 | 0 | Chutes no alvo: 10.0×1.0; Match Odds 1X2: Casa 2,80, Empate 3,65, Fora 2,35 |
 | 2026-12-19 | Mito Hollyhock × FC Tokyo | 0-0 | 0 | Chutes no alvo: 0.0×1.0 |
-| 2026-12-19 | Kashima Antlers × Tokyo Verdy 1969 | 0-0 | 0 | Chutes no alvo: 2.0×0.0 |
+| 2026-12-19 | Kashima Antlers × Tokyo Verdy 1969 | 2-1 | 0 | Chutes no alvo: 9.0×2.0 |
 | 2026-12-19 | Fortuna Sittard × Sparta Rotterdam | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2026-12-19 | FC Utrecht × Heerenveen | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2026-12-19 | Excelsior × AZ Alkmaar | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
@@ -102,8 +102,8 @@ Fontes da última execução: **ESPN**. Jogos ao vivo encontrados: **4**.
 | 2026-12-19 | Hibernian × St Johnstone | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2026-12-19 | Dundee United × Kilmarnock | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2026-12-19 | Galatasaray × Alanyaspor | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-19 | Konyaspor × Eyupspor | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-19 | Istanbul Basaksehir × Erzurum BB | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-19 | Konyaspor × Eyupspor | 1-0 | 0 | Chutes no alvo: 3.0×2.0 |
+| 2026-12-19 | Istanbul Basaksehir × Erzurum BB | 0-1 | 0 | Chutes no alvo: 0.0×1.0; Match Odds 1X2: Casa 1,57, Empate 4,40, Fora 5,25 |
 | 2026-12-18 | Antwerp × OH Leuven | 1-0 | 0 | Chutes no alvo: 2.0×3.0; Match Odds 1X2: Casa 2,50, Empate 3,60, Fora 2,60 |
 | 2026-12-18 | West Bromwich Albion × Sheffield United | 2-0 | 0 | Chutes no alvo: 7.0×0.0; Match Odds 1X2: Casa 2,15, Empate 3,40, Fora 3,55 |
 | 2026-12-18 | Cambridge United × Stevenage | 1-0 | 0 | Chutes no alvo: 2.0×1.0; Match Odds 1X2: Casa 2,10, Empate 3,35, Fora 3,50 |
@@ -168,8 +168,8 @@ Ainda sem snapshot de operacoes importadas. Nenhum resultado inferido.
 
 ## Análise descritiva de alertas — janela de 10 minutos
 
-**Observações:** 12051 | **Jogos distintos:** 3803 | **Resultados verificáveis:** 6625 | **Com gol:** 2601 | **Sem gol:** 4024 | **Taxa observada:** 39.3%.
-**Evolução da amostra:** 61 datas com coletas | 103 pendentes | 2282 indeterminados | 3041 incompletos.
+**Observações:** 12055 | **Jogos distintos:** 3807 | **Resultados verificáveis:** 6626 | **Com gol:** 2601 | **Sem gol:** 4025 | **Taxa observada:** 39.3%.
+**Evolução da amostra:** 61 datas com coletas | 106 pendentes | 2282 indeterminados | 3041 incompletos.
 Taxa descritiva de observações; sinais dentro da mesma partida podem ser correlacionados. Sem odds de entrada e resultados individuais, não calcular lucro real em unidades.
 
 ### Tipo de sinal
@@ -178,8 +178,8 @@ Taxa descritiva de observações; sinais dentro da mesma partida podem ser corre
 |---|---:|---:|---:|---:|---:|
 | 🥶 jogo_frio | 2283 | 1524 | 613 | 911 | 40.2% |
 | ⚡ pressao_ofensiva_18 | 1862 | 1242 | 470 | 772 | 37.8% |
-| 🎯 chutes_no_alvo_5 | 2103 | 975 | 370 | 605 | 37.9% |
-| 🟥 expulsao_confirmada | 1776 | 792 | 272 | 520 | 34.3% |
+| 🎯 chutes_no_alvo_5 | 2106 | 976 | 370 | 606 | 37.9% |
+| 🟥 expulsao_confirmada | 1777 | 792 | 272 | 520 | 34.3% |
 | 🚩 escanteios_6 | 1512 | 683 | 288 | 395 | 42.2% |
 | 💣 grandes_chances_3 | 1238 | 639 | 278 | 361 | 43.5% |
 | 🔥 pressao_forte_10min | 639 | 410 | 163 | 247 | 39.8% |
@@ -253,8 +253,8 @@ Taxa descritiva de observações; sinais dentro da mesma partida podem ser corre
 |---|---:|---:|---:|---:|---:|
 | 1–15′ | 304 | 219 | 75 | 144 | 34.2% |
 | 16–30′ | 761 | 565 | 191 | 374 | 33.8% |
-| 31–45′ | 2533 | 1910 | 812 | 1098 | 42.5% |
-| 46–60′ | 1585 | 1096 | 440 | 656 | 40.1% |
+| 31–45′ | 2535 | 1910 | 812 | 1098 | 42.5% |
+| 46–60′ | 1587 | 1097 | 440 | 657 | 40.1% |
 | 61–75′ | 2519 | 1783 | 683 | 1100 | 38.3% |
 | 76–90′ | 3172 | 1041 | 396 | 645 | 38.0% |
 | 91+′ | 1177 | 11 | 4 | 7 | 36.4% |
@@ -262,13 +262,17 @@ Taxa descritiva de observações; sinais dentro da mesma partida podem ser corre
 
 ## Alertas automáticos do NEXUS Original 5.29 — execução na nuvem
 
-**Registros:** 12051 | **Jogos monitorados:** 158 | **Ao vivo:** 6 | **Termômetros recentes:** 0.
+**Registros:** 12055 | **Jogos monitorados:** 158 | **Ao vivo:** 15 | **Termômetros recentes:** 0.
 
 Regra proveniente do motor 5.29; scouts acumulados são fotografias, não o minuto real de um lance. Nenhuma odd ao vivo ou EV+ é deduzida de pressão. Registro com PC desligado: GitHub Actions.
 
 | Momento UTC | Partida | Equipe | Regra / origem | Gol 5min | Gol 10min | Gol 15min | EV+ |
 |---|---|---|---|---|---|---|---|
-| 2026-12-19T06:18:35.771648+00:00 | Nagoya Grampus × Sanfrecce Hiroshima | Sanfrecce Hiroshima (53') | 🎯 chutes_no_alvo_5 · scout acumulado | pendente | pendente | pendente | indisponível |
+| 2026-12-19T13:14:01.535068+00:00 | Brentford × Newcastle United | Brentford (44') | 🟥 expulsao_confirmada · evento confirmado | pendente | pendente | pendente | indisponível |
+| 2026-12-19T13:14:01.535068+00:00 | Watford × Bolton Wanderers | Watford (44') | 🎯 chutes_no_alvo_5 · scout acumulado | pendente | pendente | pendente | indisponível |
+| 2026-12-19T13:14:01.535068+00:00 | St. Pauli × Hertha Berlin | Hertha Berlin (55') | 🎯 chutes_no_alvo_5 · scout acumulado | pendente | pendente | pendente | indisponível |
+| 2026-12-19T13:14:01.535068+00:00 | VfL Wolfsburg × Arminia Bielefeld | VfL Wolfsburg (52') | 🎯 chutes_no_alvo_5 · scout acumulado | pendente | pendente | pendente | indisponível |
+| 2026-12-19T06:18:35.771648+00:00 | Nagoya Grampus × Sanfrecce Hiroshima | Sanfrecce Hiroshima (53') | 🎯 chutes_no_alvo_5 · scout acumulado | sem_gol_confirmado | sem_gol_confirmado | sem_gol_confirmado | indisponível |
 | 2026-12-18T18:06:09.457642+00:00 | Amed SFK × Goztepe | Amed SFK (47') | 🎯 chutes_no_alvo_5 · scout acumulado | sem_gol_confirmado | sem_gol_confirmado | sem_gol_confirmado | indisponível |
 | 2026-12-14T05:04:05.634185+00:00 | Guadalajara × Cruz Azul | Guadalajara (120') | 🎯 chutes_no_alvo_5 · scout acumulado | janela_incompleta | janela_incompleta | janela_incompleta | indisponível |
 | 2026-12-13T13:26:22.739328+00:00 | VfL Osnabruck × St. Pauli | St. Pauli (45') | 🟥 expulsao_confirmada · evento confirmado | sem_gol_confirmado | sem_gol_confirmado | sem_gol_confirmado | indisponível |
@@ -364,15 +368,11 @@ Regra proveniente do motor 5.29; scouts acumulados são fotografias, não o minu
 | 2026-11-29T20:22:47.141644+00:00 | Arezzo × Pisa | Pisa (91') | 💣 grandes_chances_3 · scout acumulado | janela_incompleta | janela_incompleta | janela_incompleta | indisponível |
 | 2026-11-29T19:05:16.070639+00:00 | Viking × Vålerenga | Viking (50') | 🎯 chutes_no_alvo_5 · scout acumulado | indeterminado | indeterminado | indeterminado | indisponível |
 | 2026-11-29T19:05:16.070639+00:00 | Standard Liège × Club Brugge | Club Brugge (57') | 🥶 jogo_frio · pressão observada | indeterminado | indeterminado | indeterminado | indisponível |
-| 2026-11-29T19:05:16.070639+00:00 | Cádiz × Córdoba | Córdoba (74') | 🚩 escanteios_6 · scout acumulado | sem_gol_confirmado | sem_gol_confirmado | sem_gol_confirmado | indisponível |
-| 2026-11-29T18:59:35.113615+00:00 | Sporting Hasselt × FC Liège | Sporting Hasselt (44') | 🎯 chutes_no_alvo_5 · scout acumulado | sem_gol_confirmado | gol_confirmado | gol_confirmado | indisponível |
-| 2026-11-29T18:59:35.113615+00:00 | Viking × Vålerenga | Vålerenga (44') | 🥶 jogo_frio · pressão observada | sem_gol_confirmado | indeterminado | indeterminado | indisponível |
-| 2026-11-29T18:59:35.113615+00:00 | Standard Liège × Club Brugge | Equipe não definida (51') | 🥶 jogo_frio · pressão observada | sem_gol_confirmado | indeterminado | indeterminado | indisponível |
 
 ## Odds verificadas e EV+ experimental
 
-Jogos com odds registradas nos ultimos dias: **57**.
-Novas cotacoes capturadas na ultima execucao: **36**.
+Jogos com odds registradas nos ultimos dias: **84**.
+Novas cotacoes capturadas na ultima execucao: **0**.
 Sinais pendentes: **0**. Sinais liquidados: **0**. Acertos entre liquidados: **0**.
 Um EV+ estimado nao garante lucro; sem odds e probabilidade validas nenhum sinal e fabricado.
 
