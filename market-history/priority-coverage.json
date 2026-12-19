@@ -1,19 +1,19 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-19T19:27:13.357427+00:00",
+  "checked_at": "2026-12-19T22:29:48.567143+00:00",
   "horizon_hours": 48,
-  "important_games": 20,
-  "verified_bookmaker_games": 5,
+  "important_games": 19,
+  "verified_bookmaker_games": 1,
   "indicative_only_games": 0,
-  "missing_bookmaker_price_games": 15,
+  "missing_bookmaker_price_games": 18,
   "games_with_corners_stats": 0,
   "games_with_yellow_cards_stats": 0,
   "games_with_shots_on_target_stats": 0,
   "tipsaudit": {
     "status": "checked",
-    "matched": 2,
+    "matched": 3,
     "indicative": 0,
-    "new_priority": 13
+    "new_priority": 11
   },
   "pinnacle_guest": {
     "status": "checked",
@@ -144,32 +144,6 @@
   },
   "priority_fixtures": [
     {
-      "home": "Barcelona",
-      "away": "Real Sociedad",
-      "league": "La Liga",
-      "league_code": "esp.1",
-      "kickoff_unix": 1797710400.0,
-      "phase": "scheduled",
-      "data_sources": [
-        "ESPN"
-      ],
-      "verified_quotes": 15,
-      "observed_corner_counts": false,
-      "observed_card_counts": false,
-      "observed_shots_on_counts": false,
-      "boxscore_stats_source": "",
-      "indicative_bookmaker_quotes": [],
-      "fair_odds_modelled": {
-        "home": 1.16,
-        "draw": 11.72,
-        "away": 18.5
-      },
-      "tipsaudit_source_url": "https://tipsaudit.com/match/25411/barcelona-vs-real-sociedad-2026-12-19",
-      "tipsaudit_id": "25411",
-      "source_confirmed": "NEXUS or ESPN",
-      "coverage": "verified_price"
-    },
-    {
       "home": "Rayo Vallecano",
       "away": "Malaga",
       "kickoff_unix": 1797771600.0,
@@ -179,9 +153,9 @@
       "verified_quotes": 0,
       "indicative_bookmaker_quotes": [],
       "fair_odds_modelled": {
-        "home": 1.62,
-        "draw": 4.71,
-        "away": 5.9
+        "home": 1.59,
+        "draw": 4.79,
+        "away": 6.2
       },
       "tipsaudit_source_url": "https://tipsaudit.com/match/25754/rayo-vallecano-vs-malaga-2026-12-20",
       "tipsaudit_id": "25754",
@@ -201,9 +175,9 @@
       "verified_quotes": 133,
       "indicative_bookmaker_quotes": [],
       "fair_odds_modelled": {
-        "home": 3.87,
-        "draw": 3.57,
-        "away": 2.17
+        "home": 3.82,
+        "draw": 3.56,
+        "away": 2.19
       },
       "tipsaudit_source_url": "https://tipsaudit.com/match/25770/celta-vigo-vs-atletico-madrid-2026-12-20",
       "tipsaudit_id": "25770",
@@ -269,9 +243,9 @@
       "verified_quotes": 0,
       "indicative_bookmaker_quotes": [],
       "fair_odds_modelled": {
-        "home": 14.26,
-        "draw": 8.26,
-        "away": 1.24
+        "home": 15.05,
+        "draw": 8.51,
+        "away": 1.23
       },
       "tipsaudit_source_url": "https://tipsaudit.com/match/25805/deportivo-la-coruna-vs-real-madrid-2026-12-20",
       "tipsaudit_id": "25805",
@@ -282,26 +256,26 @@
       "coverage": "no_bookmaker_price"
     },
     {
-      "home": "AS Roma",
-      "away": "Juventus",
-      "league": "Serie A Itália",
-      "league_code": "ita.1",
-      "kickoff_unix": 1797709500.0,
-      "phase": "scheduled",
-      "data_sources": [
-        "ESPN"
-      ],
-      "verified_quotes": 16,
-      "observed_corner_counts": false,
-      "observed_card_counts": false,
-      "observed_shots_on_counts": false,
-      "boxscore_stats_source": "",
+      "home": "Athletic Club",
+      "away": "Real Betis",
+      "kickoff_unix": 1797883200.0,
+      "league": "La Liga",
+      "league_code": "esp.1",
+      "phase": "unknown",
+      "verified_quotes": 0,
       "indicative_bookmaker_quotes": [],
-      "fair_odds_modelled": null,
-      "tipsaudit_source_url": null,
-      "tipsaudit_id": null,
-      "source_confirmed": "NEXUS or ESPN",
-      "coverage": "verified_price"
+      "fair_odds_modelled": {
+        "home": 2.0,
+        "draw": 4.09,
+        "away": 3.91
+      },
+      "tipsaudit_source_url": "https://tipsaudit.com/match/26033/athletic-club-vs-real-betis-2026-12-21",
+      "tipsaudit_id": "26033",
+      "source_confirmed": "TipsAudit schedule only",
+      "data_sources": [
+        "TipsAudit"
+      ],
+      "coverage": "no_bookmaker_price"
     },
     {
       "home": "SC Freiburg",
@@ -335,8 +309,8 @@
       "verified_quotes": 0,
       "indicative_bookmaker_quotes": [],
       "fair_odds_modelled": {
-        "home": 4.02,
-        "draw": 4.71,
+        "home": 4.05,
+        "draw": 4.67,
         "away": 1.86
       },
       "tipsaudit_source_url": "https://tipsaudit.com/match/25789/union-berlin-vs-1899-hoffenheim-2026-12-20",
@@ -357,9 +331,9 @@
       "verified_quotes": 0,
       "indicative_bookmaker_quotes": [],
       "fair_odds_modelled": {
-        "home": 2.3,
-        "draw": 3.99,
-        "away": 3.18
+        "home": 2.29,
+        "draw": 3.98,
+        "away": 3.19
       },
       "tipsaudit_source_url": "https://tipsaudit.com/match/25802/fc-schalke-04-vs-borussia-monchengladbach-2026-12-20",
       "tipsaudit_id": "25802",
@@ -368,28 +342,6 @@
         "TipsAudit"
       ],
       "coverage": "no_bookmaker_price"
-    },
-    {
-      "home": "Arouca",
-      "away": "Casa Pia",
-      "league": "por.1",
-      "league_code": "por.1",
-      "kickoff_unix": 1797712200.0,
-      "phase": "scheduled",
-      "data_sources": [
-        "ESPN"
-      ],
-      "verified_quotes": 3,
-      "observed_corner_counts": false,
-      "observed_card_counts": false,
-      "observed_shots_on_counts": false,
-      "boxscore_stats_source": "",
-      "indicative_bookmaker_quotes": [],
-      "fair_odds_modelled": null,
-      "tipsaudit_source_url": null,
-      "tipsaudit_id": null,
-      "source_confirmed": "NEXUS or ESPN",
-      "coverage": "verified_price"
     },
     {
       "home": "C.D. Nacional",
@@ -458,39 +410,20 @@
       "coverage": "no_bookmaker_price"
     },
     {
-      "home": "FC Utrecht",
-      "away": "Heerenveen",
-      "league": "ned.1",
+      "home": "NEC Nijmegen",
+      "away": "ADO Den Haag",
+      "league": "Eredivisie",
       "league_code": "ned.1",
-      "kickoff_unix": 1797710400.0,
+      "kickoff_unix": 1797765300.0,
       "phase": "scheduled",
       "data_sources": [
         "ESPN"
       ],
-      "verified_quotes": 6,
+      "verified_quotes": 0,
       "observed_corner_counts": false,
       "observed_card_counts": false,
       "observed_shots_on_counts": false,
       "boxscore_stats_source": "",
-      "indicative_bookmaker_quotes": [],
-      "fair_odds_modelled": {
-        "home": 2.92,
-        "draw": 3.83,
-        "away": 2.52
-      },
-      "tipsaudit_source_url": "https://tipsaudit.com/match/25412/utrecht-vs-heerenveen-2026-12-19",
-      "tipsaudit_id": "25412",
-      "source_confirmed": "NEXUS or ESPN",
-      "coverage": "verified_price"
-    },
-    {
-      "home": "NEC Nijmegen",
-      "away": "ADO Den Haag",
-      "kickoff_unix": 1797765300.0,
-      "league": "Eredivisie",
-      "league_code": "ned.1",
-      "phase": "unknown",
-      "verified_quotes": 0,
       "indicative_bookmaker_quotes": [],
       "fair_odds_modelled": {
         "home": 1.5,
@@ -499,32 +432,7 @@
       },
       "tipsaudit_source_url": "https://tipsaudit.com/match/25743/nec-nijmegen-vs-ado-den-haag-2026-12-20",
       "tipsaudit_id": "25743",
-      "source_confirmed": "TipsAudit schedule only",
-      "data_sources": [
-        "TipsAudit"
-      ],
-      "coverage": "no_bookmaker_price"
-    },
-    {
-      "home": "Cambuur",
-      "away": "Groningen",
-      "kickoff_unix": 1797773400.0,
-      "league": "Eredivisie",
-      "league_code": "ned.1",
-      "phase": "unknown",
-      "verified_quotes": 0,
-      "indicative_bookmaker_quotes": [],
-      "fair_odds_modelled": {
-        "home": 2.74,
-        "draw": 4.04,
-        "away": 2.58
-      },
-      "tipsaudit_source_url": "https://tipsaudit.com/match/25756/cambuur-vs-groningen-2026-12-20",
-      "tipsaudit_id": "25756",
-      "source_confirmed": "TipsAudit schedule only",
-      "data_sources": [
-        "TipsAudit"
-      ],
+      "source_confirmed": "NEXUS or ESPN",
       "coverage": "no_bookmaker_price"
     },
     {
@@ -537,9 +445,9 @@
       "verified_quotes": 0,
       "indicative_bookmaker_quotes": [],
       "fair_odds_modelled": {
-        "home": 2.16,
-        "draw": 4.33,
-        "away": 3.27
+        "home": 2.09,
+        "draw": 4.37,
+        "away": 3.4
       },
       "tipsaudit_source_url": "https://tipsaudit.com/match/25757/feyenoord-vs-twente-2026-12-20",
       "tipsaudit_id": "25757",
@@ -547,6 +455,54 @@
       "data_sources": [
         "TipsAudit"
       ],
+      "coverage": "no_bookmaker_price"
+    },
+    {
+      "home": "Feyenoord Rotterdam",
+      "away": "FC Twente",
+      "league": "Eredivisie",
+      "league_code": "ned.1",
+      "kickoff_unix": 1797773400.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "ESPN"
+      ],
+      "verified_quotes": 0,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
+      "indicative_bookmaker_quotes": [],
+      "fair_odds_modelled": null,
+      "tipsaudit_source_url": null,
+      "tipsaudit_id": null,
+      "source_confirmed": "NEXUS or ESPN",
+      "coverage": "no_bookmaker_price"
+    },
+    {
+      "home": "SC Cambuur",
+      "away": "FC Groningen",
+      "league": "Eredivisie",
+      "league_code": "ned.1",
+      "kickoff_unix": 1797773400.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "ESPN"
+      ],
+      "verified_quotes": 0,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
+      "indicative_bookmaker_quotes": [],
+      "fair_odds_modelled": {
+        "home": 2.74,
+        "draw": 4.04,
+        "away": 2.58
+      },
+      "tipsaudit_source_url": "https://tipsaudit.com/match/25756/cambuur-vs-groningen-2026-12-20",
+      "tipsaudit_id": "25756",
+      "source_confirmed": "NEXUS or ESPN",
       "coverage": "no_bookmaker_price"
     },
     {
@@ -559,9 +515,9 @@
       "verified_quotes": 0,
       "indicative_bookmaker_quotes": [],
       "fair_odds_modelled": {
-        "home": 5.28,
-        "draw": 4.94,
-        "away": 1.64
+        "home": 5.4,
+        "draw": 4.95,
+        "away": 1.63
       },
       "tipsaudit_source_url": "https://tipsaudit.com/match/25776/go-ahead-eagles-vs-ajax-2026-12-20",
       "tipsaudit_id": "25776",
@@ -572,25 +528,51 @@
       "coverage": "no_bookmaker_price"
     },
     {
-      "home": "PSV Eindhoven",
-      "away": "PEC Zwolle",
-      "kickoff_unix": 1797793200.0,
+      "home": "Go Ahead Eagles",
+      "away": "Ajax Amsterdam",
       "league": "Eredivisie",
       "league_code": "ned.1",
-      "phase": "unknown",
+      "kickoff_unix": 1797781500.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "ESPN"
+      ],
       "verified_quotes": 0,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
+      "indicative_bookmaker_quotes": [],
+      "fair_odds_modelled": null,
+      "tipsaudit_source_url": null,
+      "tipsaudit_id": null,
+      "source_confirmed": "NEXUS or ESPN",
+      "coverage": "no_bookmaker_price"
+    },
+    {
+      "home": "PSV Eindhoven",
+      "away": "PEC Zwolle",
+      "league": "Eredivisie",
+      "league_code": "ned.1",
+      "kickoff_unix": 1797793200.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "ESPN"
+      ],
+      "verified_quotes": 0,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
       "indicative_bookmaker_quotes": [],
       "fair_odds_modelled": {
         "home": 1.12,
-        "draw": 14.64,
-        "away": 23.42
+        "draw": 14.88,
+        "away": 24.77
       },
       "tipsaudit_source_url": "https://tipsaudit.com/match/25803/psv-eindhoven-vs-pec-zwolle-2026-12-20",
       "tipsaudit_id": "25803",
-      "source_confirmed": "TipsAudit schedule only",
-      "data_sources": [
-        "TipsAudit"
-      ],
+      "source_confirmed": "NEXUS or ESPN",
       "coverage": "no_bookmaker_price"
     }
   ],
@@ -664,6 +646,23 @@
       "coverage": "no_bookmaker_price"
     },
     {
+      "home": "Athletic Club",
+      "away": "Real Betis",
+      "kickoff_unix": 1797883200.0,
+      "league": "La Liga",
+      "league_code": "esp.1",
+      "phase": "unknown",
+      "verified_quotes": 0,
+      "indicative_bookmaker_quotes": [],
+      "tipsaudit_source_url": "https://tipsaudit.com/match/26033/athletic-club-vs-real-betis-2026-12-21",
+      "tipsaudit_id": "26033",
+      "source_confirmed": "TipsAudit schedule only",
+      "data_sources": [
+        "TipsAudit"
+      ],
+      "coverage": "no_bookmaker_price"
+    },
+    {
       "home": "SC Freiburg",
       "away": "VfB Stuttgart",
       "kickoff_unix": 1797777000.0,
@@ -780,35 +779,22 @@
     {
       "home": "NEC Nijmegen",
       "away": "ADO Den Haag",
-      "kickoff_unix": 1797765300.0,
       "league": "Eredivisie",
       "league_code": "ned.1",
-      "phase": "unknown",
+      "kickoff_unix": 1797765300.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "ESPN"
+      ],
       "verified_quotes": 0,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
       "indicative_bookmaker_quotes": [],
       "tipsaudit_source_url": "https://tipsaudit.com/match/25743/nec-nijmegen-vs-ado-den-haag-2026-12-20",
       "tipsaudit_id": "25743",
-      "source_confirmed": "TipsAudit schedule only",
-      "data_sources": [
-        "TipsAudit"
-      ],
-      "coverage": "no_bookmaker_price"
-    },
-    {
-      "home": "Cambuur",
-      "away": "Groningen",
-      "kickoff_unix": 1797773400.0,
-      "league": "Eredivisie",
-      "league_code": "ned.1",
-      "phase": "unknown",
-      "verified_quotes": 0,
-      "indicative_bookmaker_quotes": [],
-      "tipsaudit_source_url": "https://tipsaudit.com/match/25756/cambuur-vs-groningen-2026-12-20",
-      "tipsaudit_id": "25756",
-      "source_confirmed": "TipsAudit schedule only",
-      "data_sources": [
-        "TipsAudit"
-      ],
+      "source_confirmed": "NEXUS or ESPN",
       "coverage": "no_bookmaker_price"
     },
     {
@@ -829,6 +815,48 @@
       "coverage": "no_bookmaker_price"
     },
     {
+      "home": "Feyenoord Rotterdam",
+      "away": "FC Twente",
+      "league": "Eredivisie",
+      "league_code": "ned.1",
+      "kickoff_unix": 1797773400.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "ESPN"
+      ],
+      "verified_quotes": 0,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
+      "indicative_bookmaker_quotes": [],
+      "tipsaudit_source_url": null,
+      "tipsaudit_id": null,
+      "source_confirmed": "NEXUS or ESPN",
+      "coverage": "no_bookmaker_price"
+    },
+    {
+      "home": "SC Cambuur",
+      "away": "FC Groningen",
+      "league": "Eredivisie",
+      "league_code": "ned.1",
+      "kickoff_unix": 1797773400.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "ESPN"
+      ],
+      "verified_quotes": 0,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
+      "indicative_bookmaker_quotes": [],
+      "tipsaudit_source_url": "https://tipsaudit.com/match/25756/cambuur-vs-groningen-2026-12-20",
+      "tipsaudit_id": "25756",
+      "source_confirmed": "NEXUS or ESPN",
+      "coverage": "no_bookmaker_price"
+    },
+    {
       "home": "GO Ahead Eagles",
       "away": "Ajax",
       "kickoff_unix": 1797781500.0,
@@ -846,20 +874,45 @@
       "coverage": "no_bookmaker_price"
     },
     {
-      "home": "PSV Eindhoven",
-      "away": "PEC Zwolle",
-      "kickoff_unix": 1797793200.0,
+      "home": "Go Ahead Eagles",
+      "away": "Ajax Amsterdam",
       "league": "Eredivisie",
       "league_code": "ned.1",
-      "phase": "unknown",
+      "kickoff_unix": 1797781500.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "ESPN"
+      ],
       "verified_quotes": 0,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
+      "indicative_bookmaker_quotes": [],
+      "tipsaudit_source_url": null,
+      "tipsaudit_id": null,
+      "source_confirmed": "NEXUS or ESPN",
+      "coverage": "no_bookmaker_price"
+    },
+    {
+      "home": "PSV Eindhoven",
+      "away": "PEC Zwolle",
+      "league": "Eredivisie",
+      "league_code": "ned.1",
+      "kickoff_unix": 1797793200.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "ESPN"
+      ],
+      "verified_quotes": 0,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
       "indicative_bookmaker_quotes": [],
       "tipsaudit_source_url": "https://tipsaudit.com/match/25803/psv-eindhoven-vs-pec-zwolle-2026-12-20",
       "tipsaudit_id": "25803",
-      "source_confirmed": "TipsAudit schedule only",
-      "data_sources": [
-        "TipsAudit"
-      ],
+      "source_confirmed": "NEXUS or ESPN",
       "coverage": "no_bookmaker_price"
     }
   ],
