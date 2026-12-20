@@ -1,33 +1,15 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-20T17:54:52.507249+00:00",
+  "checked_at": "2026-12-20T21:33:09.907699+00:00",
   "boards_requested": 10,
   "boards_ok": 10,
-  "priority_fixtures_seen": 25,
-  "created_games": 2,
-  "new_quotes": 9,
-  "summary_checks": 3,
-  "summary_with_prices": 3,
+  "priority_fixtures_seen": 4,
+  "created_games": 0,
+  "new_quotes": 0,
+  "summary_checks": 0,
+  "summary_with_prices": 0,
   "errors": [],
   "missing_quote_fixtures": [
-    {
-      "fixture": "C.D. Nacional x Moreirense",
-      "league": "por.1",
-      "kickoff": 1797780600,
-      "reason": "no_verified_public_1x2"
-    },
-    {
-      "fixture": "Go Ahead Eagles x Ajax Amsterdam",
-      "league": "ned.1",
-      "kickoff": 1797781500,
-      "reason": "no_verified_public_1x2"
-    },
-    {
-      "fixture": "PSV Eindhoven x PEC Zwolle",
-      "league": "ned.1",
-      "kickoff": 1797793200,
-      "reason": "no_verified_public_1x2"
-    },
     {
       "fixture": "Rio Ave x Benfica",
       "league": "por.1",
