@@ -1,21 +1,15 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-20T13:16:37.266697+00:00",
+  "checked_at": "2026-12-20T17:54:52.507249+00:00",
   "boards_requested": 10,
   "boards_ok": 10,
   "priority_fixtures_seen": 25,
-  "created_games": 0,
+  "created_games": 2,
   "new_quotes": 9,
   "summary_checks": 3,
   "summary_with_prices": 3,
   "errors": [],
   "missing_quote_fixtures": [
-    {
-      "fixture": "PSV Eindhoven x PEC Zwolle",
-      "league": "ned.1",
-      "kickoff": 1797793200,
-      "reason": "no_verified_public_1x2"
-    },
     {
       "fixture": "C.D. Nacional x Moreirense",
       "league": "por.1",
@@ -23,15 +17,39 @@
       "reason": "no_verified_public_1x2"
     },
     {
-      "fixture": "Estrela x Maritimo",
-      "league": "por.1",
-      "kickoff": 1797789600,
+      "fixture": "Go Ahead Eagles x Ajax Amsterdam",
+      "league": "ned.1",
+      "kickoff": 1797781500,
       "reason": "no_verified_public_1x2"
     },
     {
-      "fixture": "Santa Clara x Vitória de Guimaraes",
+      "fixture": "PSV Eindhoven x PEC Zwolle",
+      "league": "ned.1",
+      "kickoff": 1797793200,
+      "reason": "no_verified_public_1x2"
+    },
+    {
+      "fixture": "Rio Ave x Benfica",
       "league": "por.1",
-      "kickoff": 1797798600,
+      "kickoff": 1797878700,
+      "reason": "no_verified_public_1x2"
+    },
+    {
+      "fixture": "FC Famalicao x FC Porto",
+      "league": "por.1",
+      "kickoff": 1797885900,
+      "reason": "no_verified_public_1x2"
+    },
+    {
+      "fixture": "Chelsea x Aston Villa",
+      "league": "eng.1",
+      "kickoff": 1797883200,
+      "reason": "no_verified_public_1x2"
+    },
+    {
+      "fixture": "Athletic Club x Real Betis",
+      "league": "esp.1",
+      "kickoff": 1797883200,
       "reason": "no_verified_public_1x2"
     }
   ],
