@@ -1,85 +1,19 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-20T06:59:26.401732+00:00",
+  "checked_at": "2026-12-20T13:16:37.266697+00:00",
   "boards_requested": 10,
   "boards_ok": 10,
-  "priority_fixtures_seen": 27,
-  "created_games": 2,
+  "priority_fixtures_seen": 25,
+  "created_games": 0,
   "new_quotes": 9,
   "summary_checks": 3,
   "summary_with_prices": 3,
   "errors": [],
   "missing_quote_fixtures": [
     {
-      "fixture": "Go Ahead Eagles x Ajax Amsterdam",
-      "league": "ned.1",
-      "kickoff": 1797781500,
-      "reason": "no_verified_public_1x2"
-    },
-    {
       "fixture": "PSV Eindhoven x PEC Zwolle",
       "league": "ned.1",
       "kickoff": 1797793200,
-      "reason": "no_verified_public_1x2"
-    },
-    {
-      "fixture": "Fiorentina x Bologna",
-      "league": "ita.1",
-      "kickoff": 1797766200,
-      "reason": "no_verified_public_1x2"
-    },
-    {
-      "fixture": "Torino x Cagliari",
-      "league": "ita.1",
-      "kickoff": 1797775200,
-      "reason": "no_verified_public_1x2"
-    },
-    {
-      "fixture": "Venezia x Monza",
-      "league": "ita.1",
-      "kickoff": 1797775200,
-      "reason": "no_verified_public_1x2"
-    },
-    {
-      "fixture": "Genoa x Udinese",
-      "league": "ita.1",
-      "kickoff": 1797786000,
-      "reason": "no_verified_public_1x2"
-    },
-    {
-      "fixture": "Atalanta x Napoli",
-      "league": "ita.1",
-      "kickoff": 1797795900,
-      "reason": "no_verified_public_1x2"
-    },
-    {
-      "fixture": "Celta Vigo x Atlético Madrid",
-      "league": "esp.1",
-      "kickoff": 1797779700,
-      "reason": "no_verified_public_1x2"
-    },
-    {
-      "fixture": "Alavés x Elche",
-      "league": "esp.1",
-      "kickoff": 1797787800,
-      "reason": "no_verified_public_1x2"
-    },
-    {
-      "fixture": "SC Freiburg x VfB Stuttgart",
-      "league": "ger.1",
-      "kickoff": 1797777000,
-      "reason": "no_verified_public_1x2"
-    },
-    {
-      "fixture": "1. FC Union Berlin x TSG Hoffenheim",
-      "league": "ger.1",
-      "kickoff": 1797784200,
-      "reason": "no_verified_public_1x2"
-    },
-    {
-      "fixture": "Schalke 04 x Borussia Mönchengladbach",
-      "league": "ger.1",
-      "kickoff": 1797791400,
       "reason": "no_verified_public_1x2"
     },
     {
@@ -98,18 +32,6 @@
       "fixture": "Santa Clara x Vitória de Guimaraes",
       "league": "por.1",
       "kickoff": 1797798600,
-      "reason": "no_verified_public_1x2"
-    },
-    {
-      "fixture": "Rio Ave x Benfica",
-      "league": "por.1",
-      "kickoff": 1797878700,
-      "reason": "no_verified_public_1x2"
-    },
-    {
-      "fixture": "FC Famalicao x FC Porto",
-      "league": "por.1",
-      "kickoff": 1797885900,
       "reason": "no_verified_public_1x2"
     }
   ],
