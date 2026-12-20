@@ -1,33 +1,15 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-19T22:29:46.406678+00:00",
+  "checked_at": "2026-12-20T01:21:23.381153+00:00",
   "boards_requested": 10,
   "boards_ok": 10,
-  "priority_fixtures_seen": 8,
-  "created_games": 5,
+  "priority_fixtures_seen": 13,
+  "created_games": 0,
   "new_quotes": 0,
   "summary_checks": 0,
   "summary_with_prices": 0,
   "errors": [],
   "missing_quote_fixtures": [
-    {
-      "fixture": "C.D. Nacional x Moreirense",
-      "league": "por.1",
-      "kickoff": 1797780600,
-      "reason": "no_verified_public_1x2"
-    },
-    {
-      "fixture": "Estrela x Maritimo",
-      "league": "por.1",
-      "kickoff": 1797789600,
-      "reason": "no_verified_public_1x2"
-    },
-    {
-      "fixture": "Santa Clara x Vitória de Guimaraes",
-      "league": "por.1",
-      "kickoff": 1797798600,
-      "reason": "no_verified_public_1x2"
-    },
     {
       "fixture": "NEC Nijmegen x ADO Den Haag",
       "league": "ned.1",
@@ -56,6 +38,24 @@
       "fixture": "PSV Eindhoven x PEC Zwolle",
       "league": "ned.1",
       "kickoff": 1797793200,
+      "reason": "no_verified_public_1x2"
+    },
+    {
+      "fixture": "C.D. Nacional x Moreirense",
+      "league": "por.1",
+      "kickoff": 1797780600,
+      "reason": "no_verified_public_1x2"
+    },
+    {
+      "fixture": "Estrela x Maritimo",
+      "league": "por.1",
+      "kickoff": 1797789600,
+      "reason": "no_verified_public_1x2"
+    },
+    {
+      "fixture": "Santa Clara x Vitória de Guimaraes",
+      "league": "por.1",
+      "kickoff": 1797798600,
       "reason": "no_verified_public_1x2"
     }
   ],

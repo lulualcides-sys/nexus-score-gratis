@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-19T22:29:48.567143+00:00",
+  "checked_at": "2026-12-20T01:21:25.927213+00:00",
   "horizon_hours": 48,
   "important_games": 19,
-  "verified_bookmaker_games": 1,
+  "verified_bookmaker_games": 5,
   "indicative_only_games": 0,
-  "missing_bookmaker_price_games": 18,
+  "missing_bookmaker_price_games": 14,
   "games_with_corners_stats": 0,
   "games_with_yellow_cards_stats": 0,
   "games_with_shots_on_target_stats": 0,
@@ -17,128 +17,128 @@
   },
   "pinnacle_guest": {
     "status": "checked",
-    "matched": 1,
-    "new_verified_game": 1,
-    "offers": 133,
+    "matched": 5,
+    "new_verified_game": 5,
+    "offers": 660,
     "market_families": {
-      "match_odds": 6,
-      "team_goals": 16,
-      "asian_handicap": 34,
-      "total_goals": 38,
-      "half_time": 3,
-      "first_half_team_goals": 4,
-      "first_half_handicap": 16,
-      "first_half_goals": 16
+      "match_odds": 30,
+      "team_goals": 78,
+      "asian_handicap": 170,
+      "total_goals": 190,
+      "half_time": 15,
+      "first_half_team_goals": 20,
+      "first_half_handicap": 80,
+      "first_half_goals": 78
     }
   },
   "official_corners_cards": {
-    "status": "no_observed_prices",
-    "priced_games": 0,
-    "verified_corners_quotes": 0,
-    "verified_cards_quotes": 0,
-    "files_checked": 0,
+    "status": "checked",
+    "priced_games": 1,
+    "verified_corners_quotes": 30,
+    "verified_cards_quotes": 6,
+    "files_checked": 1,
     "liquidity_verified": false
   },
   "book_quality": {
     "status": "fresh",
-    "bookmaker_snapshot_at": "2026-12-19T19:09:04.365830+00:00",
-    "complete_market_lines": 205,
+    "bookmaker_snapshot_at": "2026-12-19T23:54:57.796183+00:00",
+    "complete_market_lines": 333,
     "incomplete_market_lines": 0,
-    "odds_eligible_for_quality": 418,
+    "odds_eligible_for_quality": 678,
     "invalid_quote_records": 0,
     "families": {
       "asian_handicap": {
-        "games": 4,
-        "odds": 82,
-        "complete_lines": 41,
+        "games": 6,
+        "odds": 150,
+        "complete_lines": 75,
         "incomplete_lines": 0,
-        "median_overround_pct": 3.49
+        "median_overround_pct": 3.59
       },
       "first_half_goals": {
-        "games": 4,
-        "odds": 64,
-        "complete_lines": 32,
+        "games": 6,
+        "odds": 94,
+        "complete_lines": 47,
         "incomplete_lines": 0,
-        "median_overround_pct": 5.01
+        "median_overround_pct": 5.07
       },
       "first_half_handicap": {
-        "games": 4,
-        "odds": 48,
-        "complete_lines": 24,
+        "games": 6,
+        "odds": 74,
+        "complete_lines": 37,
         "incomplete_lines": 0,
-        "median_overround_pct": 4.03
+        "median_overround_pct": 4.07
       },
       "first_half_team_goals": {
-        "games": 4,
-        "odds": 16,
-        "complete_lines": 8,
+        "games": 6,
+        "odds": 24,
+        "complete_lines": 12,
         "incomplete_lines": 0,
         "median_overround_pct": 5.26
       },
       "half_time": {
-        "games": 4,
-        "odds": 12,
-        "complete_lines": 4,
+        "games": 6,
+        "odds": 18,
+        "complete_lines": 6,
         "incomplete_lines": 0,
-        "median_overround_pct": 3.99
+        "median_overround_pct": 3.96
       },
       "match_odds": {
-        "games": 4,
-        "odds": 12,
-        "complete_lines": 4,
+        "games": 6,
+        "odds": 18,
+        "complete_lines": 6,
         "incomplete_lines": 0,
-        "median_overround_pct": 3.14
+        "median_overround_pct": 3.19
       },
       "team_goals": {
-        "games": 4,
-        "odds": 52,
-        "complete_lines": 26,
+        "games": 6,
+        "odds": 88,
+        "complete_lines": 44,
         "incomplete_lines": 0,
-        "median_overround_pct": 5.19
+        "median_overround_pct": 5.24
       },
       "total_goals": {
-        "games": 4,
-        "odds": 132,
-        "complete_lines": 66,
+        "games": 6,
+        "odds": 212,
+        "complete_lines": 106,
         "incomplete_lines": 0,
-        "median_overround_pct": 4.57
+        "median_overround_pct": 4.66
       }
     }
   },
   "price_movements": {
     "status": "fresh",
-    "selections_with_changes": 75,
-    "historical_snapshots": 26,
+    "selections_with_changes": 449,
+    "historical_snapshots": 32,
     "top_changes": [
       {
-        "home": "Rayo Vallecano",
-        "away": "Malaga",
-        "market_family": "total_goals",
-        "raw_market_key": "s;0;ou;3.0",
-        "selection": "under",
-        "first_odds": 1.7634,
-        "last_odds": 1.8264,
-        "implied_probability_change_pp": -1.956
+        "home": "Deportivo La Coruna",
+        "away": "Real Madrid",
+        "market_family": "match_odds",
+        "raw_market_key": "s;0;m",
+        "selection": "away",
+        "first_odds": 1.2193,
+        "last_odds": 3.48,
+        "implied_probability_change_pp": -53.279
+      },
+      {
+        "home": "Deportivo La Coruna",
+        "away": "Real Madrid",
+        "market_family": "match_odds",
+        "raw_market_key": "s;0;m",
+        "selection": "home",
+        "first_odds": 12.07,
+        "last_odds": 1.7874,
+        "implied_probability_change_pp": 47.662
       },
       {
         "home": "Rayo Vallecano",
         "away": "Malaga",
-        "market_family": "total_goals",
-        "raw_market_key": "s;0;ou;2.75",
-        "selection": "over",
-        "first_odds": 1.8696,
-        "last_odds": 1.8065,
-        "implied_probability_change_pp": 1.868
-      },
-      {
-        "home": "Rayo Vallecano",
-        "away": "Malaga",
-        "market_family": "total_goals",
-        "raw_market_key": "s;0;ou;3.0",
-        "selection": "over",
-        "first_odds": 2.13,
-        "last_odds": 2.05,
-        "implied_probability_change_pp": 1.832
+        "market_family": "asian_handicap",
+        "raw_market_key": "s;0;s;0.0",
+        "selection": "away",
+        "first_odds": 4.32,
+        "last_odds": 1.5348,
+        "implied_probability_change_pp": 42.007
       }
     ]
   },
@@ -150,7 +150,7 @@
       "league": "La Liga",
       "league_code": "esp.1",
       "phase": "unknown",
-      "verified_quotes": 0,
+      "verified_quotes": 168,
       "indicative_bookmaker_quotes": [],
       "fair_odds_modelled": {
         "home": 1.59,
@@ -161,9 +161,14 @@
       "tipsaudit_id": "25754",
       "source_confirmed": "TipsAudit schedule only",
       "data_sources": [
-        "TipsAudit"
+        "TipsAudit",
+        "Pinnacle guest",
+        "The Odds API official free"
       ],
-      "coverage": "no_bookmaker_price"
+      "pinnacle_guest_quotes": 132,
+      "official_verified_total_corners_quotes": 30,
+      "official_verified_total_cards_quotes": 6,
+      "coverage": "verified_price"
     },
     {
       "home": "Celta Vigo",
@@ -172,22 +177,20 @@
       "league": "La Liga",
       "league_code": "esp.1",
       "phase": "unknown",
-      "verified_quotes": 133,
+      "verified_quotes": 0,
       "indicative_bookmaker_quotes": [],
       "fair_odds_modelled": {
-        "home": 3.82,
-        "draw": 3.56,
-        "away": 2.19
+        "home": 3.83,
+        "draw": 3.58,
+        "away": 2.18
       },
       "tipsaudit_source_url": "https://tipsaudit.com/match/25770/celta-vigo-vs-atletico-madrid-2026-12-20",
       "tipsaudit_id": "25770",
       "source_confirmed": "TipsAudit schedule only",
       "data_sources": [
-        "TipsAudit",
-        "Pinnacle guest"
+        "TipsAudit"
       ],
-      "pinnacle_guest_quotes": 133,
-      "coverage": "verified_price"
+      "coverage": "no_bookmaker_price"
     },
     {
       "home": "Alaves",
@@ -196,7 +199,7 @@
       "league": "La Liga",
       "league_code": "esp.1",
       "phase": "unknown",
-      "verified_quotes": 0,
+      "verified_quotes": 133,
       "indicative_bookmaker_quotes": [],
       "fair_odds_modelled": {
         "home": 1.89,
@@ -207,9 +210,11 @@
       "tipsaudit_id": "25794",
       "source_confirmed": "TipsAudit schedule only",
       "data_sources": [
-        "TipsAudit"
+        "TipsAudit",
+        "Pinnacle guest"
       ],
-      "coverage": "no_bookmaker_price"
+      "pinnacle_guest_quotes": 133,
+      "coverage": "verified_price"
     },
     {
       "home": "Getafe",
@@ -218,20 +223,22 @@
       "league": "La Liga",
       "league_code": "esp.1",
       "phase": "unknown",
-      "verified_quotes": 0,
+      "verified_quotes": 131,
       "indicative_bookmaker_quotes": [],
       "fair_odds_modelled": {
-        "home": 2.58,
-        "draw": 3.2,
-        "away": 3.33
+        "home": 2.47,
+        "draw": 3.26,
+        "away": 3.47
       },
       "tipsaudit_source_url": "https://tipsaudit.com/match/25796/getafe-vs-levante-2026-12-20",
       "tipsaudit_id": "25796",
       "source_confirmed": "TipsAudit schedule only",
       "data_sources": [
-        "TipsAudit"
+        "TipsAudit",
+        "Pinnacle guest"
       ],
-      "coverage": "no_bookmaker_price"
+      "pinnacle_guest_quotes": 131,
+      "coverage": "verified_price"
     },
     {
       "home": "Deportivo La Coruna",
@@ -240,7 +247,7 @@
       "league": "La Liga",
       "league_code": "esp.1",
       "phase": "unknown",
-      "verified_quotes": 0,
+      "verified_quotes": 131,
       "indicative_bookmaker_quotes": [],
       "fair_odds_modelled": {
         "home": 15.05,
@@ -251,9 +258,11 @@
       "tipsaudit_id": "25805",
       "source_confirmed": "TipsAudit schedule only",
       "data_sources": [
-        "TipsAudit"
+        "TipsAudit",
+        "Pinnacle guest"
       ],
-      "coverage": "no_bookmaker_price"
+      "pinnacle_guest_quotes": 131,
+      "coverage": "verified_price"
     },
     {
       "home": "Athletic Club",
@@ -265,9 +274,9 @@
       "verified_quotes": 0,
       "indicative_bookmaker_quotes": [],
       "fair_odds_modelled": {
-        "home": 2.0,
-        "draw": 4.09,
-        "away": 3.91
+        "home": 1.96,
+        "draw": 4.13,
+        "away": 4.04
       },
       "tipsaudit_source_url": "https://tipsaudit.com/match/26033/athletic-club-vs-real-betis-2026-12-21",
       "tipsaudit_id": "26033",
@@ -328,7 +337,7 @@
       "league": "Bundesliga",
       "league_code": "ger.1",
       "phase": "unknown",
-      "verified_quotes": 0,
+      "verified_quotes": 133,
       "indicative_bookmaker_quotes": [],
       "fair_odds_modelled": {
         "home": 2.29,
@@ -339,9 +348,11 @@
       "tipsaudit_id": "25802",
       "source_confirmed": "TipsAudit schedule only",
       "data_sources": [
-        "TipsAudit"
+        "TipsAudit",
+        "Pinnacle guest"
       ],
-      "coverage": "no_bookmaker_price"
+      "pinnacle_guest_quotes": 133,
+      "coverage": "verified_price"
     },
     {
       "home": "C.D. Nacional",
@@ -426,9 +437,9 @@
       "boxscore_stats_source": "",
       "indicative_bookmaker_quotes": [],
       "fair_odds_modelled": {
-        "home": 1.5,
-        "draw": 5.42,
-        "away": 6.75
+        "home": 1.51,
+        "draw": 5.33,
+        "away": 6.6
       },
       "tipsaudit_source_url": "https://tipsaudit.com/match/25743/nec-nijmegen-vs-ado-den-haag-2026-12-20",
       "tipsaudit_id": "25743",
@@ -515,9 +526,9 @@
       "verified_quotes": 0,
       "indicative_bookmaker_quotes": [],
       "fair_odds_modelled": {
-        "home": 5.4,
-        "draw": 4.95,
-        "away": 1.63
+        "home": 5.45,
+        "draw": 4.99,
+        "away": 1.62
       },
       "tipsaudit_source_url": "https://tipsaudit.com/match/25776/go-ahead-eagles-vs-ajax-2026-12-20",
       "tipsaudit_id": "25776",
@@ -568,7 +579,7 @@
       "fair_odds_modelled": {
         "home": 1.12,
         "draw": 14.88,
-        "away": 24.77
+        "away": 24.76
       },
       "tipsaudit_source_url": "https://tipsaudit.com/match/25803/psv-eindhoven-vs-pec-zwolle-2026-12-20",
       "tipsaudit_id": "25803",
@@ -578,67 +589,16 @@
   ],
   "top_missing": [
     {
-      "home": "Rayo Vallecano",
-      "away": "Malaga",
-      "kickoff_unix": 1797771600.0,
+      "home": "Celta Vigo",
+      "away": "Atletico Madrid",
+      "kickoff_unix": 1797779700.0,
       "league": "La Liga",
       "league_code": "esp.1",
       "phase": "unknown",
       "verified_quotes": 0,
       "indicative_bookmaker_quotes": [],
-      "tipsaudit_source_url": "https://tipsaudit.com/match/25754/rayo-vallecano-vs-malaga-2026-12-20",
-      "tipsaudit_id": "25754",
-      "source_confirmed": "TipsAudit schedule only",
-      "data_sources": [
-        "TipsAudit"
-      ],
-      "coverage": "no_bookmaker_price"
-    },
-    {
-      "home": "Alaves",
-      "away": "Elche",
-      "kickoff_unix": 1797787800.0,
-      "league": "La Liga",
-      "league_code": "esp.1",
-      "phase": "unknown",
-      "verified_quotes": 0,
-      "indicative_bookmaker_quotes": [],
-      "tipsaudit_source_url": "https://tipsaudit.com/match/25794/alaves-vs-elche-2026-12-20",
-      "tipsaudit_id": "25794",
-      "source_confirmed": "TipsAudit schedule only",
-      "data_sources": [
-        "TipsAudit"
-      ],
-      "coverage": "no_bookmaker_price"
-    },
-    {
-      "home": "Getafe",
-      "away": "Levante",
-      "kickoff_unix": 1797787800.0,
-      "league": "La Liga",
-      "league_code": "esp.1",
-      "phase": "unknown",
-      "verified_quotes": 0,
-      "indicative_bookmaker_quotes": [],
-      "tipsaudit_source_url": "https://tipsaudit.com/match/25796/getafe-vs-levante-2026-12-20",
-      "tipsaudit_id": "25796",
-      "source_confirmed": "TipsAudit schedule only",
-      "data_sources": [
-        "TipsAudit"
-      ],
-      "coverage": "no_bookmaker_price"
-    },
-    {
-      "home": "Deportivo La Coruna",
-      "away": "Real Madrid",
-      "kickoff_unix": 1797796800.0,
-      "league": "La Liga",
-      "league_code": "esp.1",
-      "phase": "unknown",
-      "verified_quotes": 0,
-      "indicative_bookmaker_quotes": [],
-      "tipsaudit_source_url": "https://tipsaudit.com/match/25805/deportivo-la-coruna-vs-real-madrid-2026-12-20",
-      "tipsaudit_id": "25805",
+      "tipsaudit_source_url": "https://tipsaudit.com/match/25770/celta-vigo-vs-atletico-madrid-2026-12-20",
+      "tipsaudit_id": "25770",
       "source_confirmed": "TipsAudit schedule only",
       "data_sources": [
         "TipsAudit"
@@ -690,23 +650,6 @@
       "indicative_bookmaker_quotes": [],
       "tipsaudit_source_url": "https://tipsaudit.com/match/25789/union-berlin-vs-1899-hoffenheim-2026-12-20",
       "tipsaudit_id": "25789",
-      "source_confirmed": "TipsAudit schedule only",
-      "data_sources": [
-        "TipsAudit"
-      ],
-      "coverage": "no_bookmaker_price"
-    },
-    {
-      "home": "FC Schalke 04",
-      "away": "Borussia Mönchengladbach",
-      "kickoff_unix": 1797791400.0,
-      "league": "Bundesliga",
-      "league_code": "ger.1",
-      "phase": "unknown",
-      "verified_quotes": 0,
-      "indicative_bookmaker_quotes": [],
-      "tipsaudit_source_url": "https://tipsaudit.com/match/25802/fc-schalke-04-vs-borussia-monchengladbach-2026-12-20",
-      "tipsaudit_id": "25802",
       "source_confirmed": "TipsAudit schedule only",
       "data_sources": [
         "TipsAudit"
