@@ -2,7 +2,7 @@
 
 **CONFIDENCIAL:** este painel inclui dados financeiros. Mantenha o repositório GitHub privado.
 
-Atualizado pelo GitHub Actions. Último status da coleta: **2026-12-20T04:56:27.707904+00:00**.
+Atualizado pelo GitHub Actions. Último status da coleta: **2026-12-20T10:48:54.723277+00:00**.
 
 Fontes da última execução: **ESPN**. Jogos ao vivo encontrados: **0**.
 
@@ -22,16 +22,16 @@ Fontes da última execução: **ESPN**. Jogos ao vivo encontrados: **0**.
 | 2026-12-20 | Rayo Vallecano × Málaga | 0-0 | 0 | Match Odds 1X2: Casa 1,56, Empate 4,40, Fora 5,50 |
 | 2026-12-20 | Getafe × Levante | 0-0 | 0 | Match Odds 1X2: Casa 2,35, Empate 3,20, Fora 3,20 |
 | 2026-12-20 | Deportivo × Real Madrid | 0-0 | 0 | Match Odds 1X2: Casa 12,00, Empate 7,00, Fora 1,21 |
-| 2026-12-20 | Celta Vigo × Atlético Madrid | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-20 | Alavés × Elche | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-20 | Celta Vigo × Atlético Madrid | 0-0 | 0 | Match Odds 1X2: Casa 3,70, Empate 3,30, Fora 2,10 |
+| 2026-12-20 | Alavés × Elche | 0-0 | 0 | Match Odds 1X2: Casa 1,80, Empate 3,65, Fora 4,50 |
 | 2026-12-20 | Castellón × Granada | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2026-12-20 | Albacete × Mallorca | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2026-12-20 | Tenerife × Real Oviedo | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2026-12-20 | Sporting Gijón × Leganés | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2026-12-20 | FC Andorra × Cádiz | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-20 | Schalke 04 × Borussia Mönchengladbach | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-20 | 1. FC Union Berlin × TSG Hoffenheim | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-20 | SC Freiburg × VfB Stuttgart | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-20 | Schalke 04 × Borussia Mönchengladbach | 0-0 | 0 | Match Odds 1X2: Casa 2,20, Empate 3,60, Fora 2,85 |
+| 2026-12-20 | 1. FC Union Berlin × TSG Hoffenheim | 0-0 | 0 | Match Odds 1X2: Casa 3,75, Empate 4,10, Fora 1,74 |
+| 2026-12-20 | SC Freiburg × VfB Stuttgart | 0-0 | 0 | Match Odds 1X2: Casa 1,95, Empate 3,55, Fora 3,45 |
 | 2026-12-20 | SV Darmstadt 98 × SpVgg Greuther Fürth | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2026-12-20 | Hannover 96 × Kaiserslautern | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2026-12-20 | 1. FC Heidenheim 1846 × TSV Eintracht Braunschweig | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
@@ -39,16 +39,16 @@ Fontes da última execução: **ESPN**. Jogos ao vivo encontrados: **0**.
 | 2026-12-20 | Aris × AEK Athens | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2026-12-20 | Panathinaikos × Iraklis | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2026-12-20 | OFI Crete × Kalamata | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-20 | Atalanta × Napoli | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-20 | Torino × Cagliari | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-20 | Fiorentina × Bologna | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-20 | Genoa × Udinese | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-20 | Venezia × Monza | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-20 | Atalanta × Napoli | 0-0 | 0 | Match Odds 1X2: Casa 2,45, Empate 3,65, Fora 2,55 |
+| 2026-12-20 | Torino × Cagliari | 0-0 | 0 | Match Odds 1X2: Casa 2,05, Empate 3,15, Fora 3,70 |
+| 2026-12-20 | Fiorentina × Bologna | 0-0 | 0 | Match Odds 1X2: Casa 2,10, Empate 3,30, Fora 3,30 |
+| 2026-12-20 | Genoa × Udinese | 0-0 | 0 | Match Odds 1X2: Casa 2,20, Empate 3,00, Fora 3,45 |
+| 2026-12-20 | Venezia × Monza | 0-0 | 0 | Match Odds 1X2: Casa 2,30, Empate 3,25, Fora 2,95 |
 | 2026-12-20 | Palermo × Virtus Entella | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2026-12-20 | Catanzaro × Arezzo | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2026-12-20 | SC Cambuur × FC Groningen | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2026-12-20 | PSV Eindhoven × PEC Zwolle | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-20 | NEC Nijmegen × ADO Den Haag | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-20 | NEC Nijmegen × ADO Den Haag | 0-0 | 0 | Match Odds 1X2: Casa 1,50, Empate 4,94, Fora 6,10 |
 | 2026-12-20 | Go Ahead Eagles × Ajax Amsterdam | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2026-12-20 | Feyenoord Rotterdam × FC Twente | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2026-12-20 | Santa Clara × Vitória de Guimaraes | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
@@ -58,7 +58,7 @@ Fontes da última execução: **ESPN**. Jogos ao vivo encontrados: **0**.
 | 2026-12-20 | Aberdeen × Celtic | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2026-12-20 | Samsunspor × Gaziantep FK | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2026-12-20 | Besiktas × Caykur Rizespor | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-20 | Genclerbirligi × Çorum FK | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-20 | Genclerbirligi × Çorum FK | 0-0 | 0 | Chutes no alvo: 1.0×1.0 |
 | 2026-12-19 | Lommel SK × RAAL La Louvière | 3-3 | 0 | Chutes no alvo: 7.0×5.0; Match Odds 1X2: Casa 2,55, Empate 3,45, Fora 2,65 |
 | 2026-12-19 | Royal Charleroi SC × Racing Genk | 2-3 | 0 | Chutes no alvo: 7.0×7.0; Match Odds 1X2: Casa 2,30, Empate 3,60, Fora 2,90 |
 | 2026-12-19 | Cercle Brugge KSV × Zulte-Waregem | 3-3 | 0 | Chutes no alvo: 7.0×13.0; Match Odds 1X2: Casa 2,40, Empate 3,60, Fora 2,75 |
@@ -262,7 +262,7 @@ Taxa descritiva de observações; sinais dentro da mesma partida podem ser corre
 
 ## Alertas automáticos do NEXUS Original 5.29 — execução na nuvem
 
-**Registros:** 12065 | **Jogos monitorados:** 193 | **Ao vivo:** 0 | **Termômetros recentes:** 0.
+**Registros:** 12065 | **Jogos monitorados:** 193 | **Ao vivo:** 1 | **Termômetros recentes:** 0.
 
 Regra proveniente do motor 5.29; scouts acumulados são fotografias, não o minuto real de um lance. Nenhuma odd ao vivo ou EV+ é deduzida de pressão. Registro com PC desligado: GitHub Actions.
 
@@ -371,8 +371,8 @@ Regra proveniente do motor 5.29; scouts acumulados são fotografias, não o minu
 
 ## Odds verificadas e EV+ experimental
 
-Jogos com odds registradas nos ultimos dias: **100**.
-Novas cotacoes capturadas na ultima execucao: **36**.
+Jogos com odds registradas nos ultimos dias: **111**.
+Novas cotacoes capturadas na ultima execucao: **0**.
 Sinais pendentes: **0**. Sinais liquidados: **0**. Acertos entre liquidados: **0**.
 Um EV+ estimado nao garante lucro; sem odds e probabilidade validas nenhum sinal e fabricado.
 
