@@ -1,133 +1,133 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-20T19:23:10.443222+00:00",
-  "bookmaker_snapshot_at": "2026-12-20T19:23:09.745191+00:00",
+  "checked_at": "2026-12-21T00:27:37.802039+00:00",
+  "bookmaker_snapshot_at": "2026-12-21T00:27:36.904020+00:00",
   "status": "fresh",
-  "matches_catalogued": 4,
-  "matches_with_priced_markets": 4,
-  "odds_eligible_for_quality": 434,
+  "matches_catalogued": 2,
+  "matches_with_priced_markets": 2,
+  "odds_eligible_for_quality": 228,
   "invalid_quote_records": 0,
-  "complete_market_lines": 213,
+  "complete_market_lines": 112,
   "incomplete_market_lines": 0,
   "families": {
     "asian_handicap": {
-      "games": 4,
-      "odds": 102,
-      "complete_lines": 51,
+      "games": 2,
+      "odds": 48,
+      "complete_lines": 24,
       "incomplete_lines": 0,
-      "median_overround_pct": 3.54
+      "median_overround_pct": 3.57
     },
     "first_half_goals": {
-      "games": 4,
-      "odds": 64,
-      "complete_lines": 32,
+      "games": 2,
+      "odds": 32,
+      "complete_lines": 16,
       "incomplete_lines": 0,
       "median_overround_pct": 5.0
     },
     "first_half_handicap": {
-      "games": 4,
-      "odds": 50,
-      "complete_lines": 25,
+      "games": 2,
+      "odds": 26,
+      "complete_lines": 13,
       "incomplete_lines": 0,
-      "median_overround_pct": 4.06
+      "median_overround_pct": 4.03
     },
     "first_half_team_goals": {
-      "games": 4,
-      "odds": 16,
-      "complete_lines": 8,
+      "games": 2,
+      "odds": 8,
+      "complete_lines": 4,
       "incomplete_lines": 0,
-      "median_overround_pct": 5.2
+      "median_overround_pct": 5.29
     },
     "half_time": {
-      "games": 4,
-      "odds": 12,
-      "complete_lines": 4,
+      "games": 2,
+      "odds": 6,
+      "complete_lines": 2,
       "incomplete_lines": 0,
-      "median_overround_pct": 4.22
+      "median_overround_pct": 3.95
     },
     "match_odds": {
-      "games": 4,
-      "odds": 12,
-      "complete_lines": 4,
+      "games": 2,
+      "odds": 6,
+      "complete_lines": 2,
       "incomplete_lines": 0,
-      "median_overround_pct": 2.79
+      "median_overround_pct": 3.1
     },
     "team_goals": {
-      "games": 4,
-      "odds": 54,
-      "complete_lines": 27,
+      "games": 2,
+      "odds": 28,
+      "complete_lines": 14,
       "incomplete_lines": 0,
-      "median_overround_pct": 5.72
+      "median_overround_pct": 5.18
     },
     "total_goals": {
-      "games": 4,
-      "odds": 124,
-      "complete_lines": 62,
+      "games": 2,
+      "odds": 74,
+      "complete_lines": 37,
       "incomplete_lines": 0,
-      "median_overround_pct": 4.55
+      "median_overround_pct": 4.59
     }
   },
   "examples": [
     {
-      "fixture": "Deportivo La Coruna x Real Madrid",
+      "fixture": "Chelsea x Aston Villa",
       "market_family": "match_odds",
       "raw_market_key": "s;0;m",
       "line_from_market_key": "s;0;m",
-      "observed_at": "2026-12-20T19:23:09.745191+00:00",
+      "observed_at": "2026-12-21T00:27:36.904020+00:00",
       "selections": {
-        "home": 13.5,
-        "away": 1.2105,
-        "draw": 7.75
+        "home": 2.13,
+        "away": 3.32,
+        "draw": 3.85
       },
-      "overround_pct": 2.92
+      "overround_pct": 3.04
     },
     {
-      "fixture": "Deportivo La Coruna x Real Madrid",
+      "fixture": "Chelsea x Aston Villa",
       "market_family": "asian_handicap",
-      "raw_market_key": "s;0;s;2.0",
-      "line_from_market_key": "s;0;s;2.0",
-      "observed_at": "2026-12-20T19:23:09.745191+00:00",
+      "raw_market_key": "s;0;s;-0.5",
+      "line_from_market_key": "s;0;s;-0.5",
+      "observed_at": "2026-12-21T00:27:36.904020+00:00",
       "selections": {
-        "home": 1.9901,
-        "away": 1.9174
+        "home": 2.13,
+        "away": 1.8
       },
-      "overround_pct": 2.4
+      "overround_pct": 2.5
     },
     {
-      "fixture": "Deportivo La Coruna x Real Madrid",
+      "fixture": "Chelsea x Aston Villa",
       "market_family": "asian_handicap",
-      "raw_market_key": "s;0;s;1.0",
-      "line_from_market_key": "s;0;s;1.0",
-      "observed_at": "2026-12-20T19:23:09.745191+00:00",
+      "raw_market_key": "s;0;s;-1.5",
+      "line_from_market_key": "s;0;s;-1.5",
+      "observed_at": "2026-12-21T00:27:36.904020+00:00",
       "selections": {
-        "home": 4.06,
-        "away": 1.2674
-      },
-      "overround_pct": 3.53
-    },
-    {
-      "fixture": "Deportivo La Coruna x Real Madrid",
-      "market_family": "asian_handicap",
-      "raw_market_key": "s;0;s;1.25",
-      "line_from_market_key": "s;0;s;1.25",
-      "observed_at": "2026-12-20T19:23:09.745191+00:00",
-      "selections": {
-        "home": 3.02,
-        "away": 1.4184
+        "home": 3.76,
+        "away": 1.2985
       },
       "overround_pct": 3.61
     },
     {
-      "fixture": "Deportivo La Coruna x Real Madrid",
+      "fixture": "Chelsea x Aston Villa",
       "market_family": "asian_handicap",
-      "raw_market_key": "s;0;s;1.5",
-      "line_from_market_key": "s;0;s;1.5",
-      "observed_at": "2026-12-20T19:23:09.745191+00:00",
+      "raw_market_key": "s;0;s;-1.25",
+      "line_from_market_key": "s;0;s;-1.25",
+      "observed_at": "2026-12-21T00:27:36.904020+00:00",
       "selections": {
-        "home": 2.52,
-        "away": 1.578
+        "home": 3.39,
+        "away": 1.3497
       },
-      "overround_pct": 3.05
+      "overround_pct": 3.59
+    },
+    {
+      "fixture": "Chelsea x Aston Villa",
+      "market_family": "asian_handicap",
+      "raw_market_key": "s;0;s;-1.0",
+      "line_from_market_key": "s;0;s;-1.0",
+      "observed_at": "2026-12-21T00:27:36.904020+00:00",
+      "selections": {
+        "home": 3.03,
+        "away": 1.4255
+      },
+      "overround_pct": 3.15
     }
   ],
   "limits": "Sem mercados de cartões/escanteios comprovados, sem volume de bolsa negociado em BRL, sem margem positiva garantida e sem execução."
