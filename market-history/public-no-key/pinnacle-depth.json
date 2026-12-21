@@ -1,133 +1,133 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-21T10:47:35.146966+00:00",
-  "bookmaker_snapshot_at": "2026-12-21T10:47:34.737266+00:00",
+  "checked_at": "2026-12-21T21:08:42.467891+00:00",
+  "bookmaker_snapshot_at": "2026-12-21T21:08:42.040201+00:00",
   "status": "fresh",
-  "matches_catalogued": 2,
-  "matches_with_priced_markets": 2,
-  "odds_eligible_for_quality": 228,
-  "invalid_quote_records": 0,
-  "complete_market_lines": 112,
+  "matches_catalogued": 1,
+  "matches_with_priced_markets": 1,
+  "odds_eligible_for_quality": 104,
+  "invalid_quote_records": 2,
+  "complete_market_lines": 51,
   "incomplete_market_lines": 0,
   "families": {
     "asian_handicap": {
-      "games": 2,
-      "odds": 48,
-      "complete_lines": 24,
+      "games": 1,
+      "odds": 24,
+      "complete_lines": 12,
       "incomplete_lines": 0,
-      "median_overround_pct": 3.11
+      "median_overround_pct": 4.02
     },
     "first_half_goals": {
-      "games": 2,
-      "odds": 32,
-      "complete_lines": 16,
+      "games": 1,
+      "odds": 16,
+      "complete_lines": 8,
       "incomplete_lines": 0,
-      "median_overround_pct": 4.55
+      "median_overround_pct": 5.43
     },
     "first_half_handicap": {
-      "games": 2,
-      "odds": 26,
-      "complete_lines": 13,
+      "games": 1,
+      "odds": 14,
+      "complete_lines": 7,
       "incomplete_lines": 0,
-      "median_overround_pct": 3.65
+      "median_overround_pct": 4.47
     },
     "first_half_team_goals": {
-      "games": 2,
-      "odds": 8,
-      "complete_lines": 4,
+      "games": 1,
+      "odds": 4,
+      "complete_lines": 2,
       "incomplete_lines": 0,
-      "median_overround_pct": 4.76
+      "median_overround_pct": 5.93
     },
     "half_time": {
-      "games": 2,
-      "odds": 6,
-      "complete_lines": 2,
+      "games": 1,
+      "odds": 3,
+      "complete_lines": 1,
       "incomplete_lines": 0,
-      "median_overround_pct": 3.41
+      "median_overround_pct": 4.46
     },
     "match_odds": {
-      "games": 2,
-      "odds": 6,
-      "complete_lines": 2,
+      "games": 1,
+      "odds": 3,
+      "complete_lines": 1,
       "incomplete_lines": 0,
-      "median_overround_pct": 2.53
+      "median_overround_pct": 4.0
     },
     "team_goals": {
-      "games": 2,
+      "games": 1,
+      "odds": 12,
+      "complete_lines": 6,
+      "incomplete_lines": 0,
+      "median_overround_pct": 5.88
+    },
+    "total_goals": {
+      "games": 1,
       "odds": 28,
       "complete_lines": 14,
       "incomplete_lines": 0,
-      "median_overround_pct": 4.77
-    },
-    "total_goals": {
-      "games": 2,
-      "odds": 74,
-      "complete_lines": 37,
-      "incomplete_lines": 0,
-      "median_overround_pct": 4.49
+      "median_overround_pct": 4.56
     }
   },
   "examples": [
     {
-      "fixture": "Chelsea x Aston Villa",
+      "fixture": "Internazionale x Lazio",
       "market_family": "match_odds",
       "raw_market_key": "s;0;m",
       "line_from_market_key": "s;0;m",
-      "observed_at": "2026-12-21T10:47:34.737266+00:00",
+      "observed_at": "2026-12-21T21:08:42.040201+00:00",
       "selections": {
-        "home": 2.04,
-        "away": 3.63,
-        "draw": 3.85
+        "home": 1.7042,
+        "away": 4.6,
+        "draw": 4.24
       },
-      "overround_pct": 2.54
+      "overround_pct": 4.0
     },
     {
-      "fixture": "Chelsea x Aston Villa",
+      "fixture": "Internazionale x Lazio",
       "market_family": "asian_handicap",
-      "raw_market_key": "s;0;s;-0.5",
-      "line_from_market_key": "s;0;s;-0.5",
-      "observed_at": "2026-12-21T10:47:34.737266+00:00",
+      "raw_market_key": "s;0;s;-0.75",
+      "line_from_market_key": "s;0;s;-0.75",
+      "observed_at": "2026-12-21T21:08:42.040201+00:00",
       "selections": {
-        "home": 2.04,
-        "away": 1.885
+        "home": 1.8929,
+        "away": 2.0
       },
-      "overround_pct": 2.07
+      "overround_pct": 2.83
     },
     {
-      "fixture": "Chelsea x Aston Villa",
+      "fixture": "Internazionale x Lazio",
+      "market_family": "asian_handicap",
+      "raw_market_key": "s;0;s;-1.75",
+      "line_from_market_key": "s;0;s;-1.75",
+      "observed_at": "2026-12-21T21:08:42.040201+00:00",
+      "selections": {
+        "home": 3.41,
+        "away": 1.3378
+      },
+      "overround_pct": 4.08
+    },
+    {
+      "fixture": "Internazionale x Lazio",
       "market_family": "asian_handicap",
       "raw_market_key": "s;0;s;-1.5",
       "line_from_market_key": "s;0;s;-1.5",
-      "observed_at": "2026-12-21T10:47:34.737266+00:00",
+      "observed_at": "2026-12-21T21:08:42.040201+00:00",
       "selections": {
-        "home": 3.6,
-        "away": 1.3268
+        "home": 2.81,
+        "away": 1.4587
       },
-      "overround_pct": 3.15
+      "overround_pct": 4.14
     },
     {
-      "fixture": "Chelsea x Aston Villa",
+      "fixture": "Internazionale x Lazio",
       "market_family": "asian_handicap",
       "raw_market_key": "s;0;s;-1.25",
       "line_from_market_key": "s;0;s;-1.25",
-      "observed_at": "2026-12-21T10:47:34.737266+00:00",
+      "observed_at": "2026-12-21T21:08:42.040201+00:00",
       "selections": {
-        "home": 3.23,
-        "away": 1.3861
+        "home": 2.51,
+        "away": 1.5682
       },
-      "overround_pct": 3.1
-    },
-    {
-      "fixture": "Chelsea x Aston Villa",
-      "market_family": "asian_handicap",
-      "raw_market_key": "s;0;s;-1.0",
-      "line_from_market_key": "s;0;s;-1.0",
-      "observed_at": "2026-12-21T10:47:34.737266+00:00",
-      "selections": {
-        "home": 2.87,
-        "away": 1.4739
-      },
-      "overround_pct": 2.69
+      "overround_pct": 3.61
     }
   ],
   "limits": "Sem mercados de cartões/escanteios comprovados, sem volume de bolsa negociado em BRL, sem margem positiva garantida e sem execução."
