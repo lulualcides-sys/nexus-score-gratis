@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-21T00:40:59.341799+00:00",
+  "checked_at": "2026-12-21T06:30:21.216946+00:00",
   "boards_requested": 10,
   "boards_ok": 10,
   "priority_fixtures_seen": 4,
@@ -9,32 +9,7 @@
   "summary_checks": 0,
   "summary_with_prices": 0,
   "errors": [],
-  "missing_quote_fixtures": [
-    {
-      "fixture": "Rio Ave x Benfica",
-      "league": "por.1",
-      "kickoff": 1797878700,
-      "reason": "no_verified_public_1x2"
-    },
-    {
-      "fixture": "FC Famalicao x FC Porto",
-      "league": "por.1",
-      "kickoff": 1797885900,
-      "reason": "no_verified_public_1x2"
-    },
-    {
-      "fixture": "Chelsea x Aston Villa",
-      "league": "eng.1",
-      "kickoff": 1797883200,
-      "reason": "no_verified_public_1x2"
-    },
-    {
-      "fixture": "Athletic Club x Real Betis",
-      "league": "esp.1",
-      "kickoff": 1797883200,
-      "reason": "no_verified_public_1x2"
-    }
-  ],
+  "missing_quote_fixtures": [],
   "source": "ESPN public JSON scoreboard no key",
   "scope": "Independent source, no liquidity claim"
 }
