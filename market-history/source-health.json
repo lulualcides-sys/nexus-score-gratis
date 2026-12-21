@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-20T21:33:15.055556+00:00",
+  "checked_at": "2026-12-21T00:41:03.637647+00:00",
   "source_count": 5,
   "sources_ok": 4,
   "source_status": {
@@ -29,16 +29,16 @@
     },
     "tipsaudit": {
       "status": "ok",
-      "age_minutes": 0.1,
+      "age_minutes": 0.0,
       "odds_observed": 0,
       "source_file": "public-no-key/status.json"
     },
     "pinnacle": {
       "status": "partial_blocked",
-      "age_minutes": 130.1,
-      "odds_observed": 528,
+      "age_minutes": 13.4,
+      "odds_observed": 266,
       "source_file": "public-no-key/pinnacle-status.json",
-      "games_priced": 4,
+      "games_priced": 2,
       "denied_requests": 1
     }
   },

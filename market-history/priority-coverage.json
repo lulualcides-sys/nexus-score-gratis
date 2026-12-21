@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-20T21:33:13.015940+00:00",
+  "checked_at": "2026-12-21T00:41:01.933630+00:00",
   "horizon_hours": 48,
   "important_games": 4,
   "verified_bookmaker_games": 1,
@@ -21,14 +21,14 @@
     "new_verified_game": 1,
     "offers": 133,
     "market_families": {
-      "half_time": 3,
-      "first_half_team_goals": 4,
-      "first_half_handicap": 16,
-      "first_half_goals": 16,
       "match_odds": 6,
       "team_goals": 16,
       "asian_handicap": 34,
-      "total_goals": 38
+      "total_goals": 38,
+      "half_time": 3,
+      "first_half_team_goals": 4,
+      "first_half_handicap": 16,
+      "first_half_goals": 16
     }
   },
   "official_corners_cards": {
@@ -41,75 +41,106 @@
   },
   "book_quality": {
     "status": "fresh",
-    "bookmaker_snapshot_at": "2026-12-20T19:23:09.745191+00:00",
-    "complete_market_lines": 213,
+    "bookmaker_snapshot_at": "2026-12-21T00:27:36.904020+00:00",
+    "complete_market_lines": 112,
     "incomplete_market_lines": 0,
-    "odds_eligible_for_quality": 434,
+    "odds_eligible_for_quality": 228,
     "invalid_quote_records": 0,
     "families": {
       "asian_handicap": {
-        "games": 4,
-        "odds": 102,
-        "complete_lines": 51,
+        "games": 2,
+        "odds": 48,
+        "complete_lines": 24,
         "incomplete_lines": 0,
-        "median_overround_pct": 3.54
+        "median_overround_pct": 3.57
       },
       "first_half_goals": {
-        "games": 4,
-        "odds": 64,
-        "complete_lines": 32,
+        "games": 2,
+        "odds": 32,
+        "complete_lines": 16,
         "incomplete_lines": 0,
         "median_overround_pct": 5.0
       },
       "first_half_handicap": {
-        "games": 4,
-        "odds": 50,
-        "complete_lines": 25,
+        "games": 2,
+        "odds": 26,
+        "complete_lines": 13,
         "incomplete_lines": 0,
-        "median_overround_pct": 4.06
+        "median_overround_pct": 4.03
       },
       "first_half_team_goals": {
-        "games": 4,
-        "odds": 16,
-        "complete_lines": 8,
+        "games": 2,
+        "odds": 8,
+        "complete_lines": 4,
         "incomplete_lines": 0,
-        "median_overround_pct": 5.2
+        "median_overround_pct": 5.29
       },
       "half_time": {
-        "games": 4,
-        "odds": 12,
-        "complete_lines": 4,
+        "games": 2,
+        "odds": 6,
+        "complete_lines": 2,
         "incomplete_lines": 0,
-        "median_overround_pct": 4.22
+        "median_overround_pct": 3.95
       },
       "match_odds": {
-        "games": 4,
-        "odds": 12,
-        "complete_lines": 4,
+        "games": 2,
+        "odds": 6,
+        "complete_lines": 2,
         "incomplete_lines": 0,
-        "median_overround_pct": 2.79
+        "median_overround_pct": 3.1
       },
       "team_goals": {
-        "games": 4,
-        "odds": 54,
-        "complete_lines": 27,
+        "games": 2,
+        "odds": 28,
+        "complete_lines": 14,
         "incomplete_lines": 0,
-        "median_overround_pct": 5.72
+        "median_overround_pct": 5.18
       },
       "total_goals": {
-        "games": 4,
-        "odds": 124,
-        "complete_lines": 62,
+        "games": 2,
+        "odds": 74,
+        "complete_lines": 37,
         "incomplete_lines": 0,
-        "median_overround_pct": 4.55
+        "median_overround_pct": 4.59
       }
     }
   },
   "price_movements": {
     "status": "fresh",
-    "selections_with_changes": 0,
-    "historical_snapshots": 11,
-    "top_changes": []
+    "selections_with_changes": 43,
+    "historical_snapshots": 13,
+    "top_changes": [
+      {
+        "home": "Chelsea",
+        "away": "Aston Villa",
+        "market_family": "asian_handicap",
+        "raw_market_key": "s;0;s;-0.25",
+        "selection": "home",
+        "first_odds": 1.8333,
+        "last_odds": 1.8547,
+        "implied_probability_change_pp": -0.629
+      },
+      {
+        "home": "Chelsea",
+        "away": "Aston Villa",
+        "market_family": "asian_handicap",
+        "raw_market_key": "s;0;s;-0.75",
+        "selection": "away",
+        "first_odds": 1.625,
+        "last_odds": 1.6098,
+        "implied_probability_change_pp": 0.581
+      },
+      {
+        "home": "Chelsea",
+        "away": "Aston Villa",
+        "market_family": "first_half_handicap",
+        "raw_market_key": "s;1;s;-0.25",
+        "selection": "away",
+        "first_odds": 1.7576,
+        "last_odds": 1.7407,
+        "implied_probability_change_pp": 0.552
+      }
+    ]
   },
   "priority_fixtures": [
     {
@@ -153,9 +184,9 @@
       "boxscore_stats_source": "",
       "indicative_bookmaker_quotes": [],
       "fair_odds_modelled": {
-        "home": 1.95,
-        "draw": 4.19,
-        "away": 4.03
+        "home": 1.97,
+        "draw": 4.13,
+        "away": 4.01
       },
       "tipsaudit_source_url": "https://tipsaudit.com/match/26033/athletic-club-vs-real-betis-2026-12-21",
       "tipsaudit_id": "26033",
