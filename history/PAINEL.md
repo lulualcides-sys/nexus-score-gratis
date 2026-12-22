@@ -2,21 +2,24 @@
 
 **CONFIDENCIAL:** este painel inclui dados financeiros. Mantenha o repositório GitHub privado.
 
-Atualizado pelo GitHub Actions. Último status da coleta: **2026-12-21T22:37:59.782355+00:00**.
+Atualizado pelo GitHub Actions. Último status da coleta: **2026-12-22T03:55:07.462000+00:00**.
 
-Fontes da última execução: **ESPN**. Jogos ao vivo encontrados: **1**.
+Fontes da última execução: **ESPN**. Jogos ao vivo encontrados: **0**.
 
 **Importante:** odds 1X2 reais podem ser salvas por outro módulo; sinais EV+ só existem quando há modelo com dados anteriores ao jogo. P/L da Bolsa é histórico independente, não resultado dos sinais.
 
 | Dia | Partida | Placar | Pressão (minutos) | Scouts/mercados observáveis |
 |---|---|---|---:|---|
+| 2026-12-22 | Mansfield Town × Leyton Orient | 0-0 | 0 | Match Odds 1X2: Casa 2,05, Empate 3,70, Fora 3,35 |
+| 2026-12-22 | Sporting CP × Estoril | 0-0 | 0 | Match Odds 1X2: Casa 1,18, Empate 8,00, Fora 12,00 |
+| 2026-12-22 | Braga × Académico de Viseu | 0-0 | 0 | Match Odds 1X2: Casa 1,39, Empate 4,80, Fora 7,50 |
 | 2026-12-21 | Chelsea × Aston Villa | 0-2 | 0 | Chutes no alvo: 5.0×3.0; Match Odds 1X2: Casa 2,05, Empate 3,90, Fora 3,30 |
 | 2026-12-21 | Athletic Club × Real Betis | 2-1 | 0 | Chutes no alvo: 4.0×4.0; Match Odds 1X2: Casa 1,91, Empate 3,85, Fora 3,75 |
 | 2026-12-21 | RC Celta Fortuna × Eldense | 1-3 | 0 | Chutes no alvo: 2.0×4.0 |
 | 2026-12-21 | Al Riyadh × Al Hilal | 0-4 | 0 | Chutes no alvo: 3.0×13.0; Match Odds 1X2: Casa 21,00, Empate 12,00, Fora 1,08 |
 | 2026-12-21 | Al Ittihad × Al Shabab | 4-4 | 0 | Chutes no alvo: 10.0×5.0; Match Odds 1X2: Casa 2,15, Empate 3,80, Fora 3,05 |
 | 2026-12-21 | Rio Ave × Benfica | 2-5 | 0 | Chutes no alvo: 3.0×9.0; Match Odds 1X2: Casa 17,00, Empate 10,00, Fora 1,11 |
-| 2026-12-21 | FC Famalicao × FC Porto | 3-4 | 0 | Chutes no alvo: 4.0×8.0; Match Odds 1X2: Casa 7,50, Empate 4,70, Fora 1,41 |
+| 2026-12-21 | FC Famalicao × FC Porto | 3-4 | 0 | Chutes no alvo: 4.0×9.0; Match Odds 1X2: Casa 7,50, Empate 4,70, Fora 1,41 |
 | 2026-12-21 | Trabzonspor × Kocaelispor | 0-1 | 0 | Chutes no alvo: 4.0×4.0; Match Odds 1X2: Casa 1,48, Empate 4,60, Fora 6,00 |
 | 2026-12-20 | KVC Westerlo × KAA Gent | 3-2 | 0 | Chutes no alvo: 8.0×10.0; Match Odds 1X2: Casa 2,90, Empate 3,55, Fora 2,30 |
 | 2026-12-20 | Union St.-Gilloise × Club Brugge | 2-2 | 0 | Chutes no alvo: 8.0×2.0; Match Odds 1X2: Casa 2,20, Empate 3,80, Fora 2,95 |
@@ -137,9 +140,6 @@ Fontes da última execução: **ESPN**. Jogos ao vivo encontrados: **1**.
 | 2026-12-19 | Juve Stabia × Mantova | 1-2 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2026-12-19 | Empoli × Sampdoria | 2-0 | 0 | Chutes no alvo: 5.0×3.0 |
 | 2026-12-19 | Carrarese × US Avellino | 1-1 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-19 | Benevento × Pisa | 4-1 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-19 | Ascoli × Modena | 0-2 | 0 | Chutes no alvo: 1.0×2.0; Match Odds 1X2: Casa 3,30, Empate 3,30, Fora 2,20 |
-| 2026-12-19 | Avispa Fukuoka × Shimizu S-Pulse | 1-1 | 0 | Chutes no alvo: 2.0×4.0 |
 
 ## P/L real por mercado — Bolsa de Aposta
 
@@ -169,7 +169,7 @@ Ainda sem snapshot de operacoes importadas. Nenhum resultado inferido.
 ## Análise descritiva de alertas — janela de 10 minutos
 
 **Observações:** 12069 | **Jogos distintos:** 3820 | **Resultados verificáveis:** 6629 | **Com gol:** 2601 | **Sem gol:** 4028 | **Taxa observada:** 39.2%.
-**Evolução da amostra:** 63 datas com coletas | 103 pendentes | 2293 indeterminados | 3044 incompletos.
+**Evolução da amostra:** 63 datas com coletas | 102 pendentes | 2293 indeterminados | 3045 incompletos.
 Taxa descritiva de observações; sinais dentro da mesma partida podem ser correlacionados. Sem odds de entrada e resultados individuais, não calcular lucro real em unidades.
 
 ### Tipo de sinal
@@ -262,13 +262,13 @@ Taxa descritiva de observações; sinais dentro da mesma partida podem ser corre
 
 ## Alertas automáticos do NEXUS Original 5.29 — execução na nuvem
 
-**Registros:** 12069 | **Jogos monitorados:** 176 | **Ao vivo:** 1 | **Termômetros recentes:** 0.
+**Registros:** 12069 | **Jogos monitorados:** 154 | **Ao vivo:** 0 | **Termômetros recentes:** 0.
 
 Regra proveniente do motor 5.29; scouts acumulados são fotografias, não o minuto real de um lance. Nenhuma odd ao vivo ou EV+ é deduzida de pressão. Registro com PC desligado: GitHub Actions.
 
 | Momento UTC | Partida | Equipe | Regra / origem | Gol 5min | Gol 10min | Gol 15min | EV+ |
 |---|---|---|---|---|---|---|---|
-| 2026-12-21T22:38:13.361305+00:00 | FC Famalicao × FC Porto | FC Porto (90') | 🎯 chutes_no_alvo_5 · scout acumulado | pendente | pendente | pendente | indisponível |
+| 2026-12-21T22:38:13.361305+00:00 | FC Famalicao × FC Porto | FC Porto (90') | 🎯 chutes_no_alvo_5 · scout acumulado | janela_incompleta | janela_incompleta | janela_incompleta | indisponível |
 | 2026-12-20T20:45:27.305873+00:00 | Estrela × Maritimo | Estrela (79') | 🎯 chutes_no_alvo_5 · scout acumulado | sem_gol_confirmado | sem_gol_confirmado | janela_incompleta | indisponível |
 | 2026-12-20T20:03:03.816362+00:00 | KVC Westerlo × KAA Gent | KVC Westerlo (88') | 🎯 chutes_no_alvo_5 · scout acumulado | janela_incompleta | janela_incompleta | janela_incompleta | indisponível |
 | 2026-12-20T16:08:06.306826+00:00 | SC Freiburg × VfB Stuttgart | SC Freiburg (78') | 🎯 chutes_no_alvo_5 · scout acumulado | indeterminado | indeterminado | janela_incompleta | indisponível |
@@ -371,8 +371,8 @@ Regra proveniente do motor 5.29; scouts acumulados são fotografias, não o minu
 
 ## Odds verificadas e EV+ experimental
 
-Jogos com odds registradas nos ultimos dias: **112**.
-Novas cotacoes capturadas na ultima execucao: **0**.
+Jogos com odds registradas nos ultimos dias: **93**.
+Novas cotacoes capturadas na ultima execucao: **9**.
 Sinais pendentes: **0**. Sinais liquidados: **0**. Acertos entre liquidados: **0**.
 Um EV+ estimado nao garante lucro; sem odds e probabilidade validas nenhum sinal e fabricado.
 
