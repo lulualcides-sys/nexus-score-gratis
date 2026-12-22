@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-22T10:25:19.758739+00:00",
-  "bookmaker_snapshot_at": "2026-12-22T10:25:19.524343+00:00",
+  "checked_at": "2026-12-22T19:26:31.932715+00:00",
+  "bookmaker_snapshot_at": "2026-12-22T19:26:31.590818+00:00",
   "status": "fresh",
   "matches_catalogued": 1,
   "matches_with_priced_markets": 1,
-  "odds_eligible_for_quality": 116,
+  "odds_eligible_for_quality": 114,
   "invalid_quote_records": 2,
-  "complete_market_lines": 57,
+  "complete_market_lines": 56,
   "incomplete_market_lines": 0,
   "families": {
     "asian_handicap": {
@@ -22,35 +22,35 @@
       "odds": 16,
       "complete_lines": 8,
       "incomplete_lines": 0,
-      "median_overround_pct": 5.03
+      "median_overround_pct": 5.02
     },
     "first_half_handicap": {
       "games": 1,
-      "odds": 14,
-      "complete_lines": 7,
+      "odds": 12,
+      "complete_lines": 6,
       "incomplete_lines": 0,
-      "median_overround_pct": 4.12
+      "median_overround_pct": 4.09
     },
     "first_half_team_goals": {
       "games": 1,
       "odds": 4,
       "complete_lines": 2,
       "incomplete_lines": 0,
-      "median_overround_pct": 5.33
+      "median_overround_pct": 5.28
     },
     "half_time": {
       "games": 1,
       "odds": 3,
       "complete_lines": 1,
       "incomplete_lines": 0,
-      "median_overround_pct": 3.94
+      "median_overround_pct": 4.03
     },
     "match_odds": {
       "games": 1,
       "odds": 3,
       "complete_lines": 1,
       "incomplete_lines": 0,
-      "median_overround_pct": 3.23
+      "median_overround_pct": 3.37
     },
     "team_goals": {
       "games": 1,
@@ -64,7 +64,7 @@
       "odds": 36,
       "complete_lines": 18,
       "incomplete_lines": 0,
-      "median_overround_pct": 4.49
+      "median_overround_pct": 4.81
     }
   },
   "examples": [
@@ -73,61 +73,61 @@
       "market_family": "match_odds",
       "raw_market_key": "s;0;m",
       "line_from_market_key": "s;0;m",
-      "observed_at": "2026-12-22T10:25:19.524343+00:00",
+      "observed_at": "2026-12-22T19:26:31.590818+00:00",
       "selections": {
-        "home": 1.7407,
-        "away": 4.46,
-        "draw": 4.28
+        "home": 1.7692,
+        "away": 4.43,
+        "draw": 4.12
       },
-      "overround_pct": 3.23
+      "overround_pct": 3.37
     },
     {
       "fixture": "Internazionale x Lazio",
       "market_family": "asian_handicap",
       "raw_market_key": "s;0;s;-0.75",
       "line_from_market_key": "s;0;s;-0.75",
-      "observed_at": "2026-12-22T10:25:19.524343+00:00",
+      "observed_at": "2026-12-22T19:26:31.590818+00:00",
       "selections": {
-        "home": 1.9259,
-        "away": 1.9804
+        "home": 1.9709,
+        "away": 1.9346
       },
-      "overround_pct": 2.42
+      "overround_pct": 2.43
     },
     {
       "fixture": "Internazionale x Lazio",
       "market_family": "asian_handicap",
       "raw_market_key": "s;0;s;-1.75",
       "line_from_market_key": "s;0;s;-1.75",
-      "observed_at": "2026-12-22T10:25:19.524343+00:00",
+      "observed_at": "2026-12-22T19:26:31.590818+00:00",
       "selections": {
-        "home": 3.39,
-        "away": 1.3497
+        "home": 3.48,
+        "away": 1.3356
       },
-      "overround_pct": 3.59
+      "overround_pct": 3.61
     },
     {
       "fixture": "Internazionale x Lazio",
       "market_family": "asian_handicap",
       "raw_market_key": "s;0;s;-1.5",
       "line_from_market_key": "s;0;s;-1.5",
-      "observed_at": "2026-12-22T10:25:19.524343+00:00",
+      "observed_at": "2026-12-22T19:26:31.590818+00:00",
       "selections": {
-        "home": 2.8,
-        "away": 1.4717
+        "home": 2.87,
+        "away": 1.4545
       },
-      "overround_pct": 3.66
+      "overround_pct": 3.6
     },
     {
       "fixture": "Internazionale x Lazio",
       "market_family": "asian_handicap",
       "raw_market_key": "s;0;s;-1.25",
       "line_from_market_key": "s;0;s;-1.25",
-      "observed_at": "2026-12-22T10:25:19.524343+00:00",
+      "observed_at": "2026-12-22T19:26:31.590818+00:00",
       "selections": {
-        "home": 2.51,
-        "away": 1.578
+        "home": 2.58,
+        "away": 1.5525
       },
-      "overround_pct": 3.21
+      "overround_pct": 3.17
     }
   ],
   "limits": "Sem mercados de cartões/escanteios comprovados, sem volume de bolsa negociado em BRL, sem margem positiva garantida e sem execução."
