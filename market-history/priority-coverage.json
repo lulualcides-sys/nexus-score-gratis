@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-22T10:57:23.203451+00:00",
+  "checked_at": "2026-12-22T17:58:19.667987+00:00",
   "horizon_hours": 48,
   "important_games": 2,
   "verified_bookmaker_games": 2,
@@ -16,7 +16,7 @@
     "new_priority": 0
   },
   "pinnacle_guest": {
-    "status": "checked",
+    "status": "stale",
     "matched": 0,
     "new_verified_game": 0,
     "offers": 0,
@@ -31,76 +31,10 @@
     "liquidity_verified": false
   },
   "book_quality": {
-    "status": "fresh",
-    "bookmaker_snapshot_at": "2026-12-22T10:25:19.524343+00:00",
-    "complete_market_lines": 57,
-    "incomplete_market_lines": 0,
-    "odds_eligible_for_quality": 116,
-    "invalid_quote_records": 2,
-    "families": {
-      "asian_handicap": {
-        "games": 1,
-        "odds": 26,
-        "complete_lines": 13,
-        "incomplete_lines": 0,
-        "median_overround_pct": 3.59
-      },
-      "first_half_goals": {
-        "games": 1,
-        "odds": 16,
-        "complete_lines": 8,
-        "incomplete_lines": 0,
-        "median_overround_pct": 5.03
-      },
-      "first_half_handicap": {
-        "games": 1,
-        "odds": 14,
-        "complete_lines": 7,
-        "incomplete_lines": 0,
-        "median_overround_pct": 4.12
-      },
-      "first_half_team_goals": {
-        "games": 1,
-        "odds": 4,
-        "complete_lines": 2,
-        "incomplete_lines": 0,
-        "median_overround_pct": 5.33
-      },
-      "half_time": {
-        "games": 1,
-        "odds": 3,
-        "complete_lines": 1,
-        "incomplete_lines": 0,
-        "median_overround_pct": 3.94
-      },
-      "match_odds": {
-        "games": 1,
-        "odds": 3,
-        "complete_lines": 1,
-        "incomplete_lines": 0,
-        "median_overround_pct": 3.23
-      },
-      "team_goals": {
-        "games": 1,
-        "odds": 14,
-        "complete_lines": 7,
-        "incomplete_lines": 0,
-        "median_overround_pct": 5.25
-      },
-      "total_goals": {
-        "games": 1,
-        "odds": 36,
-        "complete_lines": 18,
-        "incomplete_lines": 0,
-        "median_overround_pct": 4.49
-      }
-    }
+    "status": "stale"
   },
   "price_movements": {
-    "status": "fresh",
-    "selections_with_changes": 0,
-    "historical_snapshots": 1,
-    "top_changes": []
+    "status": "stale"
   },
   "priority_fixtures": [
     {
@@ -113,7 +47,7 @@
       "data_sources": [
         "ESPN"
       ],
-      "verified_quotes": 7,
+      "verified_quotes": 44,
       "observed_corner_counts": false,
       "observed_card_counts": false,
       "observed_shots_on_counts": false,
@@ -135,7 +69,7 @@
       "data_sources": [
         "ESPN"
       ],
-      "verified_quotes": 4,
+      "verified_quotes": 7,
       "observed_corner_counts": false,
       "observed_card_counts": false,
       "observed_shots_on_counts": false,
