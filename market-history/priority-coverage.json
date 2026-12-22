@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-22T03:54:49.312949+00:00",
+  "checked_at": "2026-12-22T10:57:23.203451+00:00",
   "horizon_hours": 48,
   "important_games": 2,
-  "verified_bookmaker_games": 0,
+  "verified_bookmaker_games": 2,
   "indicative_only_games": 0,
-  "missing_bookmaker_price_games": 2,
+  "missing_bookmaker_price_games": 0,
   "games_with_corners_stats": 0,
   "games_with_yellow_cards_stats": 0,
   "games_with_shots_on_target_stats": 0,
@@ -32,106 +32,75 @@
   },
   "book_quality": {
     "status": "fresh",
-    "bookmaker_snapshot_at": "2026-12-22T02:43:09.382983+00:00",
-    "complete_market_lines": 51,
+    "bookmaker_snapshot_at": "2026-12-22T10:25:19.524343+00:00",
+    "complete_market_lines": 57,
     "incomplete_market_lines": 0,
-    "odds_eligible_for_quality": 104,
+    "odds_eligible_for_quality": 116,
     "invalid_quote_records": 2,
     "families": {
       "asian_handicap": {
         "games": 1,
-        "odds": 24,
-        "complete_lines": 12,
+        "odds": 26,
+        "complete_lines": 13,
         "incomplete_lines": 0,
-        "median_overround_pct": 4.02
+        "median_overround_pct": 3.59
       },
       "first_half_goals": {
         "games": 1,
         "odds": 16,
         "complete_lines": 8,
         "incomplete_lines": 0,
-        "median_overround_pct": 5.45
+        "median_overround_pct": 5.03
       },
       "first_half_handicap": {
         "games": 1,
         "odds": 14,
         "complete_lines": 7,
         "incomplete_lines": 0,
-        "median_overround_pct": 4.49
+        "median_overround_pct": 4.12
       },
       "first_half_team_goals": {
         "games": 1,
         "odds": 4,
         "complete_lines": 2,
         "incomplete_lines": 0,
-        "median_overround_pct": 5.71
+        "median_overround_pct": 5.33
       },
       "half_time": {
         "games": 1,
         "odds": 3,
         "complete_lines": 1,
         "incomplete_lines": 0,
-        "median_overround_pct": 4.6
+        "median_overround_pct": 3.94
       },
       "match_odds": {
         "games": 1,
         "odds": 3,
         "complete_lines": 1,
         "incomplete_lines": 0,
-        "median_overround_pct": 3.92
+        "median_overround_pct": 3.23
       },
       "team_goals": {
         "games": 1,
-        "odds": 12,
-        "complete_lines": 6,
+        "odds": 14,
+        "complete_lines": 7,
         "incomplete_lines": 0,
-        "median_overround_pct": 5.64
+        "median_overround_pct": 5.25
       },
       "total_goals": {
         "games": 1,
-        "odds": 28,
-        "complete_lines": 14,
+        "odds": 36,
+        "complete_lines": 18,
         "incomplete_lines": 0,
-        "median_overround_pct": 4.55
+        "median_overround_pct": 4.49
       }
     }
   },
   "price_movements": {
     "status": "fresh",
-    "selections_with_changes": 93,
-    "historical_snapshots": 4,
-    "top_changes": [
-      {
-        "home": "Internazionale",
-        "away": "Lazio",
-        "market_family": "unclassified",
-        "raw_market_key": "s;8;m",
-        "selection": "home",
-        "first_odds": 1.3436,
-        "last_odds": 1.4167,
-        "implied_probability_change_pp": -3.84
-      },
-      {
-        "home": "Internazionale",
-        "away": "Lazio",
-        "market_family": "unclassified",
-        "raw_market_key": "s;8;m",
-        "selection": "away",
-        "first_odds": 3.27,
-        "last_odds": 2.91,
-        "implied_probability_change_pp": 3.783
-      },
-      {
-        "home": "Internazionale",
-        "away": "Lazio",
-        "market_family": "team_goals",
-        "raw_market_key": "s;0;tt;0.5;away",
-        "selection": "under",
-        "first_odds": 2.99,
-        "last_odds": 3.27,
-        "implied_probability_change_pp": -2.864
-      }
-    ]
+    "selections_with_changes": 0,
+    "historical_snapshots": 1,
+    "top_changes": []
   },
   "priority_fixtures": [
     {
@@ -144,7 +113,7 @@
       "data_sources": [
         "ESPN"
       ],
-      "verified_quotes": 0,
+      "verified_quotes": 7,
       "observed_corner_counts": false,
       "observed_card_counts": false,
       "observed_shots_on_counts": false,
@@ -154,7 +123,7 @@
       "tipsaudit_source_url": null,
       "tipsaudit_id": null,
       "source_confirmed": "NEXUS or ESPN",
-      "coverage": "no_bookmaker_price"
+      "coverage": "verified_price"
     },
     {
       "home": "Sporting CP",
@@ -166,7 +135,7 @@
       "data_sources": [
         "ESPN"
       ],
-      "verified_quotes": 0,
+      "verified_quotes": 4,
       "observed_corner_counts": false,
       "observed_card_counts": false,
       "observed_shots_on_counts": false,
@@ -176,52 +145,9 @@
       "tipsaudit_source_url": null,
       "tipsaudit_id": null,
       "source_confirmed": "NEXUS or ESPN",
-      "coverage": "no_bookmaker_price"
+      "coverage": "verified_price"
     }
   ],
-  "top_missing": [
-    {
-      "home": "Braga",
-      "away": "Académico de Viseu",
-      "league": "Liga Portugal",
-      "league_code": "por.1",
-      "kickoff_unix": 1797965100.0,
-      "phase": "scheduled",
-      "data_sources": [
-        "ESPN"
-      ],
-      "verified_quotes": 0,
-      "observed_corner_counts": false,
-      "observed_card_counts": false,
-      "observed_shots_on_counts": false,
-      "boxscore_stats_source": "",
-      "indicative_bookmaker_quotes": [],
-      "tipsaudit_source_url": null,
-      "tipsaudit_id": null,
-      "source_confirmed": "NEXUS or ESPN",
-      "coverage": "no_bookmaker_price"
-    },
-    {
-      "home": "Sporting CP",
-      "away": "Estoril",
-      "league": "Liga Portugal",
-      "league_code": "por.1",
-      "kickoff_unix": 1797972300.0,
-      "phase": "scheduled",
-      "data_sources": [
-        "ESPN"
-      ],
-      "verified_quotes": 0,
-      "observed_corner_counts": false,
-      "observed_card_counts": false,
-      "observed_shots_on_counts": false,
-      "boxscore_stats_source": "",
-      "indicative_bookmaker_quotes": [],
-      "tipsaudit_source_url": null,
-      "tipsaudit_id": null,
-      "source_confirmed": "NEXUS or ESPN",
-      "coverage": "no_bookmaker_price"
-    }
-  ],
+  "top_missing": [],
   "explanation": "Verified: timestamped source bookmaker quote. Indicative: bookmaker price from third party without origin timestamp; not accepted as executable odd. Missing: do not invent quote. No volume >3000 BRL inferred."
 }
