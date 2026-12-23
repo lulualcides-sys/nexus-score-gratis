@@ -2,7 +2,7 @@
 
 **CONFIDENCIAL:** este painel inclui dados financeiros. Mantenha o repositório GitHub privado.
 
-Atualizado pelo GitHub Actions. Último status da coleta: **2026-12-23T14:52:53.328002+00:00**.
+Atualizado pelo GitHub Actions. Último status da coleta: **2026-12-23T20:39:52.272154+00:00**.
 
 Fontes da última execução: **ESPN**. Jogos ao vivo encontrados: **0**.
 
@@ -10,7 +10,7 @@ Fontes da última execução: **ESPN**. Jogos ao vivo encontrados: **0**.
 
 | Dia | Partida | Placar | Pressão (minutos) | Scouts/mercados observáveis |
 |---|---|---|---:|---|
-| 2026-12-23 | Olympiacos × AEK Athens | 0-0 | 0 | Match Odds 1X2: Casa 1,87, Empate 3,65, Fora 4,00 |
+| 2026-12-23 | Olympiacos × AEK Athens | 1-1 | 0 | Chutes no alvo: 4.0×4.0; Match Odds 1X2: Casa 1,87, Empate 3,65, Fora 4,00 |
 | 2026-12-22 | Mansfield Town × Leyton Orient | 1-1 | 0 | Chutes no alvo: 5.0×5.0; Match Odds 1X2: Casa 2,05, Empate 3,70, Fora 3,35 |
 | 2026-12-22 | Sporting CP × Estoril | 3-1 | 0 | Chutes no alvo: 7.0×4.0; Match Odds 1X2: Casa 1,18, Empate 8,00, Fora 12,00 |
 | 2026-12-22 | Braga × Académico de Viseu | 3-2 | 0 | Chutes no alvo: 8.0×3.0; Match Odds 1X2: Casa 1,39, Empate 4,80, Fora 7,50 |
