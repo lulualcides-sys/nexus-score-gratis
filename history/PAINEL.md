@@ -2,17 +2,17 @@
 
 **CONFIDENCIAL:** este painel inclui dados financeiros. Mantenha o repositório GitHub privado.
 
-Atualizado pelo GitHub Actions. Último status da coleta: **2026-12-22T19:17:44.385767+00:00**.
+Atualizado pelo GitHub Actions. Último status da coleta: **2026-12-23T00:27:51.044484+00:00**.
 
-Fontes da última execução: **ESPN**. Jogos ao vivo encontrados: **1**.
+Fontes da última execução: **ESPN**. Jogos ao vivo encontrados: **0**.
 
 **Importante:** odds 1X2 reais podem ser salvas por outro módulo; sinais EV+ só existem quando há modelo com dados anteriores ao jogo. P/L da Bolsa é histórico independente, não resultado dos sinais.
 
 | Dia | Partida | Placar | Pressão (minutos) | Scouts/mercados observáveis |
 |---|---|---|---:|---|
-| 2026-12-22 | Mansfield Town × Leyton Orient | 0-0 | 0 | Match Odds 1X2: Casa 2,05, Empate 3,70, Fora 3,35 |
-| 2026-12-22 | Sporting CP × Estoril | 0-0 | 0 | Match Odds 1X2: Casa 1,18, Empate 8,00, Fora 12,00 |
-| 2026-12-22 | Braga × Académico de Viseu | 0-0 | 0 | Chutes no alvo: 2.0×0.0; Match Odds 1X2: Casa 1,39, Empate 4,80, Fora 7,50 |
+| 2026-12-22 | Mansfield Town × Leyton Orient | 1-1 | 0 | Chutes no alvo: 5.0×5.0; Match Odds 1X2: Casa 2,05, Empate 3,70, Fora 3,35 |
+| 2026-12-22 | Sporting CP × Estoril | 3-1 | 0 | Chutes no alvo: 7.0×4.0; Match Odds 1X2: Casa 1,18, Empate 8,00, Fora 12,00 |
+| 2026-12-22 | Braga × Académico de Viseu | 3-2 | 0 | Chutes no alvo: 8.0×3.0; Match Odds 1X2: Casa 1,39, Empate 4,80, Fora 7,50 |
 | 2026-12-21 | Chelsea × Aston Villa | 0-2 | 0 | Chutes no alvo: 5.0×3.0; Match Odds 1X2: Casa 2,05, Empate 3,90, Fora 3,30 |
 | 2026-12-21 | Athletic Club × Real Betis | 2-1 | 0 | Chutes no alvo: 4.0×4.0; Match Odds 1X2: Casa 1,91, Empate 3,85, Fora 3,75 |
 | 2026-12-21 | RC Celta Fortuna × Eldense | 1-3 | 0 | Chutes no alvo: 2.0×4.0 |
@@ -262,7 +262,7 @@ Taxa descritiva de observações; sinais dentro da mesma partida podem ser corre
 
 ## Alertas automáticos do NEXUS Original 5.29 — execução na nuvem
 
-**Registros:** 12069 | **Jogos monitorados:** 154 | **Ao vivo:** 1 | **Termômetros recentes:** 0.
+**Registros:** 12069 | **Jogos monitorados:** 154 | **Ao vivo:** 0 | **Termômetros recentes:** 0.
 
 Regra proveniente do motor 5.29; scouts acumulados são fotografias, não o minuto real de um lance. Nenhuma odd ao vivo ou EV+ é deduzida de pressão. Registro com PC desligado: GitHub Actions.
 
