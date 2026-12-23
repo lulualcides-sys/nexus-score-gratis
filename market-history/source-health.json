@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-23T03:19:03.424583+00:00",
+  "checked_at": "2026-12-23T10:45:26.362475+00:00",
   "source_count": 5,
   "sources_ok": 5,
   "source_status": {
     "nexus": {
       "status": "ok",
       "age_minutes": 0.1,
-      "odds_observed": 444,
+      "odds_observed": 156,
       "source_file": "status.json"
     },
     "espn_priority": {
@@ -29,13 +29,13 @@
     },
     "tipsaudit": {
       "status": "ok",
-      "age_minutes": 0.0,
+      "age_minutes": 0.1,
       "odds_observed": 0,
       "source_file": "public-no-key/status.json"
     },
     "pinnacle": {
       "status": "ok",
-      "age_minutes": 111.2,
+      "age_minutes": 25.8,
       "odds_observed": 0,
       "source_file": "public-no-key/pinnacle-status.json",
       "games_priced": 0,
