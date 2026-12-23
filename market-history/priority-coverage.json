@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-23T17:38:46.259224+00:00",
+  "checked_at": "2026-12-23T22:19:11.860842+00:00",
   "horizon_hours": 48,
   "important_games": 0,
   "verified_bookmaker_games": 0,
@@ -16,7 +16,7 @@
     "new_priority": 0
   },
   "pinnacle_guest": {
-    "status": "stale",
+    "status": "checked",
     "matched": 0,
     "new_verified_game": 0,
     "offers": 0,
@@ -31,10 +31,76 @@
     "liquidity_verified": false
   },
   "book_quality": {
-    "status": "stale"
+    "status": "fresh",
+    "bookmaker_snapshot_at": "2026-12-23T19:05:28.729274+00:00",
+    "complete_market_lines": 295,
+    "incomplete_market_lines": 0,
+    "odds_eligible_for_quality": 602,
+    "invalid_quote_records": 0,
+    "families": {
+      "asian_handicap": {
+        "games": 6,
+        "odds": 128,
+        "complete_lines": 64,
+        "incomplete_lines": 0,
+        "median_overround_pct": 3.49
+      },
+      "first_half_goals": {
+        "games": 6,
+        "odds": 96,
+        "complete_lines": 48,
+        "incomplete_lines": 0,
+        "median_overround_pct": 5.04
+      },
+      "first_half_handicap": {
+        "games": 6,
+        "odds": 76,
+        "complete_lines": 38,
+        "incomplete_lines": 0,
+        "median_overround_pct": 4.02
+      },
+      "first_half_team_goals": {
+        "games": 6,
+        "odds": 24,
+        "complete_lines": 12,
+        "incomplete_lines": 0,
+        "median_overround_pct": 5.24
+      },
+      "half_time": {
+        "games": 6,
+        "odds": 18,
+        "complete_lines": 6,
+        "incomplete_lines": 0,
+        "median_overround_pct": 3.95
+      },
+      "match_odds": {
+        "games": 6,
+        "odds": 18,
+        "complete_lines": 6,
+        "incomplete_lines": 0,
+        "median_overround_pct": 3.15
+      },
+      "team_goals": {
+        "games": 6,
+        "odds": 74,
+        "complete_lines": 37,
+        "incomplete_lines": 0,
+        "median_overround_pct": 5.13
+      },
+      "total_goals": {
+        "games": 6,
+        "odds": 168,
+        "complete_lines": 84,
+        "incomplete_lines": 0,
+        "median_overround_pct": 4.1
+      }
+    }
   },
   "price_movements": {
-    "status": "stale"
+    "status": "fresh",
+    "selections_with_changes": 0,
+    "historical_snapshots": 6,
+    "top_changes": []
   },
   "priority_fixtures": [],
   "top_missing": [],
