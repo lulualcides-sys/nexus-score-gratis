@@ -24,6 +24,7 @@ on:
       - "espn_scoreboard_odds.py"
       - "the_odds_api_source.py"
       - "api_football_odds.py"
+      - "api_football_probe.py"
       - "oddspapi_odds.py"
       - "oddspapi_historical.py"
       - "source_health.py"
@@ -92,6 +93,12 @@ jobs:
           except (URLError, TimeoutError, ValueError, TypeError):
               print('ODDSPAPI_DIAG: request_unavailable_or_invalid_response')
           PY
+      - name: Diagnosticar API-Football (somente fora do agendamento)
+        if: github.event_name != 'schedule'
+        continue-on-error: true
+        env:
+          NEXUS_API_FOOTBALL_KEY: ${{ secrets.NEXUS_API_FOOTBALL_KEY }}
+        run: python3 api_football_probe.py
       - name: Validar rotina
         run: |
           python3 -m py_compile market_evidence.py odds_slots.py oddspapi_odds.py oddspapi_historical.py source_health.py binary_market_validation.py model_validation.py api_football_odds.py pregame_audit.py signal_registry.py pregame_refresh.py sofascore_odds.py espn_scoreboard_odds.py the_odds_api_source.py pregame_refresh_quotes.py standings_context.py coletar.py web_export.py odds_fixture_bridge.py scout_snapshots.py live_momentum.py activity_timeline.py
