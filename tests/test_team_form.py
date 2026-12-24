@@ -88,8 +88,9 @@ class TeamFormTests(unittest.TestCase):
 
     def test_exact_three_calendar_days_window_present(self):
         from pathlib import Path
-        script=Path(x.__file__).read_text(encoding='utf-8')
-        self.assertIn('for i in range(3)',script)
+        hoje=datetime(2026,12,24).date()
+        self.assertLessEqual({'2026-12-24','2026-12-23','2026-12-22'},x.export_days(hoje))
+        self.assertNotIn('2026-12-21',x.export_days(hoje))
         script=Path(f.__file__).read_text(encoding='utf-8')
         self.assertIn('WINDOW_DAYS = 3',script)
 

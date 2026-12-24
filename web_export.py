@@ -1005,9 +1005,14 @@ def make_listing(rows,exported_at,collector):
             'collector':collector,'games':games}
 
 
+def export_days(today):
+    """Dois dias anteriores, hoje e os dois próximos (abas de agenda do site)."""
+    return {(today+timedelta(days=i)).isoformat() for i in range(-2,3)}
+
+
 def main():
     today=datetime.now(BR).date()
-    days={(today-timedelta(days=i)).isoformat() for i in range(3)}
+    days=export_days(today)
     rows=[]
     espn_cache=load(H/'team_schedule_cache.json')
     fotmob_cache=(load(H/'fotmob_team_cache.json').get('teams') or {})
