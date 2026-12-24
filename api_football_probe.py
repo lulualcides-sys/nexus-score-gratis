@@ -36,31 +36,34 @@ def run(key, fetcher=http_json, today=None):
         return {'key': 'missing_secret'}
     parts = key.replace(',', ' ').replace(';', ' ').split()
     if len(parts) != 1 or parts[0] != key:
-        return {'key': 'bad_format', 'parts': len(parts)}
+        result = {'key': 'bad_format', 'parts': len(parts)}
+        if len(parts) == 2:  # dizer qual das duas é desta fonte, sem mostrá-las
+            result['checks'] = [_check(part, fetcher, '/status') for part in parts]
+        return result
     today = today or datetime.now(timezone.utc).strftime('%Y-%m-%d')
-    result = {}
-    for name, path in (('status', '/status'),
-                       ('fixtures_today', '/fixtures?date=' + today),
-                       ('injuries_today', '/injuries?date=' + today)):
-        try:
-            packet = fetcher(ROOT + path, key)
-            errors = _errors(packet, key)
-            body = packet.get('response')
-        except Exception as exc:
-            result[name] = {'ok': False, 'error': type(exc).__name__,
-                            'http': getattr(exc, 'code', None)}
-            continue
-        row = {'ok': not errors, 'errors': errors}
-        if name == 'status':
-            body = body if isinstance(body, dict) else {}
-            sub = body.get('subscription') or {}
-            use = body.get('requests') or {}
-            row.update(plan=sub.get('plan'), active=sub.get('active'),
-                       used_today=use.get('current'), limit_day=use.get('limit_day'))
-        else:
-            row['items'] = len(body) if isinstance(body, list) else 0
-        result[name] = row
-    return result
+    return {name: _check(key, fetcher, path) for name, path in (
+        ('status', '/status'),
+        ('fixtures_today', '/fixtures?date=' + today),
+        ('injuries_today', '/injuries?date=' + today))}
+
+
+def _check(key, fetcher, path):
+    try:
+        packet = fetcher(ROOT + path, key)
+        errors = _errors(packet, key)
+        body = packet.get('response')
+    except Exception as exc:
+        return {'ok': False, 'error': type(exc).__name__, 'http': getattr(exc, 'code', None)}
+    row = {'ok': not errors, 'errors': errors}
+    if path == '/status':
+        body = body if isinstance(body, dict) else {}
+        sub = body.get('subscription') or {}
+        use = body.get('requests') or {}
+        row.update(plan=sub.get('plan'), active=sub.get('active'),
+                   used_today=use.get('current'), limit_day=use.get('limit_day'))
+    else:
+        row['items'] = len(body) if isinstance(body, list) else 0
+    return row
 
 
 if __name__ == '__main__':
