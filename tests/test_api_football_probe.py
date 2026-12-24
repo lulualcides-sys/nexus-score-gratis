@@ -40,6 +40,12 @@ class ProbeTest(unittest.TestCase):
             raise AssertionError('não deveria consultar')
         self.assertEqual(probe.run('', fetcher, today='2026-12-24'), {'key': 'missing_secret'})
 
+    def test_two_keys_in_one_secret_is_named_without_leaking(self):
+        def fetcher(url, key):
+            raise AssertionError('não deveria consultar')
+        out = probe.run(KEY + '\n' + KEY, fetcher, today='2026-12-24')
+        self.assertEqual(out, {'key': 'bad_format', 'parts': 2})
+
     def test_http_failure_is_reported_by_type_only(self):
         def fetcher(url, key):
             raise OSError('boom ' + key)

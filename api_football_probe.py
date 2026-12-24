@@ -34,6 +34,9 @@ def _errors(packet, key):
 def run(key, fetcher=http_json, today=None):
     if not key:
         return {'key': 'missing_secret'}
+    parts = key.replace(',', ' ').replace(';', ' ').split()
+    if len(parts) != 1 or parts[0] != key:
+        return {'key': 'bad_format', 'parts': len(parts)}
     today = today or datetime.now(timezone.utc).strftime('%Y-%m-%d')
     result = {}
     for name, path in (('status', '/status'),
