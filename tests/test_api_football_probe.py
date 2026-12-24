@@ -40,11 +40,18 @@ class ProbeTest(unittest.TestCase):
             raise AssertionError('não deveria consultar')
         self.assertEqual(probe.run('', fetcher, today='2026-12-24'), {'key': 'missing_secret'})
 
-    def test_two_keys_in_one_secret_is_named_without_leaking(self):
+    def test_two_keys_in_one_secret_are_checked_separately_without_leaking(self):
         def fetcher(url, key):
-            raise AssertionError('não deveria consultar')
-        out = probe.run(KEY + '\n' + KEY, fetcher, today='2026-12-24')
-        self.assertEqual(out, {'key': 'bad_format', 'parts': 2})
+            self.assertTrue(url.endswith('/status'))
+            if key == 'OTHERKEY999':
+                return {'errors': {'token': 'Error/Missing application key.'}, 'response': []}
+            return {'errors': [], 'response': {'subscription': {'plan': 'Free', 'active': True}}}
+        out = probe.run('OTHERKEY999\n' + KEY, fetcher, today='2026-12-24')
+        text = json.dumps(out)
+        self.assertNotIn(KEY, text)
+        self.assertNotIn('OTHERKEY999', text)
+        self.assertEqual(out['key'], 'bad_format')
+        self.assertEqual([row['ok'] for row in out['checks']], [False, True])
 
     def test_http_failure_is_reported_by_type_only(self):
         def fetcher(url, key):
