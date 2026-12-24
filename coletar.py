@@ -127,8 +127,8 @@ def fotmob_list(day):
                     if str(away.get('id') or '').isdigit() else ''})
     return out
 
-def espn_league(code):
-    url='https://site.api.espn.com/apis/site/v2/sports/soccer/'+code+'/scoreboard?'+urlencode({'dates':DAY.replace('-',''),'limit':'60'})
+def espn_league(code,day=None):
+    url='https://site.api.espn.com/apis/site/v2/sports/soccer/'+code+'/scoreboard?'+urlencode({'dates':(day or DAY).replace('-',''),'limit':'60'})
     obj=fetch(url,timeout=5)
     out=[]
     for event in obj.get('events') or []:
@@ -152,6 +152,27 @@ def espn_league(code):
             'score':str(h.get('score','?'))+'-'+str(a.get('score','?')),
             'source':'ESPN','start_timestamp':utc_ts(event.get('date')),'collected_at':NOW.isoformat()})
     return out
+
+def store_upcoming_espn(today,history=None,fetcher=None,offsets=(1,2)):
+    """Grava a agenda ESPN dos próximos dias (usado quando o FotMob falha)."""
+    history=history or HISTORY;fetcher=fetcher or espn_league
+    base=datetime.strptime(today,'%Y-%m-%d').date();added=0
+    for offset in offsets:
+        day=(base+timedelta(days=offset)).isoformat();games=[]
+        with ThreadPoolExecutor(max_workers=8) as pool:
+            for result in as_completed([pool.submit(fetcher,code,day) for code in LEAGUES]):
+                try:games.extend(result.result())
+                except Exception:pass
+        if not games:continue
+        file=history/(day+'.json')
+        old=read(file)
+        fixtures=old.get('matches') if isinstance(old.get('matches'),dict) else {}
+        for game in games:
+            row=fixtures.setdefault(game['id'],{})
+            if (row.get('fixture') or {}).get('phase')=='finished':continue
+            row['fixture']=game;added+=1
+        write(file,{'day':day,'updated_at':NOW.isoformat(),'matches':fixtures})
+    return added
 
 def momentum(detail):
     """Interface legada: retorna apenas observacoes reais do provedor."""
@@ -524,6 +545,7 @@ def run():
                 try:games.extend(result.result())
                 except Exception:pass
         if games:status['sources'].append('ESPN')
+        status['upcoming_stored']=store_upcoming_espn(DAY)
     for game in games:
         key=game['id'];before=fixtures.get(key) or {}
         before['fixture']=game;fixtures[key]=before

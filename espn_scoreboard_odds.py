@@ -82,6 +82,8 @@ def normalized_team(name):
 
 def league_code(name):
     s=plain(name).strip().replace('-',' ')
+    raw=str(name or '').strip().lower()
+    if raw in FOTMOB_TO_ESPN.values():return raw
     if s in ESPN_CODES:return s
     for needle,code in LEAGUE_NAMES:
         if needle in s:return code
