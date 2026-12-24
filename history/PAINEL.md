@@ -2,7 +2,7 @@
 
 **CONFIDENCIAL:** este painel inclui dados financeiros. Mantenha o repositório GitHub privado.
 
-Atualizado pelo GitHub Actions. Último status da coleta: **2026-12-24T10:36:01.120134+00:00**.
+Atualizado pelo GitHub Actions. Último status da coleta: **2026-12-24T16:28:30.252846+00:00**.
 
 Fontes da última execução: **nenhuma confirmada**. Jogos ao vivo encontrados: **0**.
 
