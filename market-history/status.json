@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "collected_at": "2026-12-24T09:40:54+00:00",
-  "nexus_exported_at": "2026-12-24T08:49:42.967236+00:00",
-  "games_in_feed": 4,
+  "collected_at": "2026-12-24T16:53:33+00:00",
+  "nexus_exported_at": "2026-12-24T16:28:49.932026+00:00",
+  "games_in_feed": 58,
   "live_games_in_feed": 0,
   "finished_games_in_feed": 4,
-  "new_observations": 0,
+  "new_observations": 54,
   "quotes_observed": 49,
   "market_families": {
     "match_odds": {
@@ -132,5 +132,5 @@
   "liquidity_minimum_brl": 3000.0,
   "liquidity_qualified": 0,
   "liquidity_below": 0,
-  "liquidity_unknown": 4
+  "liquidity_unknown": 58
 }

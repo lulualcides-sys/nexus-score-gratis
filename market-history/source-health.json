@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-24T09:40:57.507155+00:00",
+  "checked_at": "2026-12-24T16:53:37.055610+00:00",
   "source_count": 5,
   "sources_ok": 4,
   "source_status": {
@@ -35,7 +35,7 @@
     },
     "pinnacle": {
       "status": "stale",
-      "age_minutes": 489.0,
+      "age_minutes": 378.5,
       "odds_observed": 933,
       "source_file": "public-no-key/pinnacle-status.json",
       "games_priced": 7,
@@ -44,9 +44,9 @@
   },
   "priority_coverage": {
     "status": "ok",
-    "important_games": 0,
+    "important_games": 5,
     "verified_bookmaker_games": 0,
-    "missing_bookmaker_price_games": 0
+    "missing_bookmaker_price_games": 5
   },
   "overall_status": "degraded",
   "important": "Sources marked ok mean freshness/availability, NOT that every fixture has verified bookmaker prices or matched liquidity."
