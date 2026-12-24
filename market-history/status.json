@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "collected_at": "2026-12-23T22:19:08+00:00",
-  "nexus_exported_at": "2026-12-23T20:40:07.446512+00:00",
+  "collected_at": "2026-12-24T02:54:05+00:00",
+  "nexus_exported_at": "2026-12-24T01:27:57.329426+00:00",
   "games_in_feed": 12,
   "live_games_in_feed": 0,
   "finished_games_in_feed": 12,
-  "new_observations": 1,
+  "new_observations": 0,
   "quotes_observed": 156,
   "market_families": {
     "match_odds": {

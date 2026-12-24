@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-23T22:19:11.860842+00:00",
+  "checked_at": "2026-12-24T02:54:07.295144+00:00",
   "horizon_hours": 48,
   "important_games": 0,
   "verified_bookmaker_games": 0,
@@ -32,75 +32,106 @@
   },
   "book_quality": {
     "status": "fresh",
-    "bookmaker_snapshot_at": "2026-12-23T19:05:28.729274+00:00",
-    "complete_market_lines": 295,
+    "bookmaker_snapshot_at": "2026-12-24T01:31:56.978919+00:00",
+    "complete_market_lines": 379,
     "incomplete_market_lines": 0,
-    "odds_eligible_for_quality": 602,
+    "odds_eligible_for_quality": 772,
     "invalid_quote_records": 0,
     "families": {
       "asian_handicap": {
-        "games": 6,
-        "odds": 128,
-        "complete_lines": 64,
+        "games": 7,
+        "odds": 160,
+        "complete_lines": 80,
         "incomplete_lines": 0,
-        "median_overround_pct": 3.49
+        "median_overround_pct": 3.52
       },
       "first_half_goals": {
-        "games": 6,
-        "odds": 96,
-        "complete_lines": 48,
+        "games": 7,
+        "odds": 112,
+        "complete_lines": 56,
         "incomplete_lines": 0,
-        "median_overround_pct": 5.04
+        "median_overround_pct": 5.02
       },
       "first_half_handicap": {
-        "games": 6,
-        "odds": 76,
-        "complete_lines": 38,
+        "games": 7,
+        "odds": 88,
+        "complete_lines": 44,
         "incomplete_lines": 0,
-        "median_overround_pct": 4.02
+        "median_overround_pct": 4.03
       },
       "first_half_team_goals": {
-        "games": 6,
-        "odds": 24,
-        "complete_lines": 12,
+        "games": 7,
+        "odds": 28,
+        "complete_lines": 14,
         "incomplete_lines": 0,
-        "median_overround_pct": 5.24
+        "median_overround_pct": 5.22
       },
       "half_time": {
-        "games": 6,
-        "odds": 18,
-        "complete_lines": 6,
+        "games": 7,
+        "odds": 21,
+        "complete_lines": 7,
         "incomplete_lines": 0,
-        "median_overround_pct": 3.95
+        "median_overround_pct": 3.96
       },
       "match_odds": {
-        "games": 6,
-        "odds": 18,
-        "complete_lines": 6,
+        "games": 7,
+        "odds": 21,
+        "complete_lines": 7,
         "incomplete_lines": 0,
-        "median_overround_pct": 3.15
+        "median_overround_pct": 3.18
       },
       "team_goals": {
-        "games": 6,
-        "odds": 74,
-        "complete_lines": 37,
+        "games": 7,
+        "odds": 98,
+        "complete_lines": 49,
         "incomplete_lines": 0,
-        "median_overround_pct": 5.13
+        "median_overround_pct": 5.26
       },
       "total_goals": {
-        "games": 6,
-        "odds": 168,
-        "complete_lines": 84,
+        "games": 7,
+        "odds": 244,
+        "complete_lines": 122,
         "incomplete_lines": 0,
-        "median_overround_pct": 4.1
+        "median_overround_pct": 4.15
       }
     }
   },
   "price_movements": {
     "status": "fresh",
-    "selections_with_changes": 0,
-    "historical_snapshots": 6,
-    "top_changes": []
+    "selections_with_changes": 283,
+    "historical_snapshots": 13,
+    "top_changes": [
+      {
+        "home": "Hull City",
+        "away": "Liverpool",
+        "market_family": "asian_handicap",
+        "raw_market_key": "s;0;s;0.0",
+        "selection": "home",
+        "first_odds": 4.69,
+        "last_odds": 1.3484,
+        "implied_probability_change_pp": 52.84
+      },
+      {
+        "home": "Hull City",
+        "away": "Liverpool",
+        "market_family": "asian_handicap",
+        "raw_market_key": "s;0;s;0.0",
+        "selection": "away",
+        "first_odds": 1.2179,
+        "last_odds": 2.93,
+        "implied_probability_change_pp": -47.979
+      },
+      {
+        "home": "Everton",
+        "away": "Sunderland",
+        "market_family": "total_goals",
+        "raw_market_key": "s;0;ou;3.0",
+        "selection": "over",
+        "first_odds": 3.25,
+        "last_odds": 1.2976,
+        "implied_probability_change_pp": 46.296
+      }
+    ]
   },
   "priority_fixtures": [],
   "top_missing": [],

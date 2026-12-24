@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "model_version": "nexus-poisson-segmented-1.0",
-  "evaluated_at": "2026-12-23T22:19:12.265187+00:00",
+  "evaluated_at": "2026-12-24T02:54:07.691683+00:00",
   "status": "diagnostic_sample",
   "walk_forward": true,
   "uses_future_results_in_training": false,
   "only_goals_and_match_outcomes": true,
-  "historical_matches_available": 994,
+  "historical_matches_available": 995,
   "historical_fixtures_tested": 68,
   "leagues_tested": 4,
   "leagues_samples": {
