@@ -2,7 +2,7 @@
 
 **CONFIDENCIAL:** este painel inclui dados financeiros. Mantenha o repositório GitHub privado.
 
-Atualizado pelo GitHub Actions. Último status da coleta: **2026-12-24T10:22:01.677965+00:00**.
+Atualizado pelo GitHub Actions. Último status da coleta: **2026-12-24T10:24:28.425418+00:00**.
 
 Fontes da última execução: **nenhuma confirmada**. Jogos ao vivo encontrados: **0**.
 
@@ -10,18 +10,64 @@ Fontes da última execução: **nenhuma confirmada**. Jogos ao vivo encontrados:
 
 | Dia | Partida | Placar | Pressão (minutos) | Scouts/mercados observáveis |
 |---|---|---|---:|---|
+| 2026-12-26 | Standard Liege × Union St.-Gilloise | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-26 | RAAL La Louvière × Waasland-Beveren | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-26 | OH Leuven × KVC Westerlo | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-26 | KV Kortrijk × Cercle Brugge KSV | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-26 | Club Brugge × Royal Charleroi SC | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-26 | Tottenham Hotspur × AFC Bournemouth | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-26 | Newcastle United × Manchester City | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-26 | Hull City × Liverpool | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-26 | Fulham × Brighton & Hove Albion | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-26 | Aston Villa × Leeds United | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-26 | Ipswich Town × Brentford | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-26 | Everton × Sunderland | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-26 | Wolverhampton Wanderers × Swansea City | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-26 | West Ham United × Norwich City | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-26 | Stoke City × Wrexham | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-26 | Sheffield United × Middlesbrough | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-26 | Queens Park Rangers × Bristol City | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-26 | Preston North End × Derby County | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-26 | Portsmouth × Watford | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-26 | Lincoln City × West Bromwich Albion | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-26 | Charlton Athletic × Southampton | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-26 | Cardiff City × Millwall | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-26 | Bolton Wanderers × Burnley | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-26 | Blackburn Rovers × Birmingham City | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-26 | Stevenage × Reading | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-26 | Peterborough United × Wycombe Wanderers | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-26 | Oxford United × Plymouth Argyle | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-26 | Notts County × Cambridge United | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-26 | Milton Keynes Dons × Leyton Orient | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-26 | Mansfield Town × Barnsley | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-26 | Luton Town × Bromley | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-26 | Leicester City × AFC Wimbledon | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-26 | Huddersfield Town × Blackpool | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-26 | Doncaster Rovers × Wigan Athletic | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-26 | Burton Albion × Sheffield Wednesday | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-26 | Bradford City × Stockport County | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-26 | Tranmere Rovers × Accrington Stanley | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-26 | Shrewsbury Town × Swindon Town | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-26 | Salford City × Grimsby Town | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-26 | Rotherham United × Rochdale | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-26 | Oldham Athletic × York City | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-26 | Fleetwood Town × Crewe Alexandra | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-26 | Exeter City × Newport County | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-26 | Crawley Town × Gillingham | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-26 | Chesterfield × Northampton Town | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-26 | Cheltenham Town × Port Vale | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-26 | Bristol Rovers × Walsall | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-26 | Barnet × Colchester United | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-26 | US Avellino × Juve Stabia | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-26 | St Johnstone × Aberdeen | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-26 | Kilmarnock × Rangers | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-26 | Falkirk × Dundee United | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-26 | Dundee × St Mirren | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-26 | Celtic × Motherwell | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2026-12-23 | Olympiacos × AEK Athens | 1-1 | 0 | Chutes no alvo: 4.0×4.0; Match Odds 1X2: Casa 1,87, Empate 3,65, Fora 4,00 |
 | 2026-12-22 | Mansfield Town × Leyton Orient | 1-1 | 0 | Chutes no alvo: 5.0×5.0; Match Odds 1X2: Casa 2,05, Empate 3,70, Fora 3,35 |
 | 2026-12-22 | Sporting CP × Estoril | 3-1 | 0 | Chutes no alvo: 7.0×4.0; Match Odds 1X2: Casa 1,18, Empate 8,00, Fora 12,00 |
 | 2026-12-22 | Braga × Académico de Viseu | 3-2 | 0 | Chutes no alvo: 8.0×3.0; Match Odds 1X2: Casa 1,39, Empate 4,80, Fora 7,50 |
-| 2026-12-21 | Chelsea × Aston Villa | 0-2 | 0 | Chutes no alvo: 5.0×3.0; Match Odds 1X2: Casa 2,05, Empate 3,90, Fora 3,30 |
-| 2026-12-21 | Athletic Club × Real Betis | 2-1 | 0 | Chutes no alvo: 4.0×4.0; Match Odds 1X2: Casa 1,91, Empate 3,85, Fora 3,75 |
-| 2026-12-21 | RC Celta Fortuna × Eldense | 1-3 | 0 | Chutes no alvo: 2.0×4.0 |
-| 2026-12-21 | Al Riyadh × Al Hilal | 0-4 | 0 | Chutes no alvo: 3.0×13.0; Match Odds 1X2: Casa 21,00, Empate 12,00, Fora 1,08 |
-| 2026-12-21 | Al Ittihad × Al Shabab | 4-4 | 0 | Chutes no alvo: 10.0×5.0; Match Odds 1X2: Casa 2,15, Empate 3,80, Fora 3,05 |
-| 2026-12-21 | Rio Ave × Benfica | 2-5 | 0 | Chutes no alvo: 3.0×9.0; Match Odds 1X2: Casa 17,00, Empate 10,00, Fora 1,11 |
-| 2026-12-21 | FC Famalicao × FC Porto | 3-4 | 0 | Chutes no alvo: 4.0×9.0; Match Odds 1X2: Casa 7,50, Empate 4,70, Fora 1,41 |
-| 2026-12-21 | Trabzonspor × Kocaelispor | 0-1 | 0 | Chutes no alvo: 4.0×4.0; Match Odds 1X2: Casa 1,48, Empate 4,60, Fora 6,00 |
 
 ## P/L real por mercado — Bolsa de Aposta
 
@@ -253,7 +299,7 @@ Regra proveniente do motor 5.29; scouts acumulados são fotografias, não o minu
 
 ## Odds verificadas e EV+ experimental
 
-Jogos com odds registradas nos ultimos dias: **11**.
+Jogos com odds registradas nos ultimos dias: **4**.
 Novas cotacoes capturadas na ultima execucao: **0**.
 Sinais pendentes: **0**. Sinais liquidados: **0**. Acertos entre liquidados: **0**.
 Um EV+ estimado nao garante lucro; sem odds e probabilidade validas nenhum sinal e fabricado.
