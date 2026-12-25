@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-25T16:32:53.132463+00:00",
+  "checked_at": "2026-12-25T21:31:54.850413+00:00",
   "boards_requested": 10,
   "boards_ok": 10,
   "priority_fixtures_seen": 7,
@@ -9,20 +9,7 @@
   "summary_checks": 0,
   "summary_with_prices": 0,
   "errors": [],
-  "missing_quote_fixtures": [
-    {
-      "fixture": "Hull City x Liverpool",
-      "league": "eng.1",
-      "kickoff": 1798306200,
-      "reason": "no_verified_public_1x2"
-    },
-    {
-      "fixture": "Newcastle United x Manchester City",
-      "league": "eng.1",
-      "kickoff": 1798315200,
-      "reason": "no_verified_public_1x2"
-    }
-  ],
+  "missing_quote_fixtures": [],
   "source": "ESPN public JSON scoreboard no key",
   "scope": "Independent source, no liquidity claim"
 }
