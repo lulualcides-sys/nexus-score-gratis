@@ -2,7 +2,7 @@
 
 **CONFIDENCIAL:** este painel inclui dados financeiros. Mantenha o repositório GitHub privado.
 
-Atualizado pelo GitHub Actions. Último status da coleta: **2026-12-25T02:33:16.298849+00:00**.
+Atualizado pelo GitHub Actions. Último status da coleta: **2026-12-25T10:27:16.102049+00:00**.
 
 Fontes da última execução: **nenhuma confirmada**. Jogos ao vivo encontrados: **0**.
 
@@ -10,6 +10,25 @@ Fontes da última execução: **nenhuma confirmada**. Jogos ao vivo encontrados:
 
 | Dia | Partida | Placar | Pressão (minutos) | Scouts/mercados observáveis |
 |---|---|---|---:|---|
+| 2026-12-27 | KV Mechelen × Zulte-Waregem | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-27 | Anderlecht × Sint-Truidense | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-27 | KAA Gent × Antwerp | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-27 | Racing Genk × Lommel SK | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-27 | Crystal Palace × Arsenal | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-27 | Coventry City × Chelsea | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-27 | Manchester United × Nottingham Forest | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-27 | Saudi Arabia × Qatar | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-27 | Virtus Entella × Benevento | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-27 | Sudtirol × Carrarese | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-27 | Sampdoria × Hellas Verona | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-27 | Modena × Palermo | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-27 | Mantova × Padova | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-27 | Cremonese × Ascoli | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-27 | Cesena × Pisa | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-27 | Catanzaro × Empoli | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-27 | Arezzo × Vicenza | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-27 | Santa Clara × Estrela | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-27 | Heart of Midlothian × Hibernian | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2026-12-26 | Standard Liege × Union St.-Gilloise | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2026-12-26 | RAAL La Louvière × Waasland-Beveren | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2026-12-26 | OH Leuven × KVC Westerlo | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
@@ -64,10 +83,6 @@ Fontes da última execução: **nenhuma confirmada**. Jogos ao vivo encontrados:
 | 2026-12-26 | Falkirk × Dundee United | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2026-12-26 | Dundee × St Mirren | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2026-12-26 | Celtic × Motherwell | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-23 | Olympiacos × AEK Athens | 1-1 | 0 | Chutes no alvo: 4.0×4.0; Match Odds 1X2: Casa 1,87, Empate 3,65, Fora 4,00 |
-| 2026-12-22 | Mansfield Town × Leyton Orient | 1-1 | 0 | Chutes no alvo: 5.0×5.0; Match Odds 1X2: Casa 2,05, Empate 3,70, Fora 3,35 |
-| 2026-12-22 | Sporting CP × Estoril | 3-1 | 0 | Chutes no alvo: 7.0×4.0; Match Odds 1X2: Casa 1,18, Empate 8,00, Fora 12,00 |
-| 2026-12-22 | Braga × Académico de Viseu | 3-2 | 0 | Chutes no alvo: 8.0×3.0; Match Odds 1X2: Casa 1,39, Empate 4,80, Fora 7,50 |
 
 ## P/L real por mercado — Bolsa de Aposta
 
@@ -190,7 +205,7 @@ Taxa descritiva de observações; sinais dentro da mesma partida podem ser corre
 
 ## Alertas automáticos do NEXUS Original 5.29 — execução na nuvem
 
-**Registros:** 12069 | **Jogos monitorados:** 12 | **Ao vivo:** 0 | **Termômetros recentes:** 0.
+**Registros:** 12069 | **Jogos monitorados:** 4 | **Ao vivo:** 0 | **Termômetros recentes:** 0.
 
 Regra proveniente do motor 5.29; scouts acumulados são fotografias, não o minuto real de um lance. Nenhuma odd ao vivo ou EV+ é deduzida de pressão. Registro com PC desligado: GitHub Actions.
 
@@ -299,7 +314,7 @@ Regra proveniente do motor 5.29; scouts acumulados são fotografias, não o minu
 
 ## Odds verificadas e EV+ experimental
 
-Jogos com odds registradas nos ultimos dias: **4**.
+Jogos com odds registradas nos ultimos dias: **0**.
 Novas cotacoes capturadas na ultima execucao: **0**.
 Sinais pendentes: **0**. Sinais liquidados: **0**. Acertos entre liquidados: **0**.
 Um EV+ estimado nao garante lucro; sem odds e probabilidade validas nenhum sinal e fabricado.
