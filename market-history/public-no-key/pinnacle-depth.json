@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-25T01:25:13.758166+00:00",
-  "bookmaker_snapshot_at": "2026-12-25T01:25:12.460023+00:00",
+  "checked_at": "2026-12-25T10:44:11.534674+00:00",
+  "bookmaker_snapshot_at": "2026-12-25T10:44:10.267880+00:00",
   "status": "fresh",
   "matches_catalogued": 10,
   "matches_with_priced_markets": 10,
-  "odds_eligible_for_quality": 1098,
+  "odds_eligible_for_quality": 1094,
   "invalid_quote_records": 0,
-  "complete_market_lines": 539,
+  "complete_market_lines": 537,
   "incomplete_market_lines": 0,
   "families": {
     "asian_handicap": {
@@ -22,47 +22,47 @@
       "odds": 160,
       "complete_lines": 80,
       "incomplete_lines": 0,
-      "median_overround_pct": 5.02
+      "median_overround_pct": 5.01
     },
     "first_half_handicap": {
       "games": 10,
-      "odds": 128,
-      "complete_lines": 64,
+      "odds": 126,
+      "complete_lines": 63,
       "incomplete_lines": 0,
-      "median_overround_pct": 4.01
+      "median_overround_pct": 4.03
     },
     "first_half_team_goals": {
       "games": 10,
       "odds": 40,
       "complete_lines": 20,
       "incomplete_lines": 0,
-      "median_overround_pct": 5.22
+      "median_overround_pct": 5.24
     },
     "half_time": {
       "games": 10,
       "odds": 30,
       "complete_lines": 10,
       "incomplete_lines": 0,
-      "median_overround_pct": 4.0
+      "median_overround_pct": 3.98
     },
     "match_odds": {
       "games": 10,
       "odds": 30,
       "complete_lines": 10,
       "incomplete_lines": 0,
-      "median_overround_pct": 3.31
+      "median_overround_pct": 3.32
     },
     "team_goals": {
       "games": 10,
       "odds": 138,
       "complete_lines": 69,
       "incomplete_lines": 0,
-      "median_overround_pct": 5.2
+      "median_overround_pct": 5.21
     },
     "total_goals": {
       "games": 10,
-      "odds": 336,
-      "complete_lines": 168,
+      "odds": 334,
+      "complete_lines": 167,
       "incomplete_lines": 0,
       "median_overround_pct": 4.12
     }
@@ -73,61 +73,61 @@
       "market_family": "match_odds",
       "raw_market_key": "s;0;m",
       "line_from_market_key": "s;0;m",
-      "observed_at": "2026-12-25T01:25:12.460023+00:00",
+      "observed_at": "2026-12-25T10:44:10.267880+00:00",
       "selections": {
-        "home": 2.2,
-        "away": 3.38,
+        "home": 2.21,
+        "away": 3.35,
         "draw": 3.57
       },
-      "overround_pct": 3.05
+      "overround_pct": 3.11
     },
     {
       "fixture": "Aston Villa x Leeds United",
       "market_family": "asian_handicap",
       "raw_market_key": "s;0;s;-0.25",
       "line_from_market_key": "s;0;s;-0.25",
-      "observed_at": "2026-12-25T01:25:12.460023+00:00",
+      "observed_at": "2026-12-25T10:44:10.267880+00:00",
       "selections": {
-        "home": 1.9009,
-        "away": 2.0
+        "home": 1.9174,
+        "away": 1.9901
       },
-      "overround_pct": 2.61
+      "overround_pct": 2.4
     },
     {
       "fixture": "Aston Villa x Leeds United",
       "market_family": "asian_handicap",
       "raw_market_key": "s;0;s;-1.25",
       "line_from_market_key": "s;0;s;-1.25",
-      "observed_at": "2026-12-25T01:25:12.460023+00:00",
+      "observed_at": "2026-12-25T10:44:10.267880+00:00",
       "selections": {
-        "home": 3.8,
-        "away": 1.295
+        "home": 3.84,
+        "away": 1.2899
       },
-      "overround_pct": 3.54
+      "overround_pct": 3.57
     },
     {
       "fixture": "Aston Villa x Leeds United",
       "market_family": "asian_handicap",
       "raw_market_key": "s;0;s;-1.0",
       "line_from_market_key": "s;0;s;-1.0",
-      "observed_at": "2026-12-25T01:25:12.460023+00:00",
+      "observed_at": "2026-12-25T10:44:10.267880+00:00",
       "selections": {
-        "home": 3.34,
-        "away": 1.3571
+        "home": 3.38,
+        "away": 1.3509
       },
-      "overround_pct": 3.63
+      "overround_pct": 3.61
     },
     {
       "fixture": "Aston Villa x Leeds United",
       "market_family": "asian_handicap",
       "raw_market_key": "s;0;s;-0.75",
       "line_from_market_key": "s;0;s;-0.75",
-      "observed_at": "2026-12-25T01:25:12.460023+00:00",
+      "observed_at": "2026-12-25T10:44:10.267880+00:00",
       "selections": {
-        "home": 2.58,
-        "away": 1.5525
+        "home": 2.61,
+        "away": 1.5435
       },
-      "overround_pct": 3.17
+      "overround_pct": 3.1
     }
   ],
   "limits": "Sem mercados de cartões/escanteios comprovados, sem volume de bolsa negociado em BRL, sem margem positiva garantida e sem execução."
