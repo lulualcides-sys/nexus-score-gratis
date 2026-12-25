@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-24T21:44:25.697408+00:00",
+  "checked_at": "2026-12-25T01:57:08.322486+00:00",
   "horizon_hours": 48,
   "important_games": 7,
   "verified_bookmaker_games": 6,
@@ -21,14 +21,14 @@
     "new_verified_game": 6,
     "offers": 800,
     "market_families": {
-      "match_odds": 36,
-      "team_goals": 98,
-      "asian_handicap": 204,
-      "total_goals": 228,
       "half_time": 18,
       "first_half_team_goals": 24,
       "first_half_handicap": 96,
-      "first_half_goals": 96
+      "first_half_goals": 96,
+      "match_odds": 36,
+      "team_goals": 98,
+      "asian_handicap": 204,
+      "total_goals": 228
     }
   },
   "official_corners_cards": {
@@ -41,65 +41,65 @@
   },
   "book_quality": {
     "status": "fresh",
-    "bookmaker_snapshot_at": "2026-12-24T18:52:58.028441+00:00",
-    "complete_market_lines": 483,
+    "bookmaker_snapshot_at": "2026-12-25T01:25:12.460023+00:00",
+    "complete_market_lines": 539,
     "incomplete_market_lines": 0,
-    "odds_eligible_for_quality": 984,
+    "odds_eligible_for_quality": 1098,
     "invalid_quote_records": 0,
     "families": {
       "asian_handicap": {
-        "games": 9,
-        "odds": 206,
-        "complete_lines": 103,
+        "games": 10,
+        "odds": 236,
+        "complete_lines": 118,
         "incomplete_lines": 0,
         "median_overround_pct": 3.55
       },
       "first_half_goals": {
-        "games": 9,
-        "odds": 144,
-        "complete_lines": 72,
+        "games": 10,
+        "odds": 160,
+        "complete_lines": 80,
         "incomplete_lines": 0,
-        "median_overround_pct": 5.01
+        "median_overround_pct": 5.02
       },
       "first_half_handicap": {
-        "games": 9,
-        "odds": 114,
-        "complete_lines": 57,
+        "games": 10,
+        "odds": 128,
+        "complete_lines": 64,
         "incomplete_lines": 0,
         "median_overround_pct": 4.01
       },
       "first_half_team_goals": {
-        "games": 9,
-        "odds": 36,
-        "complete_lines": 18,
+        "games": 10,
+        "odds": 40,
+        "complete_lines": 20,
         "incomplete_lines": 0,
-        "median_overround_pct": 5.26
+        "median_overround_pct": 5.22
       },
       "half_time": {
-        "games": 9,
-        "odds": 27,
-        "complete_lines": 9,
+        "games": 10,
+        "odds": 30,
+        "complete_lines": 10,
         "incomplete_lines": 0,
-        "median_overround_pct": 3.95
+        "median_overround_pct": 4.0
       },
       "match_odds": {
-        "games": 9,
-        "odds": 27,
-        "complete_lines": 9,
+        "games": 10,
+        "odds": 30,
+        "complete_lines": 10,
         "incomplete_lines": 0,
-        "median_overround_pct": 3.28
+        "median_overround_pct": 3.31
       },
       "team_goals": {
-        "games": 9,
-        "odds": 124,
-        "complete_lines": 62,
+        "games": 10,
+        "odds": 138,
+        "complete_lines": 69,
         "incomplete_lines": 0,
-        "median_overround_pct": 5.19
+        "median_overround_pct": 5.2
       },
       "total_goals": {
-        "games": 9,
-        "odds": 306,
-        "complete_lines": 153,
+        "games": 10,
+        "odds": 336,
+        "complete_lines": 168,
         "incomplete_lines": 0,
         "median_overround_pct": 4.12
       }
@@ -107,8 +107,8 @@
   },
   "price_movements": {
     "status": "fresh",
-    "selections_with_changes": 491,
-    "historical_snapshots": 16,
+    "selections_with_changes": 572,
+    "historical_snapshots": 24,
     "top_changes": [
       {
         "home": "Aston Villa",
@@ -117,8 +117,8 @@
         "raw_market_key": "s;0;ou;3.0",
         "selection": "over",
         "first_odds": 2.57,
-        "last_odds": 1.2347,
-        "implied_probability_change_pp": 42.081
+        "last_odds": 1.2469,
+        "implied_probability_change_pp": 41.288
       },
       {
         "home": "Aston Villa",
@@ -127,8 +127,8 @@
         "raw_market_key": "s;0;ou;3.0",
         "selection": "under",
         "first_odds": 1.5464,
-        "last_odds": 3.9,
-        "implied_probability_change_pp": -39.025
+        "last_odds": 3.78,
+        "implied_probability_change_pp": -38.211
       },
       {
         "home": "Hull City",
@@ -137,8 +137,8 @@
         "raw_market_key": "s;0;ou;3.0",
         "selection": "over",
         "first_odds": 1.9804,
-        "last_odds": 1.2551,
-        "implied_probability_change_pp": 29.18
+        "last_odds": 1.2618,
+        "implied_probability_change_pp": 28.757
       }
     ]
   },
