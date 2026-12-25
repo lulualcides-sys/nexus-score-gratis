@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-25T08:57:59.601864+00:00",
+  "checked_at": "2026-12-25T16:32:53.132463+00:00",
   "boards_requested": 10,
   "boards_ok": 10,
   "priority_fixtures_seen": 7,
@@ -10,36 +10,6 @@
   "summary_with_prices": 0,
   "errors": [],
   "missing_quote_fixtures": [
-    {
-      "fixture": "Aston Villa x Leeds United",
-      "league": "eng.1",
-      "kickoff": 1798288200,
-      "reason": "no_verified_public_1x2"
-    },
-    {
-      "fixture": "Everton x Sunderland",
-      "league": "eng.1",
-      "kickoff": 1798297200,
-      "reason": "no_verified_public_1x2"
-    },
-    {
-      "fixture": "Fulham x Brighton & Hove Albion",
-      "league": "eng.1",
-      "kickoff": 1798297200,
-      "reason": "no_verified_public_1x2"
-    },
-    {
-      "fixture": "Ipswich Town x Brentford",
-      "league": "eng.1",
-      "kickoff": 1798297200,
-      "reason": "no_verified_public_1x2"
-    },
-    {
-      "fixture": "Tottenham Hotspur x AFC Bournemouth",
-      "league": "eng.1",
-      "kickoff": 1798297200,
-      "reason": "no_verified_public_1x2"
-    },
     {
       "fixture": "Hull City x Liverpool",
       "league": "eng.1",
