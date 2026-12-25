@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-25T10:44:11.534674+00:00",
-  "bookmaker_snapshot_at": "2026-12-25T10:44:10.267880+00:00",
+  "checked_at": "2026-12-25T18:46:59.495888+00:00",
+  "bookmaker_snapshot_at": "2026-12-25T18:46:58.602622+00:00",
   "status": "fresh",
   "matches_catalogued": 10,
   "matches_with_priced_markets": 10,
@@ -22,21 +22,21 @@
       "odds": 160,
       "complete_lines": 80,
       "incomplete_lines": 0,
-      "median_overround_pct": 5.01
+      "median_overround_pct": 5.0
     },
     "first_half_handicap": {
       "games": 10,
-      "odds": 126,
-      "complete_lines": 63,
+      "odds": 128,
+      "complete_lines": 64,
       "incomplete_lines": 0,
-      "median_overround_pct": 4.03
+      "median_overround_pct": 4.04
     },
     "first_half_team_goals": {
       "games": 10,
       "odds": 40,
       "complete_lines": 20,
       "incomplete_lines": 0,
-      "median_overround_pct": 5.24
+      "median_overround_pct": 5.22
     },
     "half_time": {
       "games": 10,
@@ -50,84 +50,84 @@
       "odds": 30,
       "complete_lines": 10,
       "incomplete_lines": 0,
-      "median_overround_pct": 3.32
+      "median_overround_pct": 3.29
     },
     "team_goals": {
       "games": 10,
-      "odds": 138,
-      "complete_lines": 69,
+      "odds": 136,
+      "complete_lines": 68,
       "incomplete_lines": 0,
-      "median_overround_pct": 5.21
+      "median_overround_pct": 5.22
     },
     "total_goals": {
       "games": 10,
       "odds": 334,
       "complete_lines": 167,
       "incomplete_lines": 0,
-      "median_overround_pct": 4.12
+      "median_overround_pct": 4.13
     }
   },
   "examples": [
     {
-      "fixture": "Aston Villa x Leeds United",
+      "fixture": "Hull City x Liverpool",
       "market_family": "match_odds",
       "raw_market_key": "s;0;m",
       "line_from_market_key": "s;0;m",
-      "observed_at": "2026-12-25T10:44:10.267880+00:00",
+      "observed_at": "2026-12-25T18:46:58.602622+00:00",
       "selections": {
-        "home": 2.21,
-        "away": 3.35,
-        "draw": 3.57
+        "home": 6.41,
+        "away": 1.4926,
+        "draw": 4.79
       },
-      "overround_pct": 3.11
+      "overround_pct": 3.47
     },
     {
-      "fixture": "Aston Villa x Leeds United",
+      "fixture": "Hull City x Liverpool",
       "market_family": "asian_handicap",
-      "raw_market_key": "s;0;s;-0.25",
-      "line_from_market_key": "s;0;s;-0.25",
-      "observed_at": "2026-12-25T10:44:10.267880+00:00",
+      "raw_market_key": "s;0;s;1.0",
+      "line_from_market_key": "s;0;s;1.0",
+      "observed_at": "2026-12-25T18:46:58.602622+00:00",
       "selections": {
-        "home": 1.9174,
-        "away": 1.9901
+        "home": 2.14,
+        "away": 1.7937
       },
-      "overround_pct": 2.4
+      "overround_pct": 2.48
     },
     {
-      "fixture": "Aston Villa x Leeds United",
+      "fixture": "Hull City x Liverpool",
       "market_family": "asian_handicap",
-      "raw_market_key": "s;0;s;-1.25",
-      "line_from_market_key": "s;0;s;-1.25",
-      "observed_at": "2026-12-25T10:44:10.267880+00:00",
+      "raw_market_key": "s;0;s;0.0",
+      "line_from_market_key": "s;0;s;0.0",
+      "observed_at": "2026-12-25T18:46:58.602622+00:00",
       "selections": {
-        "home": 3.84,
-        "away": 1.2899
+        "home": 5.1,
+        "away": 1.1934
       },
-      "overround_pct": 3.57
+      "overround_pct": 3.4
     },
     {
-      "fixture": "Aston Villa x Leeds United",
+      "fixture": "Hull City x Liverpool",
       "market_family": "asian_handicap",
-      "raw_market_key": "s;0;s;-1.0",
-      "line_from_market_key": "s;0;s;-1.0",
-      "observed_at": "2026-12-25T10:44:10.267880+00:00",
+      "raw_market_key": "s;0;s;0.25",
+      "line_from_market_key": "s;0;s;0.25",
+      "observed_at": "2026-12-25T18:46:58.602622+00:00",
       "selections": {
-        "home": 3.38,
-        "away": 1.3509
+        "home": 3.48,
+        "away": 1.3356
       },
       "overround_pct": 3.61
     },
     {
-      "fixture": "Aston Villa x Leeds United",
+      "fixture": "Hull City x Liverpool",
       "market_family": "asian_handicap",
-      "raw_market_key": "s;0;s;-0.75",
-      "line_from_market_key": "s;0;s;-0.75",
-      "observed_at": "2026-12-25T10:44:10.267880+00:00",
+      "raw_market_key": "s;0;s;0.5",
+      "line_from_market_key": "s;0;s;0.5",
+      "observed_at": "2026-12-25T18:46:58.602622+00:00",
       "selections": {
-        "home": 2.61,
-        "away": 1.5435
+        "home": 2.79,
+        "away": 1.4854
       },
-      "overround_pct": 3.1
+      "overround_pct": 3.16
     }
   ],
   "limits": "Sem mercados de cartões/escanteios comprovados, sem volume de bolsa negociado em BRL, sem margem positiva garantida e sem execução."
