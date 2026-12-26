@@ -1,15 +1,27 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-26T07:51:56.793572+00:00",
+  "checked_at": "2026-12-26T14:29:52.601384+00:00",
   "boards_requested": 10,
   "boards_ok": 10,
-  "priority_fixtures_seen": 8,
+  "priority_fixtures_seen": 11,
   "created_games": 0,
   "new_quotes": 9,
   "summary_checks": 3,
   "summary_with_prices": 3,
   "errors": [],
   "missing_quote_fixtures": [
+    {
+      "fixture": "Manchester United x Nottingham Forest",
+      "league": "eng.1",
+      "kickoff": 1798389000,
+      "reason": "no_verified_public_1x2"
+    },
+    {
+      "fixture": "Crystal Palace x Arsenal",
+      "league": "eng.1",
+      "kickoff": 1798398000,
+      "reason": "no_verified_public_1x2"
+    },
     {
       "fixture": "Santa Clara x Estrela",
       "league": "por.1",
