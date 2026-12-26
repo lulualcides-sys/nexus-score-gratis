@@ -1,21 +1,21 @@
 {
-  "checked_at": "2026-12-26T10:13:35.008386+00:00",
+  "checked_at": "2026-12-26T17:43:40.103666+00:00",
   "source": "Pinnacle public Arcadia guest",
   "source_reference": "https://github.com/DanielTomaro13/sportsdata-mcp/blob/main/src/sportsdata_mcp/specs/pinnacle.yaml",
   "status": "ok",
-  "matches_discovered": 146,
-  "matches_checked": 10,
-  "new_price_snapshots": 10,
-  "odds_observed": 1336,
+  "matches_discovered": 140,
+  "matches_checked": 4,
+  "new_price_snapshots": 4,
+  "odds_observed": 532,
   "market_families": {
-    "half_time": 30,
-    "first_half_team_goals": 40,
-    "first_half_handicap": 160,
-    "first_half_goals": 160,
-    "match_odds": 60,
-    "team_goals": 166,
-    "asian_handicap": 340,
-    "total_goals": 380
+    "match_odds": 24,
+    "team_goals": 64,
+    "asian_handicap": 136,
+    "total_goals": 152,
+    "half_time": 12,
+    "first_half_team_goals": 16,
+    "first_half_handicap": 64,
+    "first_half_goals": 64
   },
   "errors": [],
   "requires_account": false,
@@ -23,7 +23,7 @@
   "guarantees_available_to_bet": false,
   "liquidity_verified": false,
   "previously_denied_skipped": 0,
-  "priority_no_odds_targeted": 3,
-  "rotating_catalogue_games": 7,
-  "all_scheduled_candidates": 10
+  "priority_no_odds_targeted": 2,
+  "rotating_catalogue_games": 2,
+  "all_scheduled_candidates": 4
 }
