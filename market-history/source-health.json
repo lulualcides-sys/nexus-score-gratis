@@ -1,22 +1,22 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-26T01:38:17.174780+00:00",
+  "checked_at": "2026-12-26T07:52:00.943317+00:00",
   "source_count": 5,
-  "sources_ok": 5,
+  "sources_ok": 4,
   "source_status": {
     "nexus": {
       "status": "ok",
       "age_minutes": 0.1,
-      "odds_observed": 495,
+      "odds_observed": 658,
       "source_file": "status.json"
     },
     "espn_priority": {
       "status": "ok",
-      "age_minutes": 0.0,
-      "odds_observed": 0,
+      "age_minutes": 0.1,
+      "odds_observed": 9,
       "source_file": "priority-espn-status.json",
       "scoreboards_checked": 10,
-      "priority_fixtures_seen": 7
+      "priority_fixtures_seen": 8
     },
     "espn_boxscore": {
       "status": "ok",
@@ -34,8 +34,8 @@
       "source_file": "public-no-key/status.json"
     },
     "pinnacle": {
-      "status": "ok",
-      "age_minutes": 21.2,
+      "status": "stale",
+      "age_minutes": 394.9,
       "odds_observed": 1332,
       "source_file": "public-no-key/pinnacle-status.json",
       "games_priced": 10,
@@ -45,9 +45,9 @@
   "priority_coverage": {
     "status": "ok",
     "important_games": 11,
-    "verified_bookmaker_games": 10,
-    "missing_bookmaker_price_games": 1
+    "verified_bookmaker_games": 7,
+    "missing_bookmaker_price_games": 4
   },
-  "overall_status": "ok",
+  "overall_status": "degraded",
   "important": "Sources marked ok mean freshness/availability, NOT that every fixture has verified bookmaker prices or matched liquidity."
 }
