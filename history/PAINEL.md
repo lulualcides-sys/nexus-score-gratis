@@ -2,33 +2,36 @@
 
 **CONFIDENCIAL:** este painel inclui dados financeiros. Mantenha o repositório GitHub privado.
 
-Atualizado pelo GitHub Actions. Último status da coleta: **2026-12-26T02:58:09.622985+00:00**.
+Atualizado pelo GitHub Actions. Último status da coleta: **2026-12-26T09:54:17.813028+00:00**.
 
-Fontes da última execução: **nenhuma confirmada**. Jogos ao vivo encontrados: **0**.
+Fontes da última execução: **ESPN**. Jogos ao vivo encontrados: **0**.
 
 **Importante:** odds 1X2 reais podem ser salvas por outro módulo; sinais EV+ só existem quando há modelo com dados anteriores ao jogo. P/L da Bolsa é histórico independente, não resultado dos sinais.
 
 | Dia | Partida | Placar | Pressão (minutos) | Scouts/mercados observáveis |
 |---|---|---|---:|---|
+| 2026-12-28 | FC Porto × C.D. Nacional | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-28 | Maritimo × Braga | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-28 | Gil Vicente × Arouca | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2026-12-27 | KV Mechelen × Zulte-Waregem | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-27 | Anderlecht × Sint-Truidense | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-27 | Anderlecht × Sint-Truidense | 0-0 | 0 | Match Odds 1X2: Casa 1,83, Empate 3,95, Fora 3,70 |
 | 2026-12-27 | KAA Gent × Antwerp | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2026-12-27 | Racing Genk × Lommel SK | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2026-12-27 | Crystal Palace × Arsenal | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-27 | Coventry City × Chelsea | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-27 | Coventry City × Chelsea | 0-0 | 0 | Match Odds 1X2: Casa 4,70, Empate 4,30, Fora 1,65 |
 | 2026-12-27 | Manchester United × Nottingham Forest | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2026-12-27 | Saudi Arabia × Qatar | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-27 | Virtus Entella × Benevento | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-27 | Sudtirol × Carrarese | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-27 | Virtus Entella × Benevento | 0-0 | 0 | Match Odds 1X2: Casa 3,40, Empate 3,25, Fora 2,15 |
+| 2026-12-27 | Sudtirol × Carrarese | 0-0 | 0 | Match Odds 1X2: Casa 2,95, Empate 2,85, Fora 2,65 |
 | 2026-12-27 | Sampdoria × Hellas Verona | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-27 | Modena × Palermo | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-27 | Mantova × Padova | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-27 | Cremonese × Ascoli | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-27 | Modena × Palermo | 0-0 | 0 | Match Odds 1X2: Casa 2,20, Empate 3,20, Fora 3,30 |
+| 2026-12-27 | Mantova × Padova | 0-0 | 0 | Match Odds 1X2: Casa 1,51, Empate 4,30, Fora 5,50 |
+| 2026-12-27 | Cremonese × Ascoli | 0-0 | 0 | Match Odds 1X2: Casa 2,00, Empate 3,55, Fora 3,40 |
 | 2026-12-27 | Cesena × Pisa | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-27 | Catanzaro × Empoli | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-27 | Arezzo × Vicenza | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-27 | Catanzaro × Empoli | 0-0 | 0 | Match Odds 1X2: Casa 1,77, Empate 3,80, Fora 4,10 |
+| 2026-12-27 | Arezzo × Vicenza | 0-0 | 0 | Match Odds 1X2: Casa 2,25, Empate 3,05, Fora 3,40 |
 | 2026-12-27 | Santa Clara × Estrela | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-27 | Heart of Midlothian × Hibernian | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-27 | Heart of Midlothian × Hibernian | 0-0 | 0 | Match Odds 1X2: Casa 1,59, Empate 4,20, Fora 5,00 |
 | 2026-12-26 | Standard Liege × Union St.-Gilloise | 0-0 | 0 | Match Odds 1X2: Casa 5,50, Empate 4,40, Fora 1,51 |
 | 2026-12-26 | RAAL La Louvière × Waasland-Beveren | 0-0 | 0 | Match Odds 1X2: Casa 2,75, Empate 3,40, Fora 2,40 |
 | 2026-12-26 | OH Leuven × KVC Westerlo | 0-0 | 0 | Match Odds 1X2: Casa 1,95, Empate 3,90, Fora 3,50 |
@@ -205,7 +208,7 @@ Taxa descritiva de observações; sinais dentro da mesma partida podem ser corre
 
 ## Alertas automáticos do NEXUS Original 5.29 — execução na nuvem
 
-**Registros:** 12069 | **Jogos monitorados:** 4 | **Ao vivo:** 0 | **Termômetros recentes:** 0.
+**Registros:** 12069 | **Jogos monitorados:** 55 | **Ao vivo:** 0 | **Termômetros recentes:** 0.
 
 Regra proveniente do motor 5.29; scouts acumulados são fotografias, não o minuto real de um lance. Nenhuma odd ao vivo ou EV+ é deduzida de pressão. Registro com PC desligado: GitHub Actions.
 
@@ -314,7 +317,7 @@ Regra proveniente do motor 5.29; scouts acumulados são fotografias, não o minu
 
 ## Odds verificadas e EV+ experimental
 
-Jogos com odds registradas nos ultimos dias: **54**.
+Jogos com odds registradas nos ultimos dias: **64**.
 Novas cotacoes capturadas na ultima execucao: **0**.
 Sinais pendentes: **0**. Sinais liquidados: **0**. Acertos entre liquidados: **0**.
 Um EV+ estimado nao garante lucro; sem odds e probabilidade validas nenhum sinal e fabricado.
