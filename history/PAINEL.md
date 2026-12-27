@@ -2,9 +2,9 @@
 
 **CONFIDENCIAL:** este painel inclui dados financeiros. Mantenha o repositório GitHub privado.
 
-Atualizado pelo GitHub Actions. Último status da coleta: **2026-12-27T19:44:14.598264+00:00**.
+Atualizado pelo GitHub Actions. Último status da coleta: **2026-12-27T23:49:59.698910+00:00**.
 
-Fontes da última execução: **ESPN**. Jogos ao vivo encontrados: **3**.
+Fontes da última execução: **ESPN**. Jogos ao vivo encontrados: **0**.
 
 **Importante:** odds 1X2 reais podem ser salvas por outro módulo; sinais EV+ só existem quando há modelo com dados anteriores ao jogo. P/L da Bolsa é histórico independente, não resultado dos sinais.
 
@@ -54,17 +54,17 @@ Fontes da última execução: **ESPN**. Jogos ao vivo encontrados: **3**.
 | 2026-12-28 | FC Porto × C.D. Nacional | 0-0 | 0 | Match Odds 1X2: Casa 1,10, Empate 9,50, Fora 17,00 |
 | 2026-12-28 | Maritimo × Braga | 0-0 | 0 | Match Odds 1X2: Casa 5,00, Empate 3,85, Fora 1,65 |
 | 2026-12-28 | Gil Vicente × Arouca | 0-0 | 0 | Match Odds 1X2: Casa 2,05, Empate 3,30, Fora 3,60 |
-| 2026-12-27 | KV Mechelen × Zulte-Waregem | 1-0 | 0 | Chutes no alvo: 3.0×1.0; Match Odds 1X2: Casa 2,90, Empate 3,35, Fora 2,35 |
+| 2026-12-27 | KV Mechelen × Zulte-Waregem | 2-1 | 0 | Chutes no alvo: 6.0×4.0; Match Odds 1X2: Casa 2,90, Empate 3,35, Fora 2,35 |
 | 2026-12-27 | Anderlecht × Sint-Truidense | 2-2 | 0 | Chutes no alvo: 7.0×7.0; Match Odds 1X2: Casa 1,83, Empate 3,95, Fora 3,70 |
 | 2026-12-27 | KAA Gent × Antwerp | 3-0 | 0 | Chutes no alvo: 9.0×1.0; Match Odds 1X2: Casa 1,61, Empate 4,00, Fora 5,00 |
 | 2026-12-27 | Racing Genk × Lommel SK | 0-1 | 0 | Chutes no alvo: 5.0×3.0; Match Odds 1X2: Casa 1,36, Empate 5,25, Fora 7,00 |
-| 2026-12-27 | Crystal Palace × Arsenal | 0-0 | 0 | Chutes no alvo: 0.0×3.0; Match Odds 1X2: Casa 8,00, Empate 5,00, Fora 1,38 |
+| 2026-12-27 | Crystal Palace × Arsenal | 1-1 | 0 | Chutes no alvo: 1.0×7.0; Match Odds 1X2: Casa 8,00, Empate 5,00, Fora 1,38 |
 | 2026-12-27 | Coventry City × Chelsea | 1-3 | 0 | Chutes no alvo: 4.0×4.0; Match Odds 1X2: Casa 4,70, Empate 4,30, Fora 1,65 |
 | 2026-12-27 | Manchester United × Nottingham Forest | 2-0 | 0 | Chutes no alvo: 3.0×4.0; Match Odds 1X2: Casa 2,10, Empate 3,70, Fora 3,35 |
 | 2026-12-27 | Saudi Arabia × Qatar | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2026-12-27 | Virtus Entella × Benevento | 1-0 | 0 | Chutes no alvo: 3.0×3.0; Match Odds 1X2: Casa 3,40, Empate 3,25, Fora 2,15 |
 | 2026-12-27 | Sudtirol × Carrarese | 0-3 | 0 | Chutes no alvo: 1.0×5.0; Match Odds 1X2: Casa 2,95, Empate 2,85, Fora 2,65 |
-| 2026-12-27 | Sampdoria × Hellas Verona | 1-1 | 0 | Chutes no alvo: 3.0×4.0; Match Odds 1X2: Casa 2,85, Empate 3,15, Fora 2,50 |
+| 2026-12-27 | Sampdoria × Hellas Verona | 2-3 | 0 | Chutes no alvo: 5.0×8.0; Match Odds 1X2: Casa 2,85, Empate 3,15, Fora 2,50 |
 | 2026-12-27 | Modena × Palermo | 1-1 | 0 | Chutes no alvo: 5.0×2.0; Match Odds 1X2: Casa 2,20, Empate 3,20, Fora 3,30 |
 | 2026-12-27 | Mantova × Padova | 1-0 | 0 | Chutes no alvo: 4.0×2.0; Match Odds 1X2: Casa 1,51, Empate 4,30, Fora 5,50 |
 | 2026-12-27 | Cremonese × Ascoli | 1-1 | 0 | Chutes no alvo: 2.0×2.0; Match Odds 1X2: Casa 2,00, Empate 3,55, Fora 3,40 |
@@ -249,7 +249,7 @@ Taxa descritiva de observações; sinais dentro da mesma partida podem ser corre
 
 ## Alertas automáticos do NEXUS Original 5.29 — execução na nuvem
 
-**Registros:** 12080 | **Jogos monitorados:** 73 | **Ao vivo:** 3 | **Termômetros recentes:** 0.
+**Registros:** 12080 | **Jogos monitorados:** 73 | **Ao vivo:** 0 | **Termômetros recentes:** 0.
 
 Regra proveniente do motor 5.29; scouts acumulados são fotografias, não o minuto real de um lance. Nenhuma odd ao vivo ou EV+ é deduzida de pressão. Registro com PC desligado: GitHub Actions.
 
