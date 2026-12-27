@@ -2,9 +2,9 @@
 
 **CONFIDENCIAL:** este painel inclui dados financeiros. Mantenha o repositório GitHub privado.
 
-Atualizado pelo GitHub Actions. Último status da coleta: **2026-12-26T20:51:40.746341+00:00**.
+Atualizado pelo GitHub Actions. Último status da coleta: **2026-12-27T00:44:07.872793+00:00**.
 
-Fontes da última execução: **ESPN**. Jogos ao vivo encontrados: **1**.
+Fontes da última execução: **ESPN**. Jogos ao vivo encontrados: **0**.
 
 **Importante:** odds 1X2 reais podem ser salvas por outro módulo; sinais EV+ só existem quando há modelo com dados anteriores ao jogo. P/L da Bolsa é histórico independente, não resultado dos sinais.
 
@@ -32,13 +32,13 @@ Fontes da última execução: **ESPN**. Jogos ao vivo encontrados: **1**.
 | 2026-12-27 | Arezzo × Vicenza | 0-0 | 0 | Match Odds 1X2: Casa 2,25, Empate 3,05, Fora 3,40 |
 | 2026-12-27 | Santa Clara × Estrela | 0-0 | 0 | Match Odds 1X2: Casa 1,95, Empate 3,45, Fora 3,75 |
 | 2026-12-27 | Heart of Midlothian × Hibernian | 0-0 | 0 | Match Odds 1X2: Casa 1,59, Empate 4,20, Fora 5,00 |
-| 2026-12-26 | Standard Liege × Union St.-Gilloise | 0-0 | 0 | Chutes no alvo: 0.0×2.0; Match Odds 1X2: Casa 5,50, Empate 4,40, Fora 1,51 |
-| 2026-12-26 | RAAL La Louvière × Waasland-Beveren | 0-0 | 0 | Chutes no alvo: 1.0×2.0; Match Odds 1X2: Casa 2,75, Empate 3,40, Fora 2,40 |
+| 2026-12-26 | Standard Liege × Union St.-Gilloise | 0-3 | 0 | Chutes no alvo: 0.0×9.0; Match Odds 1X2: Casa 5,50, Empate 4,40, Fora 1,51 |
+| 2026-12-26 | RAAL La Louvière × Waasland-Beveren | 0-1 | 0 | Chutes no alvo: 2.0×3.0; Match Odds 1X2: Casa 2,75, Empate 3,40, Fora 2,40 |
 | 2026-12-26 | OH Leuven × KVC Westerlo | 0-0 | 0 | Chutes no alvo: 2.0×2.0; Match Odds 1X2: Casa 1,95, Empate 3,90, Fora 3,50 |
 | 2026-12-26 | KV Kortrijk × Cercle Brugge KSV | 0-1 | 0 | Chutes no alvo: 1.0×5.0; Match Odds 1X2: Casa 2,45, Empate 3,55, Fora 2,65 |
 | 2026-12-26 | Club Brugge × Royal Charleroi SC | 2-2 | 0 | Match Odds 1X2: Casa 1,34, Empate 5,50, Fora 7,00 |
 | 2026-12-26 | Tottenham Hotspur × AFC Bournemouth | 1-0 | 0 | Chutes no alvo: 4.0×3.0; Match Odds 1X2: Casa 2,25, Empate 3,55, Fora 3,10 |
-| 2026-12-26 | Newcastle United × Manchester City | 1-2 | 0 | Chutes no alvo: 3.0×4.0; Match Odds 1X2: Casa 3,75, Empate 4,10, Fora 1,87 |
+| 2026-12-26 | Newcastle United × Manchester City | 1-2 | 0 | Chutes no alvo: 5.0×6.0; Match Odds 1X2: Casa 3,75, Empate 4,10, Fora 1,87 |
 | 2026-12-26 | Hull City × Liverpool | 1-1 | 0 | Chutes no alvo: 3.0×7.0; Match Odds 1X2: Casa 6,00, Empate 4,60, Fora 1,51 |
 | 2026-12-26 | Fulham × Brighton & Hove Albion | 0-4 | 0 | Chutes no alvo: 3.0×8.0; Match Odds 1X2: Casa 4,00, Empate 3,70, Fora 1,91 |
 | 2026-12-26 | Aston Villa × Leeds United | 2-0 | 0 | Match Odds 1X2: Casa 2,20, Empate 3,50, Fora 3,25 |
@@ -59,8 +59,8 @@ Fontes da última execução: **ESPN**. Jogos ao vivo encontrados: **1**.
 | 2026-12-26 | Stevenage × Reading | 0-3 | 0 | Match Odds 1X2: Casa 3,25, Empate 3,60, Fora 2,05 |
 | 2026-12-26 | Peterborough United × Wycombe Wanderers | 2-1 | 0 | Match Odds 1X2: Casa 2,65, Empate 3,65, Fora 2,40 |
 | 2026-12-26 | Oxford United × Plymouth Argyle | 0-2 | 0 | Match Odds 1X2: Casa 1,87, Empate 3,70, Fora 3,75 |
-| 2026-12-26 | Notts County × Cambridge United | 2-0 | 0 | Match Odds 1X2: Casa 1,87, Empate 3,50, Fora 4,00 |
-| 2026-12-26 | Milton Keynes Dons × Leyton Orient | 3-1 | 0 | Match Odds 1X2: Casa 1,83, Empate 3,70, Fora 3,90 |
+| 2026-12-26 | Notts County × Cambridge United | 2-0 | 0 | Chutes no alvo: 4.0×3.0; Match Odds 1X2: Casa 1,87, Empate 3,50, Fora 4,00 |
+| 2026-12-26 | Milton Keynes Dons × Leyton Orient | 3-1 | 0 | Chutes no alvo: 6.0×4.0; Match Odds 1X2: Casa 1,83, Empate 3,70, Fora 3,90 |
 | 2026-12-26 | Mansfield Town × Barnsley | 1-3 | 0 | Chutes no alvo: 3.0×3.0; Match Odds 1X2: Casa 2,00, Empate 3,85, Fora 3,25 |
 | 2026-12-26 | Luton Town × Bromley | 5-0 | 0 | Chutes no alvo: 9.0×3.0; Match Odds 1X2: Casa 1,24, Empate 6,00, Fora 9,50 |
 | 2026-12-26 | Leicester City × AFC Wimbledon | 4-1 | 0 | Chutes no alvo: 11.0×2.0; Match Odds 1X2: Casa 1,29, Empate 5,75, Fora 8,50 |
@@ -208,7 +208,7 @@ Taxa descritiva de observações; sinais dentro da mesma partida podem ser corre
 
 ## Alertas automáticos do NEXUS Original 5.29 — execução na nuvem
 
-**Registros:** 12077 | **Jogos monitorados:** 55 | **Ao vivo:** 3 | **Termômetros recentes:** 0.
+**Registros:** 12077 | **Jogos monitorados:** 55 | **Ao vivo:** 0 | **Termômetros recentes:** 0.
 
 Regra proveniente do motor 5.29; scouts acumulados são fotografias, não o minuto real de um lance. Nenhuma odd ao vivo ou EV+ é deduzida de pressão. Registro com PC desligado: GitHub Actions.
 
