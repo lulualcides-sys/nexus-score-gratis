@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-28T06:18:40.511396+00:00",
+  "checked_at": "2026-12-28T17:10:31.887109+00:00",
   "horizon_hours": 48,
   "important_games": 8,
   "verified_bookmaker_games": 3,
@@ -113,7 +113,7 @@
       "data_sources": [
         "ESPN"
       ],
-      "verified_quotes": 16,
+      "verified_quotes": 22,
       "observed_corner_counts": false,
       "observed_card_counts": false,
       "observed_shots_on_counts": false,
@@ -135,7 +135,7 @@
       "data_sources": [
         "ESPN"
       ],
-      "verified_quotes": 12,
+      "verified_quotes": 18,
       "observed_corner_counts": false,
       "observed_card_counts": false,
       "observed_shots_on_counts": false,
@@ -157,7 +157,7 @@
       "data_sources": [
         "ESPN"
       ],
-      "verified_quotes": 12,
+      "verified_quotes": 19,
       "observed_corner_counts": false,
       "observed_card_counts": false,
       "observed_shots_on_counts": false,

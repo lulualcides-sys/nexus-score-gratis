@@ -1,15 +1,46 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-28T06:18:36.151771+00:00",
+  "checked_at": "2026-12-28T17:10:28.619712+00:00",
   "boards_requested": 10,
   "boards_ok": 10,
-  "priority_fixtures_seen": 3,
+  "priority_fixtures_seen": 8,
   "created_games": 0,
-  "new_quotes": 0,
-  "summary_checks": 0,
-  "summary_with_prices": 0,
+  "new_quotes": 9,
+  "summary_checks": 3,
+  "summary_with_prices": 3,
   "errors": [],
-  "missing_quote_fixtures": [],
+  "missing_quote_fixtures": [
+    {
+      "fixture": "Casa Pia x FC Famalicao",
+      "league": "por.1",
+      "kickoff": 1798569900,
+      "reason": "no_verified_public_1x2"
+    },
+    {
+      "fixture": "Benfica x Sporting CP",
+      "league": "por.1",
+      "kickoff": 1798577100,
+      "reason": "no_verified_public_1x2"
+    },
+    {
+      "fixture": "Hull City x Leeds United",
+      "league": "eng.1",
+      "kickoff": 1798572600,
+      "reason": "no_verified_public_1x2"
+    },
+    {
+      "fixture": "Tottenham Hotspur x Brighton & Hove Albion",
+      "league": "eng.1",
+      "kickoff": 1798572600,
+      "reason": "no_verified_public_1x2"
+    },
+    {
+      "fixture": "Everton x Manchester City",
+      "league": "eng.1",
+      "kickoff": 1798575300,
+      "reason": "no_verified_public_1x2"
+    }
+  ],
   "source": "ESPN public JSON scoreboard no key",
   "scope": "Independent source, no liquidity claim"
 }
