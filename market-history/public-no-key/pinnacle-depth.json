@@ -1,70 +1,70 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-30T06:43:46.179133+00:00",
-  "bookmaker_snapshot_at": "2026-12-30T06:43:45.404551+00:00",
+  "checked_at": "2026-12-30T17:06:24.788989+00:00",
+  "bookmaker_snapshot_at": "2026-12-30T17:06:23.845147+00:00",
   "status": "fresh",
-  "matches_catalogued": 7,
-  "matches_with_priced_markets": 7,
-  "odds_eligible_for_quality": 764,
+  "matches_catalogued": 9,
+  "matches_with_priced_markets": 9,
+  "odds_eligible_for_quality": 946,
   "invalid_quote_records": 0,
-  "complete_market_lines": 375,
+  "complete_market_lines": 464,
   "incomplete_market_lines": 0,
   "families": {
     "asian_handicap": {
-      "games": 7,
-      "odds": 168,
-      "complete_lines": 84,
+      "games": 9,
+      "odds": 202,
+      "complete_lines": 101,
       "incomplete_lines": 0,
-      "median_overround_pct": 3.55
+      "median_overround_pct": 3.11
     },
     "first_half_goals": {
-      "games": 7,
-      "odds": 112,
-      "complete_lines": 56,
+      "games": 9,
+      "odds": 142,
+      "complete_lines": 71,
       "incomplete_lines": 0,
-      "median_overround_pct": 5.04
+      "median_overround_pct": 4.61
     },
     "first_half_handicap": {
-      "games": 7,
-      "odds": 84,
-      "complete_lines": 42,
+      "games": 9,
+      "odds": 106,
+      "complete_lines": 53,
       "incomplete_lines": 0,
-      "median_overround_pct": 4.03
+      "median_overround_pct": 3.61
     },
     "first_half_team_goals": {
-      "games": 7,
-      "odds": 28,
-      "complete_lines": 14,
+      "games": 9,
+      "odds": 36,
+      "complete_lines": 18,
       "incomplete_lines": 0,
-      "median_overround_pct": 5.21
+      "median_overround_pct": 4.78
     },
     "half_time": {
-      "games": 7,
-      "odds": 21,
-      "complete_lines": 7,
+      "games": 9,
+      "odds": 27,
+      "complete_lines": 9,
       "incomplete_lines": 0,
-      "median_overround_pct": 4.04
+      "median_overround_pct": 3.51
     },
     "match_odds": {
-      "games": 7,
-      "odds": 21,
-      "complete_lines": 7,
+      "games": 9,
+      "odds": 27,
+      "complete_lines": 9,
       "incomplete_lines": 0,
-      "median_overround_pct": 3.36
+      "median_overround_pct": 3.04
     },
     "team_goals": {
-      "games": 7,
-      "odds": 92,
-      "complete_lines": 46,
+      "games": 9,
+      "odds": 114,
+      "complete_lines": 57,
       "incomplete_lines": 0,
-      "median_overround_pct": 5.21
+      "median_overround_pct": 4.81
     },
     "total_goals": {
-      "games": 7,
-      "odds": 238,
-      "complete_lines": 119,
+      "games": 9,
+      "odds": 292,
+      "complete_lines": 146,
       "incomplete_lines": 0,
-      "median_overround_pct": 4.3
+      "median_overround_pct": 4.11
     }
   },
   "examples": [
@@ -73,61 +73,61 @@
       "market_family": "match_odds",
       "raw_market_key": "s;0;m",
       "line_from_market_key": "s;0;m",
-      "observed_at": "2026-12-30T06:43:45.404551+00:00",
+      "observed_at": "2026-12-30T17:06:23.845147+00:00",
       "selections": {
-        "home": 2.09,
-        "away": 3.69,
-        "draw": 3.55
+        "home": 2.02,
+        "away": 3.87,
+        "draw": 3.68
       },
-      "overround_pct": 3.12
+      "overround_pct": 2.52
     },
     {
       "fixture": "Newcastle United x Nottingham Forest",
       "market_family": "asian_handicap",
       "raw_market_key": "s;0;s;-0.5",
       "line_from_market_key": "s;0;s;-0.5",
-      "observed_at": "2026-12-30T06:43:45.404551+00:00",
+      "observed_at": "2026-12-30T17:06:23.845147+00:00",
       "selections": {
-        "home": 2.1,
-        "away": 1.8264
+        "home": 2.02,
+        "away": 1.9009
       },
-      "overround_pct": 2.37
+      "overround_pct": 2.11
     },
     {
       "fixture": "Newcastle United x Nottingham Forest",
       "market_family": "asian_handicap",
       "raw_market_key": "s;0;s;-1.5",
       "line_from_market_key": "s;0;s;-1.5",
-      "observed_at": "2026-12-30T06:43:45.404551+00:00",
+      "observed_at": "2026-12-30T17:06:23.845147+00:00",
       "selections": {
-        "home": 3.93,
-        "away": 1.2801
+        "home": 3.69,
+        "away": 1.3155
       },
-      "overround_pct": 3.56
+      "overround_pct": 3.12
     },
     {
       "fixture": "Newcastle United x Nottingham Forest",
       "market_family": "asian_handicap",
       "raw_market_key": "s;0;s;-1.25",
       "line_from_market_key": "s;0;s;-1.25",
-      "observed_at": "2026-12-30T06:43:45.404551+00:00",
+      "observed_at": "2026-12-30T17:06:23.845147+00:00",
       "selections": {
-        "home": 3.51,
-        "away": 1.3322
+        "home": 3.29,
+        "away": 1.3745
       },
-      "overround_pct": 3.55
+      "overround_pct": 3.15
     },
     {
       "fixture": "Newcastle United x Nottingham Forest",
       "market_family": "asian_handicap",
       "raw_market_key": "s;0;s;-1.0",
       "line_from_market_key": "s;0;s;-1.0",
-      "observed_at": "2026-12-30T06:43:45.404551+00:00",
+      "observed_at": "2026-12-30T17:06:23.845147+00:00",
       "selections": {
-        "home": 3.09,
-        "away": 1.4115
+        "home": 2.9,
+        "away": 1.4673
       },
-      "overround_pct": 3.21
+      "overround_pct": 2.64
     }
   ],
   "limits": "Sem mercados de cartões/escanteios comprovados, sem volume de bolsa negociado em BRL, sem margem positiva garantida e sem execução."
