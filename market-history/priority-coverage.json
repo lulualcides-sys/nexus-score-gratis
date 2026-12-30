@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-30T10:40:12.351533+00:00",
+  "checked_at": "2026-12-30T18:09:26.885990+00:00",
   "horizon_hours": 48,
   "important_games": 8,
   "verified_bookmaker_games": 8,
@@ -19,16 +19,16 @@
     "status": "checked",
     "matched": 7,
     "new_verified_game": 0,
-    "offers": 931,
+    "offers": 929,
     "market_families": {
+      "match_odds": 42,
+      "team_goals": 110,
+      "asian_handicap": 238,
+      "total_goals": 266,
       "half_time": 21,
       "first_half_team_goals": 28,
       "first_half_handicap": 112,
-      "first_half_goals": 112,
-      "match_odds": 42,
-      "team_goals": 112,
-      "asian_handicap": 238,
-      "total_goals": 266
+      "first_half_goals": 112
     }
   },
   "official_corners_cards": {
@@ -41,75 +41,106 @@
   },
   "book_quality": {
     "status": "fresh",
-    "bookmaker_snapshot_at": "2026-12-30T06:43:45.404551+00:00",
-    "complete_market_lines": 375,
+    "bookmaker_snapshot_at": "2026-12-30T17:06:23.845147+00:00",
+    "complete_market_lines": 464,
     "incomplete_market_lines": 0,
-    "odds_eligible_for_quality": 764,
+    "odds_eligible_for_quality": 946,
     "invalid_quote_records": 0,
     "families": {
       "asian_handicap": {
-        "games": 7,
-        "odds": 168,
-        "complete_lines": 84,
+        "games": 9,
+        "odds": 202,
+        "complete_lines": 101,
         "incomplete_lines": 0,
-        "median_overround_pct": 3.55
+        "median_overround_pct": 3.11
       },
       "first_half_goals": {
-        "games": 7,
-        "odds": 112,
-        "complete_lines": 56,
+        "games": 9,
+        "odds": 142,
+        "complete_lines": 71,
         "incomplete_lines": 0,
-        "median_overround_pct": 5.04
+        "median_overround_pct": 4.61
       },
       "first_half_handicap": {
-        "games": 7,
-        "odds": 84,
-        "complete_lines": 42,
+        "games": 9,
+        "odds": 106,
+        "complete_lines": 53,
         "incomplete_lines": 0,
-        "median_overround_pct": 4.03
+        "median_overround_pct": 3.61
       },
       "first_half_team_goals": {
-        "games": 7,
-        "odds": 28,
-        "complete_lines": 14,
+        "games": 9,
+        "odds": 36,
+        "complete_lines": 18,
         "incomplete_lines": 0,
-        "median_overround_pct": 5.21
+        "median_overround_pct": 4.78
       },
       "half_time": {
-        "games": 7,
-        "odds": 21,
-        "complete_lines": 7,
+        "games": 9,
+        "odds": 27,
+        "complete_lines": 9,
         "incomplete_lines": 0,
-        "median_overround_pct": 4.04
+        "median_overround_pct": 3.51
       },
       "match_odds": {
-        "games": 7,
-        "odds": 21,
-        "complete_lines": 7,
+        "games": 9,
+        "odds": 27,
+        "complete_lines": 9,
         "incomplete_lines": 0,
-        "median_overround_pct": 3.36
+        "median_overround_pct": 3.04
       },
       "team_goals": {
-        "games": 7,
-        "odds": 92,
-        "complete_lines": 46,
+        "games": 9,
+        "odds": 114,
+        "complete_lines": 57,
         "incomplete_lines": 0,
-        "median_overround_pct": 5.21
+        "median_overround_pct": 4.81
       },
       "total_goals": {
-        "games": 7,
-        "odds": 238,
-        "complete_lines": 119,
+        "games": 9,
+        "odds": 292,
+        "complete_lines": 146,
         "incomplete_lines": 0,
-        "median_overround_pct": 4.3
+        "median_overround_pct": 4.11
       }
     }
   },
   "price_movements": {
     "status": "fresh",
-    "selections_with_changes": 0,
-    "historical_snapshots": 7,
-    "top_changes": []
+    "selections_with_changes": 712,
+    "historical_snapshots": 16,
+    "top_changes": [
+      {
+        "home": "Fulham",
+        "away": "Arsenal",
+        "market_family": "asian_handicap",
+        "raw_market_key": "s;0;s;0.0",
+        "selection": "home",
+        "first_odds": 5.08,
+        "last_odds": 1.3205,
+        "implied_probability_change_pp": 56.044
+      },
+      {
+        "home": "Fulham",
+        "away": "Arsenal",
+        "market_family": "asian_handicap",
+        "raw_market_key": "s;0;s;0.0",
+        "selection": "away",
+        "first_odds": 1.1942,
+        "last_odds": 3.12,
+        "implied_probability_change_pp": -51.687
+      },
+      {
+        "home": "Ipswich Town",
+        "away": "Chelsea",
+        "market_family": "asian_handicap",
+        "raw_market_key": "s;0;s;0.5",
+        "selection": "home",
+        "first_odds": 2.23,
+        "last_odds": 1.4292,
+        "implied_probability_change_pp": 25.126
+      }
+    ]
   },
   "priority_fixtures": [
     {
@@ -123,7 +154,7 @@
         "ESPN",
         "Pinnacle guest"
       ],
-      "verified_quotes": 145,
+      "verified_quotes": 183,
       "observed_corner_counts": false,
       "observed_card_counts": false,
       "observed_shots_on_counts": false,
@@ -147,7 +178,7 @@
         "ESPN",
         "Pinnacle guest"
       ],
-      "verified_quotes": 144,
+      "verified_quotes": 153,
       "observed_corner_counts": false,
       "observed_card_counts": false,
       "observed_shots_on_counts": false,
@@ -171,7 +202,7 @@
         "ESPN",
         "Pinnacle guest"
       ],
-      "verified_quotes": 142,
+      "verified_quotes": 152,
       "observed_corner_counts": false,
       "observed_card_counts": false,
       "observed_shots_on_counts": false,
@@ -195,7 +226,7 @@
         "ESPN",
         "Pinnacle guest"
       ],
-      "verified_quotes": 145,
+      "verified_quotes": 152,
       "observed_corner_counts": false,
       "observed_card_counts": false,
       "observed_shots_on_counts": false,
@@ -219,7 +250,7 @@
         "ESPN",
         "Pinnacle guest"
       ],
-      "verified_quotes": 144,
+      "verified_quotes": 181,
       "observed_corner_counts": false,
       "observed_card_counts": false,
       "observed_shots_on_counts": false,
@@ -229,7 +260,7 @@
       "tipsaudit_source_url": null,
       "tipsaudit_id": null,
       "source_confirmed": "NEXUS or ESPN",
-      "pinnacle_guest_quotes": 135,
+      "pinnacle_guest_quotes": 133,
       "coverage": "verified_price"
     },
     {
@@ -243,7 +274,7 @@
         "ESPN",
         "Pinnacle guest"
       ],
-      "verified_quotes": 142,
+      "verified_quotes": 148,
       "observed_corner_counts": false,
       "observed_card_counts": false,
       "observed_shots_on_counts": false,
@@ -267,7 +298,7 @@
         "ESPN",
         "Pinnacle guest"
       ],
-      "verified_quotes": 145,
+      "verified_quotes": 152,
       "observed_corner_counts": false,
       "observed_card_counts": false,
       "observed_shots_on_counts": false,
@@ -290,7 +321,7 @@
       "data_sources": [
         "ESPN"
       ],
-      "verified_quotes": 9,
+      "verified_quotes": 12,
       "observed_corner_counts": false,
       "observed_card_counts": false,
       "observed_shots_on_counts": false,
