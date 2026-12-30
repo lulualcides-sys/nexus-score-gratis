@@ -2,9 +2,9 @@
 
 **CONFIDENCIAL:** este painel inclui dados financeiros. Mantenha o repositório GitHub privado.
 
-Atualizado pelo GitHub Actions. Último status da coleta: **2026-12-30T15:05:34.019983+00:00**.
+Atualizado pelo GitHub Actions. Último status da coleta: **2026-12-30T21:20:28.237699+00:00**.
 
-Fontes da última execução: **ESPN**. Jogos ao vivo encontrados: **0**.
+Fontes da última execução: **ESPN**. Jogos ao vivo encontrados: **14**.
 
 **Importante:** odds 1X2 reais podem ser salvas por outro módulo; sinais EV+ só existem quando há modelo com dados anteriores ao jogo. P/L da Bolsa é histórico independente, não resultado dos sinais.
 
@@ -48,20 +48,20 @@ Fontes da última execução: **ESPN**. Jogos ao vivo encontrados: **0**.
 | 2026-12-31 | Al Kholood × Al Hazem | 0-0 | 0 | Match Odds 1X2: Casa 2,05, Empate 3,70, Fora 3,20 |
 | 2026-12-31 | Al Ittihad × Al Taawoun | 0-0 | 0 | Match Odds 1X2: Casa 1,51, Empate 4,40, Fora 5,25 |
 | 2026-12-31 | Al Ettifaq × Al Fayha | 0-0 | 0 | Match Odds 1X2: Casa 1,91, Empate 3,85, Fora 3,65 |
-| 2026-12-30 | Coventry City × Brentford | 0-0 | 0 | Match Odds 1X2: Casa 4,40, Empate 4,10, Fora 1,74 |
-| 2026-12-30 | Newcastle United × Nottingham Forest | 0-0 | 0 | Match Odds 1X2: Casa 2,10, Empate 3,55, Fora 3,40 |
-| 2026-12-30 | Manchester United × Sunderland | 0-0 | 0 | Match Odds 1X2: Casa 1,57, Empate 4,50, Fora 5,25 |
-| 2026-12-30 | Ipswich Town × Chelsea | 0-0 | 0 | Match Odds 1X2: Casa 4,90, Empate 4,30, Fora 1,65 |
-| 2026-12-30 | Fulham × Arsenal | 0-0 | 0 | Match Odds 1X2: Casa 6,50, Empate 4,50, Fora 1,50 |
-| 2026-12-30 | Crystal Palace × AFC Bournemouth | 0-0 | 0 | Match Odds 1X2: Casa 3,65, Empate 3,80, Fora 1,95 |
-| 2026-12-30 | Aston Villa × Liverpool | 0-0 | 0 | Match Odds 1X2: Casa 2,55, Empate 3,85, Fora 2,50 |
-| 2026-12-30 | Estoril × Alverca | 0-0 | 0 | Match Odds 1X2: Casa 2,55, Empate 3,35, Fora 2,65 |
-| 2026-12-30 | St Johnstone × Heart of Midlothian | 0-0 | 0 | Match Odds 1X2: Casa 4,80, Empate 4,40, Fora 1,59 |
-| 2026-12-30 | Rangers × Dundee | 0-0 | 0 | Match Odds 1X2: Casa 1,13, Empate 8,50, Fora 13,00 |
-| 2026-12-30 | Kilmarnock × Falkirk | 0-0 | 0 | Match Odds 1X2: Casa 2,10, Empate 3,65, Fora 3,15 |
-| 2026-12-30 | Hibernian × St Mirren | 0-0 | 0 | Match Odds 1X2: Casa 1,67, Empate 4,00, Fora 4,50 |
-| 2026-12-30 | Dundee United × Celtic | 0-0 | 0 | Match Odds 1X2: Casa 5,50, Empate 4,70, Fora 1,49 |
-| 2026-12-30 | Aberdeen × Motherwell | 0-0 | 0 | Match Odds 1X2: Casa 2,20, Empate 3,55, Fora 3,00 |
+| 2026-12-30 | Coventry City × Brentford | 1-3 | 0 | Chutes no alvo: 5.0×7.0; Match Odds 1X2: Casa 4,40, Empate 4,10, Fora 1,74 |
+| 2026-12-30 | Newcastle United × Nottingham Forest | 2-2 | 0 | Chutes no alvo: 7.0×9.0; Match Odds 1X2: Casa 2,10, Empate 3,55, Fora 3,40 |
+| 2026-12-30 | Manchester United × Sunderland | 2-0 | 0 | Chutes no alvo: 4.0×0.0; Match Odds 1X2: Casa 1,57, Empate 4,50, Fora 5,25 |
+| 2026-12-30 | Ipswich Town × Chelsea | 0-1 | 0 | Chutes no alvo: 1.0×5.0; Match Odds 1X2: Casa 4,90, Empate 4,30, Fora 1,65 |
+| 2026-12-30 | Fulham × Arsenal | 1-2 | 0 | Chutes no alvo: 1.0×8.0; Match Odds 1X2: Casa 6,50, Empate 4,50, Fora 1,50 |
+| 2026-12-30 | Crystal Palace × AFC Bournemouth | 0-1 | 0 | Chutes no alvo: 1.0×5.0; Match Odds 1X2: Casa 3,65, Empate 3,80, Fora 1,95 |
+| 2026-12-30 | Aston Villa × Liverpool | 2-1 | 0 | Chutes no alvo: 6.0×3.0; Match Odds 1X2: Casa 2,55, Empate 3,85, Fora 2,50 |
+| 2026-12-30 | Estoril × Alverca | 1-0 | 0 | Chutes no alvo: 2.0×1.0; Match Odds 1X2: Casa 2,55, Empate 3,35, Fora 2,65 |
+| 2026-12-30 | St Johnstone × Heart of Midlothian | 0-0 | 0 | Chutes no alvo: 4.0×5.0; Match Odds 1X2: Casa 4,80, Empate 4,40, Fora 1,59 |
+| 2026-12-30 | Rangers × Dundee | 3-0 | 0 | Chutes no alvo: 5.0×0.0; Match Odds 1X2: Casa 1,13, Empate 8,50, Fora 13,00 |
+| 2026-12-30 | Kilmarnock × Falkirk | 2-0 | 0 | Chutes no alvo: 4.0×3.0; Match Odds 1X2: Casa 2,10, Empate 3,65, Fora 3,15 |
+| 2026-12-30 | Hibernian × St Mirren | 1-0 | 0 | Chutes no alvo: 1.0×6.0; Match Odds 1X2: Casa 1,67, Empate 4,00, Fora 4,50 |
+| 2026-12-30 | Dundee United × Celtic | 1-2 | 0 | Chutes no alvo: 4.0×4.0; Match Odds 1X2: Casa 5,50, Empate 4,70, Fora 1,49 |
+| 2026-12-30 | Aberdeen × Motherwell | 1-1 | 0 | Chutes no alvo: 4.0×2.0; Match Odds 1X2: Casa 2,20, Empate 3,55, Fora 3,00 |
 | 2026-12-29 | Tottenham Hotspur × Brighton & Hove Albion | 1-1 | 0 | Match Odds 1X2: Casa 2,90, Empate 3,40, Fora 2,45 |
 | 2026-12-29 | Hull City × Leeds United | 0-5 | 0 | Match Odds 1X2: Casa 4,30, Empate 3,55, Fora 1,87 |
 | 2026-12-29 | Everton × Manchester City | 0-0 | 0 | Chutes no alvo: 3.0×1.0; Match Odds 1X2: Casa 5,00, Empate 4,30, Fora 1,62 |
@@ -131,8 +131,8 @@ Ainda sem snapshot de operacoes importadas. Nenhum resultado inferido.
 
 ## Análise descritiva de alertas — janela de 10 minutos
 
-**Observações:** 12080 | **Jogos distintos:** 3831 | **Resultados verificáveis:** 6633 | **Com gol:** 2601 | **Sem gol:** 4032 | **Taxa observada:** 39.2%.
-**Evolução da amostra:** 65 datas com coletas | 102 pendentes | 2300 indeterminados | 3045 incompletos.
+**Observações:** 12093 | **Jogos distintos:** 3841 | **Resultados verificáveis:** 6633 | **Com gol:** 2601 | **Sem gol:** 4032 | **Taxa observada:** 39.2%.
+**Evolução da amostra:** 66 datas com coletas | 115 pendentes | 2300 indeterminados | 3045 incompletos.
 Taxa descritiva de observações; sinais dentro da mesma partida podem ser correlacionados. Sem odds de entrada e resultados individuais, não calcular lucro real em unidades.
 
 ### Tipo de sinal
@@ -141,8 +141,8 @@ Taxa descritiva de observações; sinais dentro da mesma partida podem ser corre
 |---|---:|---:|---:|---:|---:|
 | 🥶 jogo_frio | 2283 | 1524 | 613 | 911 | 40.2% |
 | ⚡ pressao_ofensiva_18 | 1862 | 1242 | 470 | 772 | 37.8% |
-| 🎯 chutes_no_alvo_5 | 2128 | 983 | 370 | 613 | 37.6% |
-| 🟥 expulsao_confirmada | 1780 | 792 | 272 | 520 | 34.3% |
+| 🎯 chutes_no_alvo_5 | 2137 | 983 | 370 | 613 | 37.6% |
+| 🟥 expulsao_confirmada | 1784 | 792 | 272 | 520 | 34.3% |
 | 🚩 escanteios_6 | 1512 | 683 | 288 | 395 | 42.2% |
 | 💣 grandes_chances_3 | 1238 | 639 | 278 | 361 | 43.5% |
 | 🔥 pressao_forte_10min | 639 | 410 | 163 | 247 | 39.8% |
@@ -174,8 +174,8 @@ Taxa descritiva de observações; sinais dentro da mesma partida podem ser corre
 | Juventus | 29 | 20 | 6 | 14 | 30.0% |
 | Brøndby IF | 28 | 20 | 10 | 10 | 50.0% |
 | Olympiacos | 28 | 20 | 1 | 19 | 5.0% |
+| AFC Bournemouth | 25 | 20 | 4 | 16 | 20.0% |
 | FC Midtjylland | 25 | 20 | 8 | 12 | 40.0% |
-| AFC Bournemouth | 24 | 20 | 4 | 16 | 20.0% |
 | Ajax | 24 | 20 | 9 | 11 | 45.0% |
 | Fulham | 20 | 20 | 3 | 17 | 15.0% |
 | Brann | 38 | 19 | 13 | 6 | 68.4% |
@@ -216,21 +216,34 @@ Taxa descritiva de observações; sinais dentro da mesma partida podem ser corre
 |---|---:|---:|---:|---:|---:|
 | 1–15′ | 305 | 219 | 75 | 144 | 34.2% |
 | 16–30′ | 761 | 565 | 191 | 374 | 33.8% |
-| 31–45′ | 2536 | 1910 | 812 | 1098 | 42.5% |
-| 46–60′ | 1594 | 1101 | 440 | 661 | 40.0% |
-| 61–75′ | 2529 | 1785 | 683 | 1102 | 38.3% |
-| 76–90′ | 3178 | 1042 | 396 | 646 | 38.0% |
+| 31–45′ | 2538 | 1910 | 812 | 1098 | 42.5% |
+| 46–60′ | 1595 | 1101 | 440 | 661 | 40.0% |
+| 61–75′ | 2532 | 1785 | 683 | 1102 | 38.3% |
+| 76–90′ | 3185 | 1042 | 396 | 646 | 38.0% |
 | 91+′ | 1177 | 11 | 4 | 7 | 36.4% |
 
 
 ## Alertas automáticos do NEXUS Original 5.29 — execução na nuvem
 
-**Registros:** 12080 | **Jogos monitorados:** 77 | **Ao vivo:** 0 | **Termômetros recentes:** 0.
+**Registros:** 12093 | **Jogos monitorados:** 77 | **Ao vivo:** 14 | **Termômetros recentes:** 0.
 
 Regra proveniente do motor 5.29; scouts acumulados são fotografias, não o minuto real de um lance. Nenhuma odd ao vivo ou EV+ é deduzida de pressão. Registro com PC desligado: GitHub Actions.
 
 | Momento UTC | Partida | Equipe | Regra / origem | Gol 5min | Gol 10min | Gol 15min | EV+ |
 |---|---|---|---|---|---|---|---|
+| 2026-12-30T21:20:35.997254+00:00 | Coventry City × Brentford | Brentford (90') | 🎯 chutes_no_alvo_5 · scout acumulado | pendente | pendente | pendente | indisponível |
+| 2026-12-30T21:20:35.997254+00:00 | Coventry City × Brentford | Coventry City (90') | 🟥 expulsao_confirmada · evento confirmado | pendente | pendente | pendente | indisponível |
+| 2026-12-30T21:20:35.997254+00:00 | Newcastle United × Nottingham Forest | Nottingham Forest (90') | 🎯 chutes_no_alvo_5 · scout acumulado | pendente | pendente | pendente | indisponível |
+| 2026-12-30T21:20:35.997254+00:00 | Ipswich Town × Chelsea | Chelsea (48') | 🎯 chutes_no_alvo_5 · scout acumulado | pendente | pendente | pendente | indisponível |
+| 2026-12-30T21:20:35.997254+00:00 | Fulham × Arsenal | Arsenal (90') | 🎯 chutes_no_alvo_5 · scout acumulado | pendente | pendente | pendente | indisponível |
+| 2026-12-30T21:20:35.997254+00:00 | Crystal Palace × AFC Bournemouth | AFC Bournemouth (87') | 🎯 chutes_no_alvo_5 · scout acumulado | pendente | pendente | pendente | indisponível |
+| 2026-12-30T21:20:35.997254+00:00 | Aston Villa × Liverpool | Aston Villa (45') | 🎯 chutes_no_alvo_5 · scout acumulado | pendente | pendente | pendente | indisponível |
+| 2026-12-30T21:20:35.997254+00:00 | Aston Villa × Liverpool | Aston Villa (45') | 🟥 expulsao_confirmada · evento confirmado | pendente | pendente | pendente | indisponível |
+| 2026-12-30T21:20:35.997254+00:00 | St Johnstone × Heart of Midlothian | Heart of Midlothian (75') | 🎯 chutes_no_alvo_5 · scout acumulado | pendente | pendente | pendente | indisponível |
+| 2026-12-30T21:20:35.997254+00:00 | Rangers × Dundee | Rangers (74') | 🎯 chutes_no_alvo_5 · scout acumulado | pendente | pendente | pendente | indisponível |
+| 2026-12-30T21:20:35.997254+00:00 | Rangers × Dundee | Dundee (74') | 🟥 expulsao_confirmada · evento confirmado | pendente | pendente | pendente | indisponível |
+| 2026-12-30T21:20:35.997254+00:00 | Hibernian × St Mirren | St Mirren (78') | 🎯 chutes_no_alvo_5 · scout acumulado | pendente | pendente | pendente | indisponível |
+| 2026-12-30T21:20:35.997254+00:00 | Aberdeen × Motherwell | Motherwell (76') | 🟥 expulsao_confirmada · evento confirmado | pendente | pendente | pendente | indisponível |
 | 2026-12-27T15:28:31.493307+00:00 | Anderlecht × Sint-Truidense | Anderlecht (10') | 🎯 chutes_no_alvo_5 · scout acumulado | indeterminado | indeterminado | indeterminado | indisponível |
 | 2026-12-27T15:28:31.493307+00:00 | Modena × Palermo | Modena (52') | 🎯 chutes_no_alvo_5 · scout acumulado | indeterminado | indeterminado | indeterminado | indisponível |
 | 2026-12-27T15:28:31.493307+00:00 | Heart of Midlothian × Hibernian | Heart of Midlothian (42') | 🎯 chutes_no_alvo_5 · scout acumulado | indeterminado | indeterminado | indeterminado | indisponível |
@@ -318,19 +331,6 @@ Regra proveniente do motor 5.29; scouts acumulados são fotografias, não o minu
 | 2026-11-29T20:57:01.985335+00:00 | CASD Camioneros × CA Talleres Remedios de Escalada | CASD Camioneros (45') | 🟥 expulsao_confirmada · evento confirmado | indeterminado | indeterminado | indeterminado | indisponível |
 | 2026-11-29T20:24:00.861237+00:00 | Coritiba × Flamengo | Coritiba (56') | 🎯 chutes_no_alvo_5 · scout acumulado | indeterminado | indeterminado | indeterminado | indisponível |
 | 2026-11-29T20:24:00.861237+00:00 | Borussia Dortmund × Bayer Leverkusen | Bayer Leverkusen (90') | 🎯 chutes_no_alvo_5 · scout acumulado | janela_incompleta | janela_incompleta | janela_incompleta | indisponível |
-| 2026-11-29T20:24:00.861237+00:00 | Como × Juventus | Juventus (36') | 🟥 expulsao_confirmada · evento confirmado | indeterminado | indeterminado | indeterminado | indisponível |
-| 2026-11-29T20:24:00.861237+00:00 | Rosario Central × Barracas Central | Barracas Central (22') | 🥶 jogo_frio · pressão observada | sem_gol_confirmado | sem_gol_confirmado | gol_confirmado | indisponível |
-| 2026-11-29T20:24:00.861237+00:00 | Coritiba × Flamengo | Flamengo (56') | 🔥 pressao_forte_10min · pressão observada | sem_gol_confirmado | gol_confirmado | gol_confirmado | indisponível |
-| 2026-11-29T20:24:00.861237+00:00 | Coritiba × Flamengo | Flamengo (56') | ⚡ pressao_ofensiva_18 · pressão observada | sem_gol_confirmado | gol_confirmado | gol_confirmado | indisponível |
-| 2026-11-29T20:24:00.861237+00:00 | Vitória × Santos | Vitória (59') | ⚡ pressao_ofensiva_18 · pressão observada | gol_confirmado | gol_confirmado | gol_confirmado | indisponível |
-| 2026-11-29T20:24:00.861237+00:00 | Como × Juventus | Como (37') | 🔥 pressao_forte_10min · pressão observada | sem_gol_confirmado | gol_confirmado | gol_confirmado | indisponível |
-| 2026-11-29T20:24:00.861237+00:00 | Como × Juventus | Como (37') | ⚡ pressao_ofensiva_18 · pressão observada | sem_gol_confirmado | gol_confirmado | gol_confirmado | indisponível |
-| 2026-11-29T20:24:00.861237+00:00 | Como × Juventus | Juventus (37') | 🟥 expulsao_confirmada · evento confirmado | sem_gol_confirmado | gol_confirmado | gol_confirmado | indisponível |
-| 2026-11-29T20:24:00.861237+00:00 | NEC Nijmegen × FC Twente | NEC Nijmegen (63') | ⚡ pressao_ofensiva_18 · pressão observada | sem_gol_confirmado | sem_gol_confirmado | sem_gol_confirmado | indisponível |
-| 2026-11-29T20:24:00.861237+00:00 | Jagiellonia Białystok × Radomiak Radom | Jagiellonia Białystok (49') | ⚡ pressao_ofensiva_18 · pressão observada | sem_gol_confirmado | sem_gol_confirmado | sem_gol_confirmado | indisponível |
-| 2026-11-29T20:24:00.861237+00:00 | Real Sociedad × Sevilla | Real Sociedad (20') | 🔥 pressao_forte_10min · pressão observada | sem_gol_confirmado | sem_gol_confirmado | sem_gol_confirmado | indisponível |
-| 2026-11-29T20:24:00.861237+00:00 | Real Sociedad × Sevilla | Real Sociedad (20') | 🧨 pressao_total_5_10min · pressão observada | sem_gol_confirmado | sem_gol_confirmado | sem_gol_confirmado | indisponível |
-| 2026-11-29T20:24:00.861237+00:00 | Real Sociedad × Sevilla | Real Sociedad (20') | ⚡ pressao_ofensiva_18 · pressão observada | sem_gol_confirmado | sem_gol_confirmado | sem_gol_confirmado | indisponível |
 
 ## Odds verificadas e EV+ experimental
 
