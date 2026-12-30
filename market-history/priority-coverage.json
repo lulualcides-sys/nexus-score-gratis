@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-29T22:29:37.378757+00:00",
+  "checked_at": "2026-12-30T02:57:08.386996+00:00",
   "horizon_hours": 48,
   "important_games": 8,
   "verified_bookmaker_games": 8,
@@ -16,11 +16,20 @@
     "new_priority": 0
   },
   "pinnacle_guest": {
-    "status": "stale",
-    "matched": 0,
+    "status": "checked",
+    "matched": 7,
     "new_verified_game": 0,
-    "offers": 0,
-    "market_families": {}
+    "offers": 930,
+    "market_families": {
+      "match_odds": 42,
+      "team_goals": 112,
+      "asian_handicap": 238,
+      "total_goals": 266,
+      "half_time": 21,
+      "first_half_team_goals": 28,
+      "first_half_handicap": 112,
+      "first_half_goals": 112
+    }
   },
   "official_corners_cards": {
     "status": "no_observed_prices",
@@ -31,10 +40,107 @@
     "liquidity_verified": false
   },
   "book_quality": {
-    "status": "stale"
+    "status": "fresh",
+    "bookmaker_snapshot_at": "2026-12-29T23:45:02.726687+00:00",
+    "complete_market_lines": 373,
+    "incomplete_market_lines": 0,
+    "odds_eligible_for_quality": 760,
+    "invalid_quote_records": 0,
+    "families": {
+      "asian_handicap": {
+        "games": 7,
+        "odds": 166,
+        "complete_lines": 83,
+        "incomplete_lines": 0,
+        "median_overround_pct": 3.55
+      },
+      "first_half_goals": {
+        "games": 7,
+        "odds": 112,
+        "complete_lines": 56,
+        "incomplete_lines": 0,
+        "median_overround_pct": 5.03
+      },
+      "first_half_handicap": {
+        "games": 7,
+        "odds": 84,
+        "complete_lines": 42,
+        "incomplete_lines": 0,
+        "median_overround_pct": 4.05
+      },
+      "first_half_team_goals": {
+        "games": 7,
+        "odds": 28,
+        "complete_lines": 14,
+        "incomplete_lines": 0,
+        "median_overround_pct": 5.26
+      },
+      "half_time": {
+        "games": 7,
+        "odds": 21,
+        "complete_lines": 7,
+        "incomplete_lines": 0,
+        "median_overround_pct": 3.96
+      },
+      "match_odds": {
+        "games": 7,
+        "odds": 21,
+        "complete_lines": 7,
+        "incomplete_lines": 0,
+        "median_overround_pct": 3.3
+      },
+      "team_goals": {
+        "games": 7,
+        "odds": 92,
+        "complete_lines": 46,
+        "incomplete_lines": 0,
+        "median_overround_pct": 5.21
+      },
+      "total_goals": {
+        "games": 7,
+        "odds": 236,
+        "complete_lines": 118,
+        "incomplete_lines": 0,
+        "median_overround_pct": 4.3
+      }
+    }
   },
   "price_movements": {
-    "status": "stale"
+    "status": "fresh",
+    "selections_with_changes": 913,
+    "historical_snapshots": 27,
+    "top_changes": [
+      {
+        "home": "Hull City",
+        "away": "Leeds United",
+        "market_family": "asian_handicap",
+        "raw_market_key": "s;0;s;0.0",
+        "selection": "home",
+        "first_odds": 3.4,
+        "last_odds": 1.3774,
+        "implied_probability_change_pp": 43.189
+      },
+      {
+        "home": "Newcastle United",
+        "away": "Nottingham Forest",
+        "market_family": "total_goals",
+        "raw_market_key": "s;0;ou;3.5",
+        "selection": "over",
+        "first_odds": 1.3333,
+        "last_odds": 2.96,
+        "implied_probability_change_pp": -41.218
+      },
+      {
+        "home": "Newcastle United",
+        "away": "Nottingham Forest",
+        "market_family": "total_goals",
+        "raw_market_key": "s;0;ou;3.5",
+        "selection": "under",
+        "first_odds": 3.17,
+        "last_odds": 1.4237,
+        "implied_probability_change_pp": 38.694
+      }
+    ]
   },
   "priority_fixtures": [
     {
@@ -45,9 +151,10 @@
       "kickoff_unix": 1798659000.0,
       "phase": "scheduled",
       "data_sources": [
-        "ESPN"
+        "ESPN",
+        "Pinnacle guest"
       ],
-      "verified_quotes": 4,
+      "verified_quotes": 141,
       "observed_corner_counts": false,
       "observed_card_counts": false,
       "observed_shots_on_counts": false,
@@ -57,6 +164,7 @@
       "tipsaudit_source_url": null,
       "tipsaudit_id": null,
       "source_confirmed": "NEXUS or ESPN",
+      "pinnacle_guest_quotes": 133,
       "coverage": "verified_price"
     },
     {
@@ -67,9 +175,10 @@
       "kickoff_unix": 1798659000.0,
       "phase": "scheduled",
       "data_sources": [
-        "ESPN"
+        "ESPN",
+        "Pinnacle guest"
       ],
-      "verified_quotes": 4,
+      "verified_quotes": 141,
       "observed_corner_counts": false,
       "observed_card_counts": false,
       "observed_shots_on_counts": false,
@@ -79,6 +188,7 @@
       "tipsaudit_source_url": null,
       "tipsaudit_id": null,
       "source_confirmed": "NEXUS or ESPN",
+      "pinnacle_guest_quotes": 133,
       "coverage": "verified_price"
     },
     {
@@ -89,9 +199,10 @@
       "kickoff_unix": 1798659000.0,
       "phase": "scheduled",
       "data_sources": [
-        "ESPN"
+        "ESPN",
+        "Pinnacle guest"
       ],
-      "verified_quotes": 3,
+      "verified_quotes": 140,
       "observed_corner_counts": false,
       "observed_card_counts": false,
       "observed_shots_on_counts": false,
@@ -101,6 +212,7 @@
       "tipsaudit_source_url": null,
       "tipsaudit_id": null,
       "source_confirmed": "NEXUS or ESPN",
+      "pinnacle_guest_quotes": 133,
       "coverage": "verified_price"
     },
     {
@@ -111,9 +223,10 @@
       "kickoff_unix": 1798659000.0,
       "phase": "scheduled",
       "data_sources": [
-        "ESPN"
+        "ESPN",
+        "Pinnacle guest"
       ],
-      "verified_quotes": 4,
+      "verified_quotes": 141,
       "observed_corner_counts": false,
       "observed_card_counts": false,
       "observed_shots_on_counts": false,
@@ -123,6 +236,7 @@
       "tipsaudit_source_url": null,
       "tipsaudit_id": null,
       "source_confirmed": "NEXUS or ESPN",
+      "pinnacle_guest_quotes": 133,
       "coverage": "verified_price"
     },
     {
@@ -133,9 +247,10 @@
       "kickoff_unix": 1798659000.0,
       "phase": "scheduled",
       "data_sources": [
-        "ESPN"
+        "ESPN",
+        "Pinnacle guest"
       ],
-      "verified_quotes": 3,
+      "verified_quotes": 138,
       "observed_corner_counts": false,
       "observed_card_counts": false,
       "observed_shots_on_counts": false,
@@ -145,6 +260,7 @@
       "tipsaudit_source_url": null,
       "tipsaudit_id": null,
       "source_confirmed": "NEXUS or ESPN",
+      "pinnacle_guest_quotes": 132,
       "coverage": "verified_price"
     },
     {
@@ -155,9 +271,10 @@
       "kickoff_unix": 1798661700.0,
       "phase": "scheduled",
       "data_sources": [
-        "ESPN"
+        "ESPN",
+        "Pinnacle guest"
       ],
-      "verified_quotes": 3,
+      "verified_quotes": 139,
       "observed_corner_counts": false,
       "observed_card_counts": false,
       "observed_shots_on_counts": false,
@@ -167,6 +284,7 @@
       "tipsaudit_source_url": null,
       "tipsaudit_id": null,
       "source_confirmed": "NEXUS or ESPN",
+      "pinnacle_guest_quotes": 133,
       "coverage": "verified_price"
     },
     {
@@ -177,9 +295,10 @@
       "kickoff_unix": 1798661700.0,
       "phase": "scheduled",
       "data_sources": [
-        "ESPN"
+        "ESPN",
+        "Pinnacle guest"
       ],
-      "verified_quotes": 4,
+      "verified_quotes": 141,
       "observed_corner_counts": false,
       "observed_card_counts": false,
       "observed_shots_on_counts": false,
@@ -189,6 +308,7 @@
       "tipsaudit_source_url": null,
       "tipsaudit_id": null,
       "source_confirmed": "NEXUS or ESPN",
+      "pinnacle_guest_quotes": 133,
       "coverage": "verified_price"
     },
     {
@@ -201,7 +321,7 @@
       "data_sources": [
         "ESPN"
       ],
-      "verified_quotes": 3,
+      "verified_quotes": 6,
       "observed_corner_counts": false,
       "observed_card_counts": false,
       "observed_shots_on_counts": false,
