@@ -2,7 +2,7 @@
 
 **CONFIDENCIAL:** este painel inclui dados financeiros. Mantenha o repositório GitHub privado.
 
-Atualizado pelo GitHub Actions. Último status da coleta: **2026-12-30T06:19:14.059594+00:00**.
+Atualizado pelo GitHub Actions. Último status da coleta: **2026-12-30T15:05:34.019983+00:00**.
 
 Fontes da última execução: **ESPN**. Jogos ao vivo encontrados: **0**.
 
@@ -45,9 +45,9 @@ Fontes da última execução: **ESPN**. Jogos ao vivo encontrados: **0**.
 | 2027-01-01 | Neom SC × Al Ahli | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2027-01-01 | Al Nassr × Al Hilal | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2027-01-01 | Abha × Al Fateh | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-31 | Al Kholood × Al Hazem | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-31 | Al Ittihad × Al Taawoun | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2026-12-31 | Al Ettifaq × Al Fayha | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2026-12-31 | Al Kholood × Al Hazem | 0-0 | 0 | Match Odds 1X2: Casa 2,05, Empate 3,70, Fora 3,20 |
+| 2026-12-31 | Al Ittihad × Al Taawoun | 0-0 | 0 | Match Odds 1X2: Casa 1,51, Empate 4,40, Fora 5,25 |
+| 2026-12-31 | Al Ettifaq × Al Fayha | 0-0 | 0 | Match Odds 1X2: Casa 1,91, Empate 3,85, Fora 3,65 |
 | 2026-12-30 | Coventry City × Brentford | 0-0 | 0 | Match Odds 1X2: Casa 4,40, Empate 4,10, Fora 1,74 |
 | 2026-12-30 | Newcastle United × Nottingham Forest | 0-0 | 0 | Match Odds 1X2: Casa 2,10, Empate 3,55, Fora 3,40 |
 | 2026-12-30 | Manchester United × Sunderland | 0-0 | 0 | Match Odds 1X2: Casa 1,57, Empate 4,50, Fora 5,25 |
@@ -94,7 +94,7 @@ Fontes da última execução: **ESPN**. Jogos ao vivo encontrados: **0**.
 | 2026-12-29 | Swindon Town × Exeter City | 0-1 | 0 | Match Odds 1X2: Casa 2,60, Empate 3,35, Fora 2,70 |
 | 2026-12-29 | Rochdale × Salford City | 0-0 | 0 | Match Odds 1X2: Casa 3,40, Empate 4,00, Fora 1,95 |
 | 2026-12-29 | Port Vale × Bristol Rovers | 1-0 | 0 | Match Odds 1X2: Casa 1,80, Empate 3,65, Fora 4,40 |
-| 2026-12-29 | Northampton Town × Cheltenham Town | 1-0 | 0 | Match Odds 1X2: Casa 2,00, Empate 3,55, Fora 3,60 |
+| 2026-12-29 | Northampton Town × Cheltenham Town | 1-0 | 0 | Chutes no alvo: 5.0×2.0; Match Odds 1X2: Casa 2,00, Empate 3,55, Fora 3,60 |
 | 2026-12-29 | Newport County × Shrewsbury Town | 0-0 | 0 | Chutes no alvo: 1.0×3.0; Match Odds 1X2: Casa 1,95, Empate 3,55, Fora 3,85 |
 | 2026-12-29 | Grimsby Town × Oldham Athletic | 2-1 | 0 | Chutes no alvo: 5.0×5.0; Match Odds 1X2: Casa 1,69, Empate 4,10, Fora 4,60 |
 | 2026-12-29 | Gillingham × Barnet | 3-1 | 0 | Chutes no alvo: 9.0×2.0; Match Odds 1X2: Casa 3,30, Empate 3,70, Fora 2,05 |
@@ -334,7 +334,7 @@ Regra proveniente do motor 5.29; scouts acumulados são fotografias, não o minu
 
 ## Odds verificadas e EV+ experimental
 
-Jogos com odds registradas nos ultimos dias: **55**.
+Jogos com odds registradas nos ultimos dias: **58**.
 Novas cotacoes capturadas na ultima execucao: **0**.
 Sinais pendentes: **0**. Sinais liquidados: **0**. Acertos entre liquidados: **0**.
 Um EV+ estimado nao garante lucro; sem odds e probabilidade validas nenhum sinal e fabricado.
