@@ -1,15 +1,22 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-31T03:55:53.121267+00:00",
+  "checked_at": "2026-12-31T12:16:18.268484+00:00",
   "boards_requested": 10,
   "boards_ok": 10,
-  "priority_fixtures_seen": 0,
+  "priority_fixtures_seen": 1,
   "created_games": 0,
   "new_quotes": 0,
   "summary_checks": 0,
   "summary_with_prices": 0,
   "errors": [],
-  "missing_quote_fixtures": [],
+  "missing_quote_fixtures": [
+    {
+      "fixture": "Leeds United x Everton",
+      "league": "eng.1",
+      "kickoff": 1798833600,
+      "reason": "no_verified_public_1x2"
+    }
+  ],
   "source": "ESPN public JSON scoreboard no key",
   "scope": "Independent source, no liquidity claim"
 }

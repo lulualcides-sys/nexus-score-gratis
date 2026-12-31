@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-31T03:55:55.775605+00:00",
+  "checked_at": "2026-12-31T12:16:22.042384+00:00",
   "horizon_hours": 48,
-  "important_games": 1,
+  "important_games": 2,
   "verified_bookmaker_games": 0,
   "indicative_only_games": 0,
-  "missing_bookmaker_price_games": 1,
+  "missing_bookmaker_price_games": 2,
   "games_with_corners_stats": 0,
   "games_with_yellow_cards_stats": 0,
   "games_with_shots_on_target_stats": 0,
@@ -58,6 +58,28 @@
       "tipsaudit_id": null,
       "source_confirmed": "NEXUS or ESPN",
       "coverage": "no_bookmaker_price"
+    },
+    {
+      "home": "Cagliari",
+      "away": "Genoa",
+      "league": "ita.1",
+      "league_code": "ita.1",
+      "kickoff_unix": 1798889400.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "ESPN"
+      ],
+      "verified_quotes": 0,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
+      "indicative_bookmaker_quotes": [],
+      "fair_odds_modelled": null,
+      "tipsaudit_source_url": null,
+      "tipsaudit_id": null,
+      "source_confirmed": "NEXUS or ESPN",
+      "coverage": "no_bookmaker_price"
     }
   ],
   "top_missing": [
@@ -67,6 +89,27 @@
       "league": "eng.1",
       "league_code": "eng.1",
       "kickoff_unix": 1798833600.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "ESPN"
+      ],
+      "verified_quotes": 0,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
+      "indicative_bookmaker_quotes": [],
+      "tipsaudit_source_url": null,
+      "tipsaudit_id": null,
+      "source_confirmed": "NEXUS or ESPN",
+      "coverage": "no_bookmaker_price"
+    },
+    {
+      "home": "Cagliari",
+      "away": "Genoa",
+      "league": "ita.1",
+      "league_code": "ita.1",
+      "kickoff_unix": 1798889400.0,
       "phase": "scheduled",
       "data_sources": [
         "ESPN"
