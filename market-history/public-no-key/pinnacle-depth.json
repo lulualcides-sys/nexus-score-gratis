@@ -1,133 +1,133 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-31T06:40:41.067659+00:00",
-  "bookmaker_snapshot_at": "2026-12-31T06:40:40.422423+00:00",
+  "checked_at": "2026-12-31T17:18:15.575078+00:00",
+  "bookmaker_snapshot_at": "2026-12-31T17:18:14.656289+00:00",
   "status": "fresh",
-  "matches_catalogued": 5,
-  "matches_with_priced_markets": 5,
-  "odds_eligible_for_quality": 490,
+  "matches_catalogued": 16,
+  "matches_with_priced_markets": 16,
+  "odds_eligible_for_quality": 1642,
   "invalid_quote_records": 0,
-  "complete_market_lines": 240,
+  "complete_market_lines": 805,
   "incomplete_market_lines": 0,
   "families": {
     "asian_handicap": {
-      "games": 5,
-      "odds": 104,
-      "complete_lines": 52,
+      "games": 16,
+      "odds": 368,
+      "complete_lines": 184,
       "incomplete_lines": 0,
-      "median_overround_pct": 3.37
+      "median_overround_pct": 3.55
     },
     "first_half_goals": {
-      "games": 5,
-      "odds": 78,
-      "complete_lines": 39,
+      "games": 16,
+      "odds": 254,
+      "complete_lines": 127,
       "incomplete_lines": 0,
-      "median_overround_pct": 5.04
+      "median_overround_pct": 5.06
     },
     "first_half_handicap": {
-      "games": 5,
-      "odds": 58,
-      "complete_lines": 29,
+      "games": 16,
+      "odds": 204,
+      "complete_lines": 102,
       "incomplete_lines": 0,
-      "median_overround_pct": 4.03
+      "median_overround_pct": 4.07
     },
     "first_half_team_goals": {
-      "games": 5,
-      "odds": 20,
-      "complete_lines": 10,
+      "games": 16,
+      "odds": 64,
+      "complete_lines": 32,
       "incomplete_lines": 0,
-      "median_overround_pct": 5.26
+      "median_overround_pct": 5.27
     },
     "half_time": {
-      "games": 5,
-      "odds": 15,
-      "complete_lines": 5,
+      "games": 16,
+      "odds": 48,
+      "complete_lines": 16,
       "incomplete_lines": 0,
-      "median_overround_pct": 4.0
+      "median_overround_pct": 4.08
     },
     "match_odds": {
-      "games": 5,
-      "odds": 15,
-      "complete_lines": 5,
+      "games": 16,
+      "odds": 48,
+      "complete_lines": 16,
       "incomplete_lines": 0,
-      "median_overround_pct": 3.09
+      "median_overround_pct": 3.3
     },
     "team_goals": {
-      "games": 5,
-      "odds": 60,
-      "complete_lines": 30,
+      "games": 16,
+      "odds": 200,
+      "complete_lines": 100,
       "incomplete_lines": 0,
-      "median_overround_pct": 5.18
+      "median_overround_pct": 5.16
     },
     "total_goals": {
-      "games": 5,
-      "odds": 140,
-      "complete_lines": 70,
+      "games": 16,
+      "odds": 456,
+      "complete_lines": 228,
       "incomplete_lines": 0,
-      "median_overround_pct": 4.11
+      "median_overround_pct": 4.15
     }
   },
   "examples": [
     {
-      "fixture": "Cagliari x Genoa",
+      "fixture": "Leeds United x Everton",
       "market_family": "match_odds",
       "raw_market_key": "s;0;m",
       "line_from_market_key": "s;0;m",
-      "observed_at": "2026-12-31T06:40:40.422423+00:00",
+      "observed_at": "2026-12-31T17:18:14.656289+00:00",
       "selections": {
-        "home": 2.78,
-        "away": 2.97,
-        "draw": 3.0
+        "home": 1.8475,
+        "away": 4.66,
+        "draw": 3.61
       },
-      "overround_pct": 2.97
+      "overround_pct": 3.29
     },
     {
-      "fixture": "Cagliari x Genoa",
-      "market_family": "asian_handicap",
-      "raw_market_key": "s;0;s;0.0",
-      "line_from_market_key": "s;0;s;0.0",
-      "observed_at": "2026-12-31T06:40:40.422423+00:00",
-      "selections": {
-        "home": 1.885,
-        "away": 2.02
-      },
-      "overround_pct": 2.56
-    },
-    {
-      "fixture": "Cagliari x Genoa",
-      "market_family": "asian_handicap",
-      "raw_market_key": "s;0;s;-1.0",
-      "line_from_market_key": "s;0;s;-1.0",
-      "observed_at": "2026-12-31T06:40:40.422423+00:00",
-      "selections": {
-        "home": 5.18,
-        "away": 1.189
-      },
-      "overround_pct": 3.41
-    },
-    {
-      "fixture": "Cagliari x Genoa",
-      "market_family": "asian_handicap",
-      "raw_market_key": "s;0;s;-0.75",
-      "line_from_market_key": "s;0;s;-0.75",
-      "observed_at": "2026-12-31T06:40:40.422423+00:00",
-      "selections": {
-        "home": 3.47,
-        "away": 1.3367
-      },
-      "overround_pct": 3.63
-    },
-    {
-      "fixture": "Cagliari x Genoa",
+      "fixture": "Leeds United x Everton",
       "market_family": "asian_handicap",
       "raw_market_key": "s;0;s;-0.5",
       "line_from_market_key": "s;0;s;-0.5",
-      "observed_at": "2026-12-31T06:40:40.422423+00:00",
+      "observed_at": "2026-12-31T17:18:14.656289+00:00",
       "selections": {
-        "home": 2.76,
-        "away": 1.4926
+        "home": 1.8547,
+        "away": 2.06
       },
-      "overround_pct": 3.23
+      "overround_pct": 2.46
+    },
+    {
+      "fixture": "Leeds United x Everton",
+      "market_family": "asian_handicap",
+      "raw_market_key": "s;0;s;-1.5",
+      "line_from_market_key": "s;0;s;-1.5",
+      "observed_at": "2026-12-31T17:18:14.656289+00:00",
+      "selections": {
+        "home": 3.51,
+        "away": 1.3322
+      },
+      "overround_pct": 3.55
+    },
+    {
+      "fixture": "Leeds United x Everton",
+      "market_family": "asian_handicap",
+      "raw_market_key": "s;0;s;-1.25",
+      "line_from_market_key": "s;0;s;-1.25",
+      "observed_at": "2026-12-31T17:18:14.656289+00:00",
+      "selections": {
+        "home": 3.07,
+        "away": 1.4065
+      },
+      "overround_pct": 3.67
+    },
+    {
+      "fixture": "Leeds United x Everton",
+      "market_family": "asian_handicap",
+      "raw_market_key": "s;0;s;-1.0",
+      "line_from_market_key": "s;0;s;-1.0",
+      "observed_at": "2026-12-31T17:18:14.656289+00:00",
+      "selections": {
+        "home": 2.65,
+        "away": 1.5291
+      },
+      "overround_pct": 3.13
     }
   ],
   "limits": "Sem mercados de cartões/escanteios comprovados, sem volume de bolsa negociado em BRL, sem margem positiva garantida e sem execução."
