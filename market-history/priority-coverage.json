@@ -1,26 +1,35 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-31T12:16:22.042384+00:00",
+  "checked_at": "2026-12-31T20:08:10.386729+00:00",
   "horizon_hours": 48,
-  "important_games": 2,
-  "verified_bookmaker_games": 0,
+  "important_games": 26,
+  "verified_bookmaker_games": 15,
   "indicative_only_games": 0,
-  "missing_bookmaker_price_games": 2,
+  "missing_bookmaker_price_games": 11,
   "games_with_corners_stats": 0,
   "games_with_yellow_cards_stats": 0,
   "games_with_shots_on_target_stats": 0,
   "tipsaudit": {
     "status": "checked",
-    "matched": 0,
+    "matched": 5,
     "indicative": 0,
-    "new_priority": 0
+    "new_priority": 4
   },
   "pinnacle_guest": {
-    "status": "stale",
-    "matched": 0,
-    "new_verified_game": 0,
-    "offers": 0,
-    "market_families": {}
+    "status": "checked",
+    "matched": 15,
+    "new_verified_game": 14,
+    "offers": 1674,
+    "market_families": {
+      "match_odds": 48,
+      "team_goals": 188,
+      "asian_handicap": 426,
+      "total_goals": 430,
+      "half_time": 45,
+      "first_half_team_goals": 60,
+      "first_half_handicap": 240,
+      "first_half_goals": 238
+    }
   },
   "official_corners_cards": {
     "status": "no_observed_prices",
@@ -31,10 +40,107 @@
     "liquidity_verified": false
   },
   "book_quality": {
-    "status": "stale"
+    "status": "fresh",
+    "bookmaker_snapshot_at": "2026-12-31T17:18:14.656289+00:00",
+    "complete_market_lines": 805,
+    "incomplete_market_lines": 0,
+    "odds_eligible_for_quality": 1642,
+    "invalid_quote_records": 0,
+    "families": {
+      "asian_handicap": {
+        "games": 16,
+        "odds": 368,
+        "complete_lines": 184,
+        "incomplete_lines": 0,
+        "median_overround_pct": 3.55
+      },
+      "first_half_goals": {
+        "games": 16,
+        "odds": 254,
+        "complete_lines": 127,
+        "incomplete_lines": 0,
+        "median_overround_pct": 5.06
+      },
+      "first_half_handicap": {
+        "games": 16,
+        "odds": 204,
+        "complete_lines": 102,
+        "incomplete_lines": 0,
+        "median_overround_pct": 4.07
+      },
+      "first_half_team_goals": {
+        "games": 16,
+        "odds": 64,
+        "complete_lines": 32,
+        "incomplete_lines": 0,
+        "median_overround_pct": 5.27
+      },
+      "half_time": {
+        "games": 16,
+        "odds": 48,
+        "complete_lines": 16,
+        "incomplete_lines": 0,
+        "median_overround_pct": 4.08
+      },
+      "match_odds": {
+        "games": 16,
+        "odds": 48,
+        "complete_lines": 16,
+        "incomplete_lines": 0,
+        "median_overround_pct": 3.3
+      },
+      "team_goals": {
+        "games": 16,
+        "odds": 200,
+        "complete_lines": 100,
+        "incomplete_lines": 0,
+        "median_overround_pct": 5.16
+      },
+      "total_goals": {
+        "games": 16,
+        "odds": 456,
+        "complete_lines": 228,
+        "incomplete_lines": 0,
+        "median_overround_pct": 4.15
+      }
+    }
   },
   "price_movements": {
-    "status": "stale"
+    "status": "fresh",
+    "selections_with_changes": 72,
+    "historical_snapshots": 21,
+    "top_changes": [
+      {
+        "home": "Levante",
+        "away": "Valencia",
+        "market_family": "asian_handicap",
+        "raw_market_key": "s;0;s;-1.0",
+        "selection": "home",
+        "first_odds": 1.8264,
+        "last_odds": 1.8547,
+        "implied_probability_change_pp": -0.835
+      },
+      {
+        "home": "Levante",
+        "away": "Valencia",
+        "market_family": "asian_handicap",
+        "raw_market_key": "s;0;s;-1.5",
+        "selection": "away",
+        "first_odds": 1.7692,
+        "last_odds": 1.7463,
+        "implied_probability_change_pp": 0.741
+      },
+      {
+        "home": "Levante",
+        "away": "Valencia",
+        "market_family": "asian_handicap",
+        "raw_market_key": "s;0;s;-1.0",
+        "selection": "away",
+        "first_odds": 1.9709,
+        "last_odds": 1.9434,
+        "implied_probability_change_pp": 0.718
+      }
+    ]
   },
   "priority_fixtures": [
     {
@@ -43,6 +149,30 @@
       "league": "eng.1",
       "league_code": "eng.1",
       "kickoff_unix": 1798833600.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "ESPN",
+        "Pinnacle guest"
+      ],
+      "verified_quotes": 137,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
+      "indicative_bookmaker_quotes": [],
+      "fair_odds_modelled": null,
+      "tipsaudit_source_url": null,
+      "tipsaudit_id": null,
+      "source_confirmed": "NEXUS or ESPN",
+      "pinnacle_guest_quotes": 133,
+      "coverage": "verified_price"
+    },
+    {
+      "home": "Brighton & Hove Albion",
+      "away": "Manchester United",
+      "league": "eng.1",
+      "league_code": "eng.1",
+      "kickoff_unix": 1798893000.0,
       "phase": "scheduled",
       "data_sources": [
         "ESPN"
@@ -60,11 +190,565 @@
       "coverage": "no_bookmaker_price"
     },
     {
+      "home": "Arsenal",
+      "away": "Ipswich Town",
+      "league": "eng.1",
+      "league_code": "eng.1",
+      "kickoff_unix": 1798902000.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "ESPN",
+        "Pinnacle guest"
+      ],
+      "verified_quotes": 110,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
+      "indicative_bookmaker_quotes": [],
+      "fair_odds_modelled": null,
+      "tipsaudit_source_url": null,
+      "tipsaudit_id": null,
+      "source_confirmed": "NEXUS or ESPN",
+      "pinnacle_guest_quotes": 110,
+      "coverage": "verified_price"
+    },
+    {
+      "home": "Brentford",
+      "away": "Crystal Palace",
+      "league": "eng.1",
+      "league_code": "eng.1",
+      "kickoff_unix": 1798902000.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "ESPN",
+        "Pinnacle guest"
+      ],
+      "verified_quotes": 110,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
+      "indicative_bookmaker_quotes": [],
+      "fair_odds_modelled": null,
+      "tipsaudit_source_url": null,
+      "tipsaudit_id": null,
+      "source_confirmed": "NEXUS or ESPN",
+      "pinnacle_guest_quotes": 110,
+      "coverage": "verified_price"
+    },
+    {
+      "home": "Liverpool",
+      "away": "Coventry City",
+      "league": "eng.1",
+      "league_code": "eng.1",
+      "kickoff_unix": 1798902000.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "ESPN",
+        "Pinnacle guest"
+      ],
+      "verified_quotes": 112,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
+      "indicative_bookmaker_quotes": [],
+      "fair_odds_modelled": null,
+      "tipsaudit_source_url": null,
+      "tipsaudit_id": null,
+      "source_confirmed": "NEXUS or ESPN",
+      "pinnacle_guest_quotes": 112,
+      "coverage": "verified_price"
+    },
+    {
+      "home": "Nottingham Forest",
+      "away": "Fulham",
+      "league": "eng.1",
+      "league_code": "eng.1",
+      "kickoff_unix": 1798902000.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "ESPN",
+        "Pinnacle guest"
+      ],
+      "verified_quotes": 110,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
+      "indicative_bookmaker_quotes": [],
+      "fair_odds_modelled": null,
+      "tipsaudit_source_url": null,
+      "tipsaudit_id": null,
+      "source_confirmed": "NEXUS or ESPN",
+      "pinnacle_guest_quotes": 110,
+      "coverage": "verified_price"
+    },
+    {
+      "home": "Sunderland",
+      "away": "Hull City",
+      "league": "eng.1",
+      "league_code": "eng.1",
+      "kickoff_unix": 1798902000.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "ESPN",
+        "Pinnacle guest"
+      ],
+      "verified_quotes": 110,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
+      "indicative_bookmaker_quotes": [],
+      "fair_odds_modelled": null,
+      "tipsaudit_source_url": null,
+      "tipsaudit_id": null,
+      "source_confirmed": "NEXUS or ESPN",
+      "pinnacle_guest_quotes": 110,
+      "coverage": "verified_price"
+    },
+    {
+      "home": "AFC Bournemouth",
+      "away": "Aston Villa",
+      "league": "eng.1",
+      "league_code": "eng.1",
+      "kickoff_unix": 1798911000.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "ESPN",
+        "Pinnacle guest"
+      ],
+      "verified_quotes": 109,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
+      "indicative_bookmaker_quotes": [],
+      "fair_odds_modelled": null,
+      "tipsaudit_source_url": null,
+      "tipsaudit_id": null,
+      "source_confirmed": "NEXUS or ESPN",
+      "pinnacle_guest_quotes": 109,
+      "coverage": "verified_price"
+    },
+    {
+      "home": "Rayo Vallecano",
+      "away": "Atlético Madrid",
+      "league": "esp.1",
+      "league_code": "esp.1",
+      "kickoff_unix": 1798894800.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "ESPN"
+      ],
+      "verified_quotes": 0,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
+      "indicative_bookmaker_quotes": [],
+      "fair_odds_modelled": {
+        "home": 5.28,
+        "draw": 4.34,
+        "away": 1.72
+      },
+      "tipsaudit_source_url": "https://tipsaudit.com/match/27481/rayo-vallecano-vs-atletico-madrid-2027-01-02",
+      "tipsaudit_id": "27481",
+      "source_confirmed": "NEXUS or ESPN",
+      "coverage": "no_bookmaker_price"
+    },
+    {
+      "home": "Levante",
+      "away": "Valencia",
+      "league": "esp.1",
+      "league_code": "esp.1",
+      "kickoff_unix": 1798902900.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "ESPN",
+        "Pinnacle guest"
+      ],
+      "verified_quotes": 110,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
+      "indicative_bookmaker_quotes": [],
+      "fair_odds_modelled": {
+        "home": 2.76,
+        "draw": 3.44,
+        "away": 2.88
+      },
+      "tipsaudit_source_url": "https://tipsaudit.com/match/27487/levante-vs-valencia-2027-01-02",
+      "tipsaudit_id": "27487",
+      "source_confirmed": "NEXUS or ESPN",
+      "pinnacle_guest_quotes": 110,
+      "coverage": "verified_price"
+    },
+    {
+      "home": "Real Sociedad",
+      "away": "Osasuna",
+      "league": "esp.1",
+      "league_code": "esp.1",
+      "kickoff_unix": 1798911000.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "ESPN",
+        "Pinnacle guest"
+      ],
+      "verified_quotes": 110,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
+      "indicative_bookmaker_quotes": [],
+      "fair_odds_modelled": {
+        "home": 1.68,
+        "draw": 4.59,
+        "away": 5.37
+      },
+      "tipsaudit_source_url": "https://tipsaudit.com/match/27490/real-sociedad-vs-osasuna-2027-01-02",
+      "tipsaudit_id": "27490",
+      "source_confirmed": "NEXUS or ESPN",
+      "pinnacle_guest_quotes": 110,
+      "coverage": "verified_price"
+    },
+    {
+      "home": "Espanyol",
+      "away": "Barcelona",
+      "league": "esp.1",
+      "league_code": "esp.1",
+      "kickoff_unix": 1798920000.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "ESPN"
+      ],
+      "verified_quotes": 0,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
+      "indicative_bookmaker_quotes": [],
+      "fair_odds_modelled": {
+        "home": 19.34,
+        "draw": 9.71,
+        "away": 1.18
+      },
+      "tipsaudit_source_url": "https://tipsaudit.com/match/27503/espanyol-vs-barcelona-2027-01-02",
+      "tipsaudit_id": "27503",
+      "source_confirmed": "NEXUS or ESPN",
+      "coverage": "no_bookmaker_price"
+    },
+    {
       "home": "Cagliari",
       "away": "Genoa",
       "league": "ita.1",
       "league_code": "ita.1",
       "kickoff_unix": 1798889400.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "ESPN",
+        "Pinnacle guest"
+      ],
+      "verified_quotes": 108,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
+      "indicative_bookmaker_quotes": [],
+      "fair_odds_modelled": null,
+      "tipsaudit_source_url": null,
+      "tipsaudit_id": null,
+      "source_confirmed": "NEXUS or ESPN",
+      "pinnacle_guest_quotes": 108,
+      "coverage": "verified_price"
+    },
+    {
+      "home": "Fiorentina",
+      "away": "Lazio",
+      "league": "ita.1",
+      "league_code": "ita.1",
+      "kickoff_unix": 1798898400.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "ESPN"
+      ],
+      "verified_quotes": 0,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
+      "indicative_bookmaker_quotes": [],
+      "fair_odds_modelled": null,
+      "tipsaudit_source_url": null,
+      "tipsaudit_id": null,
+      "source_confirmed": "NEXUS or ESPN",
+      "coverage": "no_bookmaker_price"
+    },
+    {
+      "home": "Torino",
+      "away": "Venezia",
+      "league": "ita.1",
+      "league_code": "ita.1",
+      "kickoff_unix": 1798898400.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "ESPN"
+      ],
+      "verified_quotes": 0,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
+      "indicative_bookmaker_quotes": [],
+      "fair_odds_modelled": null,
+      "tipsaudit_source_url": null,
+      "tipsaudit_id": null,
+      "source_confirmed": "NEXUS or ESPN",
+      "coverage": "no_bookmaker_price"
+    },
+    {
+      "home": "AS Roma",
+      "away": "Frosinone",
+      "league": "ita.1",
+      "league_code": "ita.1",
+      "kickoff_unix": 1798909200.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "ESPN"
+      ],
+      "verified_quotes": 0,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
+      "indicative_bookmaker_quotes": [],
+      "fair_odds_modelled": null,
+      "tipsaudit_source_url": null,
+      "tipsaudit_id": null,
+      "source_confirmed": "NEXUS or ESPN",
+      "coverage": "no_bookmaker_price"
+    },
+    {
+      "home": "Monza",
+      "away": "AC Milan",
+      "league": "ita.1",
+      "league_code": "ita.1",
+      "kickoff_unix": 1798919100.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "ESPN",
+        "Pinnacle guest"
+      ],
+      "verified_quotes": 110,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
+      "indicative_bookmaker_quotes": [],
+      "fair_odds_modelled": null,
+      "tipsaudit_source_url": null,
+      "tipsaudit_id": null,
+      "source_confirmed": "NEXUS or ESPN",
+      "pinnacle_guest_quotes": 110,
+      "coverage": "verified_price"
+    },
+    {
+      "home": "Brest",
+      "away": "Marseille",
+      "league": "fra.1",
+      "league_code": "fra.1",
+      "kickoff_unix": 1798905600.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "ESPN",
+        "Pinnacle guest"
+      ],
+      "verified_quotes": 112,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
+      "indicative_bookmaker_quotes": [],
+      "fair_odds_modelled": null,
+      "tipsaudit_source_url": null,
+      "tipsaudit_id": null,
+      "source_confirmed": "NEXUS or ESPN",
+      "pinnacle_guest_quotes": 112,
+      "coverage": "verified_price"
+    },
+    {
+      "home": "Stade Brestois 29",
+      "away": "Marseille",
+      "kickoff_unix": 1798905600.0,
+      "league": "Ligue 1",
+      "league_code": "fra.1",
+      "phase": "unknown",
+      "verified_quotes": 0,
+      "indicative_bookmaker_quotes": [],
+      "fair_odds_modelled": {
+        "home": 2.88,
+        "draw": 3.8,
+        "away": 2.56
+      },
+      "tipsaudit_source_url": "https://tipsaudit.com/match/27488/stade-brestois-29-vs-marseille-2027-01-02",
+      "tipsaudit_id": "27488",
+      "source_confirmed": "TipsAudit schedule only",
+      "data_sources": [
+        "TipsAudit"
+      ],
+      "coverage": "no_bookmaker_price"
+    },
+    {
+      "home": "AS Monaco",
+      "away": "Nice",
+      "league": "fra.1",
+      "league_code": "fra.1",
+      "kickoff_unix": 1798920000.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "ESPN"
+      ],
+      "verified_quotes": 0,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
+      "indicative_bookmaker_quotes": [],
+      "fair_odds_modelled": null,
+      "tipsaudit_source_url": null,
+      "tipsaudit_id": null,
+      "source_confirmed": "NEXUS or ESPN",
+      "coverage": "no_bookmaker_price"
+    },
+    {
+      "home": "Estac Troyes",
+      "away": "Rennes",
+      "kickoff_unix": 1798920000.0,
+      "league": "Ligue 1",
+      "league_code": "fra.1",
+      "phase": "unknown",
+      "verified_quotes": 0,
+      "indicative_bookmaker_quotes": [],
+      "fair_odds_modelled": {
+        "home": 3.74,
+        "draw": 4.07,
+        "away": 2.05
+      },
+      "tipsaudit_source_url": "https://tipsaudit.com/match/27502/estac-troyes-vs-rennes-2027-01-02",
+      "tipsaudit_id": "27502",
+      "source_confirmed": "TipsAudit schedule only",
+      "data_sources": [
+        "TipsAudit"
+      ],
+      "coverage": "no_bookmaker_price"
+    },
+    {
+      "home": "Lorient",
+      "away": "AJ Auxerre",
+      "league": "fra.1",
+      "league_code": "fra.1",
+      "kickoff_unix": 1798920000.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "ESPN"
+      ],
+      "verified_quotes": 0,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
+      "indicative_bookmaker_quotes": [],
+      "fair_odds_modelled": null,
+      "tipsaudit_source_url": null,
+      "tipsaudit_id": null,
+      "source_confirmed": "NEXUS or ESPN",
+      "coverage": "no_bookmaker_price"
+    },
+    {
+      "home": "Lorient",
+      "away": "Auxerre",
+      "kickoff_unix": 1798920000.0,
+      "league": "Ligue 1",
+      "league_code": "fra.1",
+      "phase": "unknown",
+      "verified_quotes": 110,
+      "indicative_bookmaker_quotes": [],
+      "fair_odds_modelled": {
+        "home": 1.75,
+        "draw": 3.97,
+        "away": 5.64
+      },
+      "tipsaudit_source_url": "https://tipsaudit.com/match/27499/lorient-vs-auxerre-2027-01-02",
+      "tipsaudit_id": "27499",
+      "source_confirmed": "TipsAudit schedule only",
+      "data_sources": [
+        "TipsAudit",
+        "Pinnacle guest"
+      ],
+      "pinnacle_guest_quotes": 110,
+      "coverage": "verified_price"
+    },
+    {
+      "home": "Monaco",
+      "away": "Nice",
+      "kickoff_unix": 1798920000.0,
+      "league": "Ligue 1",
+      "league_code": "fra.1",
+      "phase": "unknown",
+      "verified_quotes": 110,
+      "indicative_bookmaker_quotes": [],
+      "fair_odds_modelled": {
+        "home": 2.01,
+        "draw": 3.95,
+        "away": 4.0
+      },
+      "tipsaudit_source_url": "https://tipsaudit.com/match/27500/monaco-vs-nice-2027-01-02",
+      "tipsaudit_id": "27500",
+      "source_confirmed": "TipsAudit schedule only",
+      "data_sources": [
+        "TipsAudit",
+        "Pinnacle guest"
+      ],
+      "pinnacle_guest_quotes": 110,
+      "coverage": "verified_price"
+    },
+    {
+      "home": "Toulouse",
+      "away": "Angers",
+      "league": "fra.1",
+      "league_code": "fra.1",
+      "kickoff_unix": 1798920000.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "ESPN",
+        "Pinnacle guest"
+      ],
+      "verified_quotes": 110,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
+      "indicative_bookmaker_quotes": [],
+      "fair_odds_modelled": {
+        "home": 1.53,
+        "draw": 4.99,
+        "away": 6.95
+      },
+      "tipsaudit_source_url": "https://tipsaudit.com/match/27501/toulouse-vs-angers-2027-01-02",
+      "tipsaudit_id": "27501",
+      "source_confirmed": "NEXUS or ESPN",
+      "pinnacle_guest_quotes": 110,
+      "coverage": "verified_price"
+    },
+    {
+      "home": "Troyes",
+      "away": "Stade Rennais",
+      "league": "fra.1",
+      "league_code": "fra.1",
+      "kickoff_unix": 1798920000.0,
       "phase": "scheduled",
       "data_sources": [
         "ESPN"
@@ -84,11 +768,11 @@
   ],
   "top_missing": [
     {
-      "home": "Leeds United",
-      "away": "Everton",
+      "home": "Brighton & Hove Albion",
+      "away": "Manchester United",
       "league": "eng.1",
       "league_code": "eng.1",
-      "kickoff_unix": 1798833600.0,
+      "kickoff_unix": 1798893000.0,
       "phase": "scheduled",
       "data_sources": [
         "ESPN"
@@ -105,11 +789,192 @@
       "coverage": "no_bookmaker_price"
     },
     {
-      "home": "Cagliari",
-      "away": "Genoa",
+      "home": "Rayo Vallecano",
+      "away": "Atlético Madrid",
+      "league": "esp.1",
+      "league_code": "esp.1",
+      "kickoff_unix": 1798894800.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "ESPN"
+      ],
+      "verified_quotes": 0,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
+      "indicative_bookmaker_quotes": [],
+      "tipsaudit_source_url": "https://tipsaudit.com/match/27481/rayo-vallecano-vs-atletico-madrid-2027-01-02",
+      "tipsaudit_id": "27481",
+      "source_confirmed": "NEXUS or ESPN",
+      "coverage": "no_bookmaker_price"
+    },
+    {
+      "home": "Espanyol",
+      "away": "Barcelona",
+      "league": "esp.1",
+      "league_code": "esp.1",
+      "kickoff_unix": 1798920000.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "ESPN"
+      ],
+      "verified_quotes": 0,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
+      "indicative_bookmaker_quotes": [],
+      "tipsaudit_source_url": "https://tipsaudit.com/match/27503/espanyol-vs-barcelona-2027-01-02",
+      "tipsaudit_id": "27503",
+      "source_confirmed": "NEXUS or ESPN",
+      "coverage": "no_bookmaker_price"
+    },
+    {
+      "home": "Fiorentina",
+      "away": "Lazio",
       "league": "ita.1",
       "league_code": "ita.1",
-      "kickoff_unix": 1798889400.0,
+      "kickoff_unix": 1798898400.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "ESPN"
+      ],
+      "verified_quotes": 0,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
+      "indicative_bookmaker_quotes": [],
+      "tipsaudit_source_url": null,
+      "tipsaudit_id": null,
+      "source_confirmed": "NEXUS or ESPN",
+      "coverage": "no_bookmaker_price"
+    },
+    {
+      "home": "Torino",
+      "away": "Venezia",
+      "league": "ita.1",
+      "league_code": "ita.1",
+      "kickoff_unix": 1798898400.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "ESPN"
+      ],
+      "verified_quotes": 0,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
+      "indicative_bookmaker_quotes": [],
+      "tipsaudit_source_url": null,
+      "tipsaudit_id": null,
+      "source_confirmed": "NEXUS or ESPN",
+      "coverage": "no_bookmaker_price"
+    },
+    {
+      "home": "AS Roma",
+      "away": "Frosinone",
+      "league": "ita.1",
+      "league_code": "ita.1",
+      "kickoff_unix": 1798909200.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "ESPN"
+      ],
+      "verified_quotes": 0,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
+      "indicative_bookmaker_quotes": [],
+      "tipsaudit_source_url": null,
+      "tipsaudit_id": null,
+      "source_confirmed": "NEXUS or ESPN",
+      "coverage": "no_bookmaker_price"
+    },
+    {
+      "home": "Stade Brestois 29",
+      "away": "Marseille",
+      "kickoff_unix": 1798905600.0,
+      "league": "Ligue 1",
+      "league_code": "fra.1",
+      "phase": "unknown",
+      "verified_quotes": 0,
+      "indicative_bookmaker_quotes": [],
+      "tipsaudit_source_url": "https://tipsaudit.com/match/27488/stade-brestois-29-vs-marseille-2027-01-02",
+      "tipsaudit_id": "27488",
+      "source_confirmed": "TipsAudit schedule only",
+      "data_sources": [
+        "TipsAudit"
+      ],
+      "coverage": "no_bookmaker_price"
+    },
+    {
+      "home": "AS Monaco",
+      "away": "Nice",
+      "league": "fra.1",
+      "league_code": "fra.1",
+      "kickoff_unix": 1798920000.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "ESPN"
+      ],
+      "verified_quotes": 0,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
+      "indicative_bookmaker_quotes": [],
+      "tipsaudit_source_url": null,
+      "tipsaudit_id": null,
+      "source_confirmed": "NEXUS or ESPN",
+      "coverage": "no_bookmaker_price"
+    },
+    {
+      "home": "Estac Troyes",
+      "away": "Rennes",
+      "kickoff_unix": 1798920000.0,
+      "league": "Ligue 1",
+      "league_code": "fra.1",
+      "phase": "unknown",
+      "verified_quotes": 0,
+      "indicative_bookmaker_quotes": [],
+      "tipsaudit_source_url": "https://tipsaudit.com/match/27502/estac-troyes-vs-rennes-2027-01-02",
+      "tipsaudit_id": "27502",
+      "source_confirmed": "TipsAudit schedule only",
+      "data_sources": [
+        "TipsAudit"
+      ],
+      "coverage": "no_bookmaker_price"
+    },
+    {
+      "home": "Lorient",
+      "away": "AJ Auxerre",
+      "league": "fra.1",
+      "league_code": "fra.1",
+      "kickoff_unix": 1798920000.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "ESPN"
+      ],
+      "verified_quotes": 0,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
+      "indicative_bookmaker_quotes": [],
+      "tipsaudit_source_url": null,
+      "tipsaudit_id": null,
+      "source_confirmed": "NEXUS or ESPN",
+      "coverage": "no_bookmaker_price"
+    },
+    {
+      "home": "Troyes",
+      "away": "Stade Rennais",
+      "league": "fra.1",
+      "league_code": "fra.1",
+      "kickoff_unix": 1798920000.0,
       "phase": "scheduled",
       "data_sources": [
         "ESPN"
