@@ -2,7 +2,7 @@
 
 **CONFIDENCIAL:** este painel inclui dados financeiros. Mantenha o repositório GitHub privado.
 
-Atualizado pelo GitHub Actions. Último status da coleta: **2026-12-31T02:39:40.395755+00:00**.
+Atualizado pelo GitHub Actions. Último status da coleta: **2026-12-31T10:49:47.669515+00:00**.
 
 Fontes da última execução: **ESPN**. Jogos ao vivo encontrados: **0**.
 
@@ -10,11 +10,56 @@ Fontes da última execução: **ESPN**. Jogos ao vivo encontrados: **0**.
 
 | Dia | Partida | Placar | Pressão (minutos) | Scouts/mercados observáveis |
 |---|---|---|---:|---|
+| 2027-01-02 | Brighton & Hove Albion × Manchester United | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2027-01-02 | AFC Bournemouth × Aston Villa | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2027-01-02 | Sunderland × Hull City | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2027-01-02 | Nottingham Forest × Fulham | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2027-01-02 | Liverpool × Coventry City | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2027-01-02 | Brentford × Crystal Palace | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2027-01-02 | Arsenal × Ipswich Town | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2027-01-02 | Stockport County × Burton Albion | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2027-01-02 | Plymouth Argyle × Luton Town | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2027-01-02 | Cambridge United × Mansfield Town | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2027-01-02 | Northampton Town × Bristol Rovers | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2027-01-02 | Gillingham × Exeter City | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2027-01-02 | Real Sociedad × Osasuna | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2027-01-02 | Rayo Vallecano × Atlético Madrid | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2027-01-02 | Levante × Valencia | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2027-01-02 | Espanyol × Barcelona | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2027-01-02 | Real Valladolid × Burgos | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2027-01-02 | Granada × Almería | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2027-01-02 | Girona × CD Sabadell | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2027-01-02 | Eibar × Real Sociedad II | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2027-01-02 | Saudi Arabia × Jordan | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2027-01-02 | Troyes × Stade Rennais | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2027-01-02 | Toulouse × Angers | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2027-01-02 | AS Monaco × Nice | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2027-01-02 | Lorient × AJ Auxerre | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2027-01-02 | Brest × Marseille | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2027-01-02 | Rodez Aveyron × Red Star FC 93 | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2027-01-02 | Montpellier × Guingamp | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2027-01-02 | Grenoble × Sochaux | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2027-01-02 | Dunkerque × Boulogne | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2027-01-02 | Dijon FCO × Nantes | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2027-01-02 | Clermont Foot × Pau | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2027-01-02 | Monza × AC Milan | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2027-01-02 | Fiorentina × Lazio | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2027-01-02 | Torino × Venezia | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2027-01-02 | Cagliari × Genoa | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2027-01-02 | AS Roma × Frosinone | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2027-01-02 | Al Diriyah × Al Shabab | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2027-01-02 | Al Qadsiah × Al Khaleej | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2027-01-02 | Al Faisaly × Al Riyadh | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2027-01-02 | Sporting CP × Santa Clara | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2027-01-02 | Motherwell × St Johnstone | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2027-01-02 | Heart of Midlothian × Kilmarnock | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2027-01-02 | Falkirk × Hibernian | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2027-01-02 | Dundee × Dundee United | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2027-01-01 | Leeds United × Everton | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2027-01-01 | Swansea City × Charlton Athletic | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2027-01-01 | Southampton × Cardiff City | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2027-01-01 | Norwich City × Lincoln City | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2027-01-01 | Millwall × Wolverhampton Wanderers | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2027-01-01 | Millwall × Wolverhampton Wanderers | 0-0 | 0 | Match Odds 1X2: Casa 3,40, Empate 3,65, Fora 2,10 |
 | 2027-01-01 | Middlesbrough × Preston North End | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2027-01-01 | Derby County × Blackburn Rovers | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2027-01-01 | Burnley × Sheffield United | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
@@ -42,9 +87,9 @@ Fontes da última execução: **ESPN**. Jogos ao vivo encontrados: **0**.
 | 2027-01-01 | Crewe Alexandra × Oldham Athletic | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2027-01-01 | Colchester United × Rotherham United | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2027-01-01 | Accrington Stanley × Shrewsbury Town | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2027-01-01 | Neom SC × Al Ahli | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2027-01-01 | Neom SC × Al Ahli | 0-0 | 0 | Match Odds 1X2: Casa 3,15, Empate 3,80, Fora 2,05 |
 | 2027-01-01 | Al Nassr × Al Hilal | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2027-01-01 | Abha × Al Fateh | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2027-01-01 | Abha × Al Fateh | 0-0 | 0 | Match Odds 1X2: Casa 2,40, Empate 3,40, Fora 2,70 |
 | 2026-12-31 | Al Kholood × Al Hazem | 0-0 | 0 | Match Odds 1X2: Casa 2,05, Empate 3,70, Fora 3,20 |
 | 2026-12-31 | Al Ittihad × Al Taawoun | 0-0 | 0 | Match Odds 1X2: Casa 1,51, Empate 4,40, Fora 5,25 |
 | 2026-12-31 | Al Ettifaq × Al Fayha | 0-0 | 0 | Match Odds 1X2: Casa 1,91, Empate 3,85, Fora 3,65 |
@@ -62,47 +107,6 @@ Fontes da última execução: **ESPN**. Jogos ao vivo encontrados: **0**.
 | 2026-12-30 | Hibernian × St Mirren | 1-0 | 0 | Chutes no alvo: 1.0×7.0; Match Odds 1X2: Casa 1,67, Empate 4,00, Fora 4,50 |
 | 2026-12-30 | Dundee United × Celtic | 1-2 | 0 | Chutes no alvo: 7.0×7.0; Match Odds 1X2: Casa 5,50, Empate 4,70, Fora 1,49 |
 | 2026-12-30 | Aberdeen × Motherwell | 1-1 | 0 | Chutes no alvo: 4.0×2.0; Match Odds 1X2: Casa 2,20, Empate 3,55, Fora 3,00 |
-| 2026-12-29 | Tottenham Hotspur × Brighton & Hove Albion | 1-1 | 0 | Match Odds 1X2: Casa 2,90, Empate 3,40, Fora 2,45 |
-| 2026-12-29 | Hull City × Leeds United | 0-5 | 0 | Match Odds 1X2: Casa 4,30, Empate 3,55, Fora 1,87 |
-| 2026-12-29 | Everton × Manchester City | 0-0 | 0 | Chutes no alvo: 3.0×1.0; Match Odds 1X2: Casa 5,00, Empate 4,30, Fora 1,62 |
-| 2026-12-29 | Wrexham × Blackburn Rovers | 0-1 | 0 | Match Odds 1X2: Casa 1,80, Empate 3,70, Fora 4,60 |
-| 2026-12-29 | West Bromwich Albion × Preston North End | 0-6 | 0 | Chutes no alvo: 2.0×9.0; Match Odds 1X2: Casa 1,43, Empate 4,70, Fora 7,50 |
-| 2026-12-29 | Watford × Wolverhampton Wanderers | 0-0 | 0 | Chutes no alvo: 4.0×3.0; Match Odds 1X2: Casa 5,50, Empate 4,40, Fora 1,56 |
-| 2026-12-29 | Swansea City × Queens Park Rangers | 2-2 | 0 | Chutes no alvo: 6.0×4.0; Match Odds 1X2: Casa 2,10, Empate 3,70, Fora 3,30 |
-| 2026-12-29 | Southampton × West Ham United | 0-3 | 0 | Chutes no alvo: 1.0×8.0; Match Odds 1X2: Casa 2,60, Empate 3,80, Fora 2,50 |
-| 2026-12-29 | Norwich City × Charlton Athletic | 1-0 | 0 | Chutes no alvo: 3.0×3.0; Match Odds 1X2: Casa 1,51, Empate 4,60, Fora 6,00 |
-| 2026-12-29 | Millwall × Portsmouth | 4-2 | 0 | Chutes no alvo: 8.0×4.0; Match Odds 1X2: Casa 2,05, Empate 3,40, Fora 3,75 |
-| 2026-12-29 | Middlesbrough × Bolton Wanderers | 3-2 | 0 | Chutes no alvo: 8.0×4.0; Match Odds 1X2: Casa 1,38, Empate 5,50, Fora 7,00 |
-| 2026-12-29 | Derby County × Sheffield United | 2-2 | 0 | Chutes no alvo: 4.0×4.0; Match Odds 1X2: Casa 3,30, Empate 3,40, Fora 2,25 |
-| 2026-12-29 | Burnley × Lincoln City | 1-0 | 0 | Chutes no alvo: 3.0×4.0; Match Odds 1X2: Casa 2,30, Empate 3,35, Fora 3,15 |
-| 2026-12-29 | Bristol City × Stoke City | 0-3 | 0 | Chutes no alvo: 0.0×7.0; Match Odds 1X2: Casa 3,15, Empate 3,40, Fora 2,30 |
-| 2026-12-29 | Birmingham City × Cardiff City | 3-4 | 0 | Chutes no alvo: 6.0×6.0; Match Odds 1X2: Casa 1,87, Empate 4,20, Fora 3,65 |
-| 2026-12-29 | Reading × Peterborough United | 1-2 | 0 | Chutes no alvo: 7.0×7.0; Match Odds 1X2: Casa 1,51, Empate 4,70, Fora 5,50 |
-| 2026-12-29 | Wycombe Wanderers × Stevenage | 4-0 | 0 | Chutes no alvo: 6.0×1.0; Match Odds 1X2: Casa 1,91, Empate 3,60, Fora 3,90 |
-| 2026-12-29 | Wigan Athletic × Notts County | 1-1 | 0 | Chutes no alvo: 2.0×3.0; Match Odds 1X2: Casa 2,90, Empate 3,40, Fora 2,35 |
-| 2026-12-29 | Stockport County × Huddersfield Town | 1-1 | 0 | Chutes no alvo: 2.0×4.0; Match Odds 1X2: Casa 2,10, Empate 3,60, Fora 3,35 |
-| 2026-12-29 | Sheffield Wednesday × Mansfield Town | 5-0 | 0 | Chutes no alvo: 9.0×7.0; Match Odds 1X2: Casa 2,10, Empate 3,75, Fora 3,10 |
-| 2026-12-29 | Plymouth Argyle × Milton Keynes Dons | 1-2 | 0 | Chutes no alvo: 4.0×7.0; Match Odds 1X2: Casa 2,30, Empate 3,75, Fora 2,80 |
-| 2026-12-29 | Leyton Orient × Leicester City | 1-1 | 0 | Chutes no alvo: 5.0×5.0; Match Odds 1X2: Casa 3,60, Empate 3,80, Fora 1,91 |
-| 2026-12-29 | Cambridge United × Doncaster Rovers | 1-0 | 0 | Chutes no alvo: 6.0×5.0; Match Odds 1X2: Casa 2,05, Empate 3,40, Fora 3,55 |
-| 2026-12-29 | Bromley × Oxford United | 2-1 | 0 | Chutes no alvo: 5.0×5.0; Match Odds 1X2: Casa 4,40, Empate 3,95, Fora 1,74 |
-| 2026-12-29 | Blackpool × Bradford City | 0-3 | 0 | Chutes no alvo: 1.0×8.0; Match Odds 1X2: Casa 3,65, Empate 3,55, Fora 2,00 |
-| 2026-12-29 | Barnsley × Burton Albion | 4-1 | 0 | Chutes no alvo: 7.0×2.0; Match Odds 1X2: Casa 1,74, Empate 4,20, Fora 4,10 |
-| 2026-12-29 | AFC Wimbledon × Luton Town | 1-3 | 0 | Chutes no alvo: 2.0×9.0; Match Odds 1X2: Casa 5,25, Empate 4,60, Fora 1,54 |
-| 2026-12-29 | York City × Fleetwood Town | 2-2 | 0 | Match Odds 1X2: Casa 2,10, Empate 3,55, Fora 3,40 |
-| 2026-12-29 | Walsall × Chesterfield | 2-1 | 0 | Match Odds 1X2: Casa 2,55, Empate 3,70, Fora 2,50 |
-| 2026-12-29 | Swindon Town × Exeter City | 0-1 | 0 | Match Odds 1X2: Casa 2,60, Empate 3,35, Fora 2,70 |
-| 2026-12-29 | Rochdale × Salford City | 0-0 | 0 | Match Odds 1X2: Casa 3,40, Empate 4,00, Fora 1,95 |
-| 2026-12-29 | Port Vale × Bristol Rovers | 1-0 | 0 | Match Odds 1X2: Casa 1,80, Empate 3,65, Fora 4,40 |
-| 2026-12-29 | Northampton Town × Cheltenham Town | 1-0 | 0 | Chutes no alvo: 5.0×2.0; Match Odds 1X2: Casa 2,00, Empate 3,55, Fora 3,60 |
-| 2026-12-29 | Newport County × Shrewsbury Town | 0-0 | 0 | Chutes no alvo: 1.0×3.0; Match Odds 1X2: Casa 1,95, Empate 3,55, Fora 3,85 |
-| 2026-12-29 | Grimsby Town × Oldham Athletic | 2-1 | 0 | Chutes no alvo: 5.0×5.0; Match Odds 1X2: Casa 1,69, Empate 4,10, Fora 4,60 |
-| 2026-12-29 | Gillingham × Barnet | 3-1 | 0 | Chutes no alvo: 9.0×2.0; Match Odds 1X2: Casa 3,30, Empate 3,70, Fora 2,05 |
-| 2026-12-29 | Crewe Alexandra × Tranmere Rovers | 1-0 | 0 | Chutes no alvo: 2.0×3.0; Match Odds 1X2: Casa 2,45, Empate 3,65, Fora 2,60 |
-| 2026-12-29 | Colchester United × Crawley Town | 3-0 | 0 | Chutes no alvo: 5.0×2.0; Match Odds 1X2: Casa 1,91, Empate 3,65, Fora 3,90 |
-| 2026-12-29 | Accrington Stanley × Rotherham United | 3-3 | 0 | Chutes no alvo: 6.0×6.0; Match Odds 1X2: Casa 2,00, Empate 3,55, Fora 3,60 |
-| 2026-12-29 | Benfica × Sporting CP | 3-1 | 0 | Chutes no alvo: 7.0×4.0; Match Odds 1X2: Casa 1,65, Empate 4,20, Fora 4,80 |
-| 2026-12-29 | Casa Pia × FC Famalicao | 2-2 | 0 | Match Odds 1X2: Casa 2,85, Empate 3,25, Fora 2,50 |
 
 ## P/L real por mercado — Bolsa de Aposta
 
@@ -225,7 +229,7 @@ Taxa descritiva de observações; sinais dentro da mesma partida podem ser corre
 
 ## Alertas automáticos do NEXUS Original 5.29 — execução na nuvem
 
-**Registros:** 12093 | **Jogos monitorados:** 77 | **Ao vivo:** 0 | **Termômetros recentes:** 0.
+**Registros:** 12093 | **Jogos monitorados:** 61 | **Ao vivo:** 0 | **Termômetros recentes:** 0.
 
 Regra proveniente do motor 5.29; scouts acumulados são fotografias, não o minuto real de um lance. Nenhuma odd ao vivo ou EV+ é deduzida de pressão. Registro com PC desligado: GitHub Actions.
 
@@ -334,7 +338,7 @@ Regra proveniente do motor 5.29; scouts acumulados são fotografias, não o minu
 
 ## Odds verificadas e EV+ experimental
 
-Jogos com odds registradas nos ultimos dias: **58**.
+Jogos com odds registradas nos ultimos dias: **20**.
 Novas cotacoes capturadas na ultima execucao: **0**.
 Sinais pendentes: **0**. Sinais liquidados: **0**. Acertos entre liquidados: **0**.
 Um EV+ estimado nao garante lucro; sem odds e probabilidade validas nenhum sinal e fabricado.
