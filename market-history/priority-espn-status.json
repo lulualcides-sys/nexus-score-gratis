@@ -1,82 +1,15 @@
 {
   "schema": 1,
-  "checked_at": "2027-01-01T16:58:22.726260+00:00",
+  "checked_at": "2027-01-01T22:43:06.188809+00:00",
   "boards_requested": 10,
   "boards_ok": 10,
   "priority_fixtures_seen": 23,
   "created_games": 0,
-  "new_quotes": 3,
-  "summary_checks": 1,
-  "summary_with_prices": 1,
+  "new_quotes": 0,
+  "summary_checks": 0,
+  "summary_with_prices": 0,
   "errors": [],
-  "missing_quote_fixtures": [
-    {
-      "fixture": "AS Roma x Frosinone",
-      "league": "ita.1",
-      "kickoff": 1798909200,
-      "reason": "no_verified_public_1x2"
-    },
-    {
-      "fixture": "Monza x AC Milan",
-      "league": "ita.1",
-      "kickoff": 1798919100,
-      "reason": "no_verified_public_1x2"
-    },
-    {
-      "fixture": "AFC Bournemouth x Aston Villa",
-      "league": "eng.1",
-      "kickoff": 1798911000,
-      "reason": "no_verified_public_1x2"
-    },
-    {
-      "fixture": "Real Sociedad x Osasuna",
-      "league": "esp.1",
-      "kickoff": 1798911000,
-      "reason": "no_verified_public_1x2"
-    },
-    {
-      "fixture": "Espanyol x Barcelona",
-      "league": "esp.1",
-      "kickoff": 1798920000,
-      "reason": "no_verified_public_1x2"
-    },
-    {
-      "fixture": "Brest x Marseille",
-      "league": "fra.1",
-      "kickoff": 1798905600,
-      "reason": "no_verified_public_1x2"
-    },
-    {
-      "fixture": "AS Monaco x Nice",
-      "league": "fra.1",
-      "kickoff": 1798920000,
-      "reason": "no_verified_public_1x2"
-    },
-    {
-      "fixture": "Lorient x AJ Auxerre",
-      "league": "fra.1",
-      "kickoff": 1798920000,
-      "reason": "no_verified_public_1x2"
-    },
-    {
-      "fixture": "Toulouse x Angers",
-      "league": "fra.1",
-      "kickoff": 1798920000,
-      "reason": "no_verified_public_1x2"
-    },
-    {
-      "fixture": "Troyes x Stade Rennais",
-      "league": "fra.1",
-      "kickoff": 1798920000,
-      "reason": "no_verified_public_1x2"
-    },
-    {
-      "fixture": "Sporting CP x Santa Clara",
-      "league": "por.1",
-      "kickoff": 1798921800,
-      "reason": "no_verified_public_1x2"
-    }
-  ],
+  "missing_quote_fixtures": [],
   "source": "ESPN public JSON scoreboard no key",
   "scope": "Independent source, no liquidity claim"
 }
