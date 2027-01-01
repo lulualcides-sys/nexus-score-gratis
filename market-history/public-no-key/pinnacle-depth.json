@@ -1,92 +1,92 @@
 {
   "schema": 1,
-  "checked_at": "2027-01-01T17:33:19.876503+00:00",
-  "bookmaker_snapshot_at": "2027-01-01T17:33:19.367792+00:00",
+  "checked_at": "2027-01-01T23:48:51.176239+00:00",
+  "bookmaker_snapshot_at": "2027-01-01T23:48:50.539321+00:00",
   "status": "fresh",
-  "matches_catalogued": 16,
-  "matches_with_priced_markets": 16,
-  "odds_eligible_for_quality": 1732,
+  "matches_catalogued": 5,
+  "matches_with_priced_markets": 5,
+  "odds_eligible_for_quality": 528,
   "invalid_quote_records": 0,
-  "complete_market_lines": 850,
+  "complete_market_lines": 259,
   "incomplete_market_lines": 0,
   "families": {
     "asian_handicap": {
-      "games": 16,
-      "odds": 382,
-      "complete_lines": 191,
+      "games": 5,
+      "odds": 114,
+      "complete_lines": 57,
       "incomplete_lines": 0,
-      "median_overround_pct": 3.56
+      "median_overround_pct": 3.58
     },
     "first_half_goals": {
-      "games": 16,
-      "odds": 252,
-      "complete_lines": 126,
+      "games": 5,
+      "odds": 80,
+      "complete_lines": 40,
       "incomplete_lines": 0,
-      "median_overround_pct": 5.02
+      "median_overround_pct": 5.11
     },
     "first_half_handicap": {
-      "games": 16,
-      "odds": 200,
-      "complete_lines": 100,
-      "incomplete_lines": 0,
-      "median_overround_pct": 4.06
-    },
-    "first_half_team_goals": {
-      "games": 16,
+      "games": 5,
       "odds": 64,
       "complete_lines": 32,
       "incomplete_lines": 0,
-      "median_overround_pct": 5.24
+      "median_overround_pct": 4.03
+    },
+    "first_half_team_goals": {
+      "games": 5,
+      "odds": 20,
+      "complete_lines": 10,
+      "incomplete_lines": 0,
+      "median_overround_pct": 5.31
     },
     "half_time": {
-      "games": 16,
-      "odds": 48,
-      "complete_lines": 16,
+      "games": 5,
+      "odds": 15,
+      "complete_lines": 5,
       "incomplete_lines": 0,
       "median_overround_pct": 3.98
     },
     "match_odds": {
-      "games": 16,
-      "odds": 48,
-      "complete_lines": 16,
+      "games": 5,
+      "odds": 15,
+      "complete_lines": 5,
       "incomplete_lines": 0,
-      "median_overround_pct": 3.22
+      "median_overround_pct": 3.25
     },
     "team_goals": {
-      "games": 16,
-      "odds": 214,
-      "complete_lines": 107,
+      "games": 5,
+      "odds": 66,
+      "complete_lines": 33,
       "incomplete_lines": 0,
-      "median_overround_pct": 5.21
+      "median_overround_pct": 5.22
     },
     "total_goals": {
-      "games": 16,
-      "odds": 524,
-      "complete_lines": 262,
+      "games": 5,
+      "odds": 154,
+      "complete_lines": 77,
       "incomplete_lines": 0,
-      "median_overround_pct": 4.36
+      "median_overround_pct": 4.38
     }
   },
   "examples": [
     {
-      "fixture": "Brest x Marseille",
+      "fixture": "Lorient x Auxerre",
       "market_family": "match_odds",
       "raw_market_key": "s;0;m",
       "line_from_market_key": "s;0;m",
-      "observed_at": "2027-01-01T17:33:19.367792+00:00",
+      "observed_at": "2027-01-01T23:48:50.539321+00:00",
       "selections": {
-        "home": 2.79,
-        "away": 2.5,
-        "draw": 3.67
+        "home": 1.6024,
+        "away": 6.06,
+        "draw": 4.08
       },
-      "overround_pct": 3.09
+      "overround_pct": 3.42
     },
     {
-      "fixture": "Brest x Marseille",
+      "fixture": "Lorient x Auxerre",
       "market_family": "asian_handicap",
-      "raw_market_key": "s;0;s;0.0",
-      "line_from_market_key": "s;0;s;0.0",
-      "observed_at": "2027-01-01T17:33:19.367792+00:00",
+      "raw_market_key": "s;0;s;-1.0",
+      "line_from_market_key": "s;0;s;-1.0",
+      "observed_at": "2027-01-01T23:48:50.539321+00:00",
       "selections": {
         "home": 2.07,
         "away": 1.8475
@@ -94,40 +94,40 @@
       "overround_pct": 2.44
     },
     {
-      "fixture": "Brest x Marseille",
+      "fixture": "Lorient x Auxerre",
       "market_family": "asian_handicap",
-      "raw_market_key": "s;0;s;-1.0",
-      "line_from_market_key": "s;0;s;-1.0",
-      "observed_at": "2027-01-01T17:33:19.367792+00:00",
+      "raw_market_key": "s;0;s;-2.0",
+      "line_from_market_key": "s;0;s;-2.0",
+      "observed_at": "2027-01-01T23:48:50.539321+00:00",
       "selections": {
-        "home": 4.65,
-        "away": 1.2198
+        "home": 4.79,
+        "away": 1.2114
       },
-      "overround_pct": 3.49
+      "overround_pct": 3.43
     },
     {
-      "fixture": "Brest x Marseille",
+      "fixture": "Lorient x Auxerre",
       "market_family": "asian_handicap",
-      "raw_market_key": "s;0;s;-0.75",
-      "line_from_market_key": "s;0;s;-0.75",
-      "observed_at": "2027-01-01T17:33:19.367792+00:00",
+      "raw_market_key": "s;0;s;-1.75",
+      "line_from_market_key": "s;0;s;-1.75",
+      "observed_at": "2027-01-01T23:48:50.539321+00:00",
       "selections": {
-        "home": 3.39,
-        "away": 1.3497
+        "home": 3.4,
+        "away": 1.3484
       },
-      "overround_pct": 3.59
+      "overround_pct": 3.57
     },
     {
-      "fixture": "Brest x Marseille",
+      "fixture": "Lorient x Auxerre",
       "market_family": "asian_handicap",
-      "raw_market_key": "s;0;s;-0.5",
-      "line_from_market_key": "s;0;s;-0.5",
-      "observed_at": "2027-01-01T17:33:19.367792+00:00",
+      "raw_market_key": "s;0;s;-1.5",
+      "line_from_market_key": "s;0;s;-1.5",
+      "observed_at": "2027-01-01T23:48:50.539321+00:00",
       "selections": {
-        "home": 2.78,
-        "away": 1.4878
+        "home": 2.76,
+        "away": 1.4926
       },
-      "overround_pct": 3.18
+      "overround_pct": 3.23
     }
   ],
   "limits": "Sem mercados de cartões/escanteios comprovados, sem volume de bolsa negociado em BRL, sem margem positiva garantida e sem execução."
