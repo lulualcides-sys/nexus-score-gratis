@@ -2,7 +2,7 @@
 
 **CONFIDENCIAL:** este painel inclui dados financeiros. Mantenha o repositório GitHub privado.
 
-Atualizado pelo GitHub Actions. Último status da coleta: **2027-01-01T00:31:26.935146+00:00**.
+Atualizado pelo GitHub Actions. Último status da coleta: **2027-01-01T08:15:03.619858+00:00**.
 
 Fontes da última execução: **ESPN**. Jogos ao vivo encontrados: **0**.
 
@@ -10,6 +10,31 @@ Fontes da última execução: **ESPN**. Jogos ao vivo encontrados: **0**.
 
 | Dia | Partida | Placar | Pressão (minutos) | Scouts/mercados observáveis |
 |---|---|---|---:|---|
+| 2027-01-03 | Manchester City × Tottenham Hotspur | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2027-01-03 | Chelsea × Newcastle United | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2027-01-03 | Villarreal × Sevilla | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2027-01-03 | Real Madrid × Getafe | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2027-01-03 | Racing Santander × Athletic Club | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2027-01-03 | Málaga × Elche | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2027-01-03 | Celta Vigo × Deportivo | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2027-01-03 | Real Oviedo × Castellón | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2027-01-03 | Mallorca × Sporting Gijón | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2027-01-03 | Las Palmas × Tenerife | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2027-01-03 | Córdoba × FC Andorra | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2027-01-03 | Cádiz × Albacete | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2027-01-03 | Lens × Paris Saint-Germain | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2027-01-03 | Paris FC × Le Havre AC | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2027-01-03 | Lille × Strasbourg | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2027-01-03 | Le Mans × Lyon | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2027-01-03 | Udinese × Atalanta | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2027-01-03 | Internazionale × Sassuolo | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2027-01-03 | Como × Lecce | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2027-01-03 | Bologna × Juventus | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2027-01-03 | Parma × Napoli | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2027-01-03 | Vitória de Guimaraes × Rio Ave | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2027-01-03 | Moreirense × Académico de Viseu | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2027-01-03 | St Mirren × Aberdeen | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2027-01-03 | Rangers × Celtic | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2027-01-02 | Brighton & Hove Albion × Manchester United | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2027-01-02 | AFC Bournemouth × Aston Villa | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2027-01-02 | Sunderland × Hull City | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
@@ -93,20 +118,6 @@ Fontes da última execução: **ESPN**. Jogos ao vivo encontrados: **0**.
 | 2026-12-31 | Al Kholood × Al Hazem | 1-3 | 0 | Chutes no alvo: 6.0×7.0; Match Odds 1X2: Casa 2,05, Empate 3,70, Fora 3,20 |
 | 2026-12-31 | Al Ittihad × Al Taawoun | 2-2 | 0 | Chutes no alvo: 4.0×4.0; Match Odds 1X2: Casa 1,51, Empate 4,40, Fora 5,25 |
 | 2026-12-31 | Al Ettifaq × Al Fayha | 2-1 | 0 | Chutes no alvo: 8.0×4.0; Match Odds 1X2: Casa 1,91, Empate 3,85, Fora 3,65 |
-| 2026-12-30 | Coventry City × Brentford | 1-3 | 0 | Chutes no alvo: 5.0×8.0; Match Odds 1X2: Casa 4,40, Empate 4,10, Fora 1,74 |
-| 2026-12-30 | Newcastle United × Nottingham Forest | 2-2 | 0 | Chutes no alvo: 7.0×10.0; Match Odds 1X2: Casa 2,10, Empate 3,55, Fora 3,40 |
-| 2026-12-30 | Manchester United × Sunderland | 2-0 | 0 | Chutes no alvo: 4.0×0.0; Match Odds 1X2: Casa 1,57, Empate 4,50, Fora 5,25 |
-| 2026-12-30 | Ipswich Town × Chelsea | 0-4 | 0 | Chutes no alvo: 1.0×13.0; Match Odds 1X2: Casa 4,90, Empate 4,30, Fora 1,65 |
-| 2026-12-30 | Fulham × Arsenal | 1-2 | 0 | Chutes no alvo: 1.0×8.0; Match Odds 1X2: Casa 6,50, Empate 4,50, Fora 1,50 |
-| 2026-12-30 | Crystal Palace × AFC Bournemouth | 0-2 | 0 | Chutes no alvo: 1.0×6.0; Match Odds 1X2: Casa 3,65, Empate 3,80, Fora 1,95 |
-| 2026-12-30 | Aston Villa × Liverpool | 2-5 | 0 | Chutes no alvo: 7.0×10.0; Match Odds 1X2: Casa 2,55, Empate 3,85, Fora 2,50 |
-| 2026-12-30 | Estoril × Alverca | 1-1 | 0 | Chutes no alvo: 4.0×4.0; Match Odds 1X2: Casa 2,55, Empate 3,35, Fora 2,65 |
-| 2026-12-30 | St Johnstone × Heart of Midlothian | 0-0 | 0 | Chutes no alvo: 4.0×5.0; Match Odds 1X2: Casa 4,80, Empate 4,40, Fora 1,59 |
-| 2026-12-30 | Rangers × Dundee | 3-0 | 0 | Chutes no alvo: 5.0×0.0; Match Odds 1X2: Casa 1,13, Empate 8,50, Fora 13,00 |
-| 2026-12-30 | Kilmarnock × Falkirk | 2-1 | 0 | Chutes no alvo: 5.0×4.0; Match Odds 1X2: Casa 2,10, Empate 3,65, Fora 3,15 |
-| 2026-12-30 | Hibernian × St Mirren | 1-0 | 0 | Chutes no alvo: 1.0×7.0; Match Odds 1X2: Casa 1,67, Empate 4,00, Fora 4,50 |
-| 2026-12-30 | Dundee United × Celtic | 1-2 | 0 | Chutes no alvo: 7.0×7.0; Match Odds 1X2: Casa 5,50, Empate 4,70, Fora 1,49 |
-| 2026-12-30 | Aberdeen × Motherwell | 1-1 | 0 | Chutes no alvo: 4.0×2.0; Match Odds 1X2: Casa 2,20, Empate 3,55, Fora 3,00 |
 
 ## P/L real por mercado — Bolsa de Aposta
 
@@ -229,7 +240,7 @@ Taxa descritiva de observações; sinais dentro da mesma partida podem ser corre
 
 ## Alertas automáticos do NEXUS Original 5.29 — execução na nuvem
 
-**Registros:** 12093 | **Jogos monitorados:** 61 | **Ao vivo:** 0 | **Termômetros recentes:** 0.
+**Registros:** 12093 | **Jogos monitorados:** 93 | **Ao vivo:** 0 | **Termômetros recentes:** 0.
 
 Regra proveniente do motor 5.29; scouts acumulados são fotografias, não o minuto real de um lance. Nenhuma odd ao vivo ou EV+ é deduzida de pressão. Registro com PC desligado: GitHub Actions.
 
@@ -338,7 +349,7 @@ Regra proveniente do motor 5.29; scouts acumulados são fotografias, não o minu
 
 ## Odds verificadas e EV+ experimental
 
-Jogos com odds registradas nos ultimos dias: **52**.
+Jogos com odds registradas nos ultimos dias: **38**.
 Novas cotacoes capturadas na ultima execucao: **0**.
 Sinais pendentes: **0**. Sinais liquidados: **0**. Acertos entre liquidados: **0**.
 Um EV+ estimado nao garante lucro; sem odds e probabilidade validas nenhum sinal e fabricado.
