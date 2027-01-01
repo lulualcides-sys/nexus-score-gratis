@@ -2,9 +2,9 @@
 
 **CONFIDENCIAL:** este painel inclui dados financeiros. Mantenha o repositório GitHub privado.
 
-Atualizado pelo GitHub Actions. Último status da coleta: **2026-12-31T18:43:05.990807+00:00**.
+Atualizado pelo GitHub Actions. Último status da coleta: **2027-01-01T00:31:26.935146+00:00**.
 
-Fontes da última execução: **ESPN**. Jogos ao vivo encontrados: **1**.
+Fontes da última execução: **ESPN**. Jogos ao vivo encontrados: **0**.
 
 **Importante:** odds 1X2 reais podem ser salvas por outro módulo; sinais EV+ só existem quando há modelo com dados anteriores ao jogo. P/L da Bolsa é histórico independente, não resultado dos sinais.
 
@@ -91,7 +91,7 @@ Fontes da última execução: **ESPN**. Jogos ao vivo encontrados: **1**.
 | 2027-01-01 | Al Nassr × Al Hilal | 0-0 | 0 | Match Odds 1X2: Casa 3,55, Empate 3,80, Fora 1,91 |
 | 2027-01-01 | Abha × Al Fateh | 0-0 | 0 | Match Odds 1X2: Casa 2,40, Empate 3,40, Fora 2,70 |
 | 2026-12-31 | Al Kholood × Al Hazem | 1-3 | 0 | Chutes no alvo: 6.0×7.0; Match Odds 1X2: Casa 2,05, Empate 3,70, Fora 3,20 |
-| 2026-12-31 | Al Ittihad × Al Taawoun | 1-1 | 0 | Chutes no alvo: 3.0×3.0; Match Odds 1X2: Casa 1,51, Empate 4,40, Fora 5,25 |
+| 2026-12-31 | Al Ittihad × Al Taawoun | 2-2 | 0 | Chutes no alvo: 4.0×4.0; Match Odds 1X2: Casa 1,51, Empate 4,40, Fora 5,25 |
 | 2026-12-31 | Al Ettifaq × Al Fayha | 2-1 | 0 | Chutes no alvo: 8.0×4.0; Match Odds 1X2: Casa 1,91, Empate 3,85, Fora 3,65 |
 | 2026-12-30 | Coventry City × Brentford | 1-3 | 0 | Chutes no alvo: 5.0×8.0; Match Odds 1X2: Casa 4,40, Empate 4,10, Fora 1,74 |
 | 2026-12-30 | Newcastle United × Nottingham Forest | 2-2 | 0 | Chutes no alvo: 7.0×10.0; Match Odds 1X2: Casa 2,10, Empate 3,55, Fora 3,40 |
@@ -229,7 +229,7 @@ Taxa descritiva de observações; sinais dentro da mesma partida podem ser corre
 
 ## Alertas automáticos do NEXUS Original 5.29 — execução na nuvem
 
-**Registros:** 12093 | **Jogos monitorados:** 61 | **Ao vivo:** 1 | **Termômetros recentes:** 0.
+**Registros:** 12093 | **Jogos monitorados:** 61 | **Ao vivo:** 0 | **Termômetros recentes:** 0.
 
 Regra proveniente do motor 5.29; scouts acumulados são fotografias, não o minuto real de um lance. Nenhuma odd ao vivo ou EV+ é deduzida de pressão. Registro com PC desligado: GitHub Actions.
 
