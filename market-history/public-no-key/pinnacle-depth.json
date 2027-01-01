@@ -1,133 +1,133 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-31T23:41:56.128893+00:00",
-  "bookmaker_snapshot_at": "2026-12-31T23:41:55.028710+00:00",
+  "checked_at": "2027-01-01T07:07:57.233549+00:00",
+  "bookmaker_snapshot_at": "2027-01-01T07:07:56.345780+00:00",
   "status": "fresh",
-  "matches_catalogued": 7,
-  "matches_with_priced_markets": 7,
-  "odds_eligible_for_quality": 732,
+  "matches_catalogued": 12,
+  "matches_with_priced_markets": 12,
+  "odds_eligible_for_quality": 1300,
   "invalid_quote_records": 0,
-  "complete_market_lines": 359,
+  "complete_market_lines": 638,
   "incomplete_market_lines": 0,
   "families": {
     "asian_handicap": {
-      "games": 7,
-      "odds": 156,
-      "complete_lines": 78,
+      "games": 12,
+      "odds": 298,
+      "complete_lines": 149,
       "incomplete_lines": 0,
-      "median_overround_pct": 3.54
+      "median_overround_pct": 3.58
     },
     "first_half_goals": {
-      "games": 7,
-      "odds": 110,
-      "complete_lines": 55,
+      "games": 12,
+      "odds": 190,
+      "complete_lines": 95,
       "incomplete_lines": 0,
-      "median_overround_pct": 5.07
+      "median_overround_pct": 5.09
     },
     "first_half_handicap": {
-      "games": 7,
-      "odds": 82,
-      "complete_lines": 41,
+      "games": 12,
+      "odds": 150,
+      "complete_lines": 75,
       "incomplete_lines": 0,
       "median_overround_pct": 4.06
     },
     "first_half_team_goals": {
-      "games": 7,
-      "odds": 28,
-      "complete_lines": 14,
+      "games": 12,
+      "odds": 48,
+      "complete_lines": 24,
       "incomplete_lines": 0,
       "median_overround_pct": 5.28
     },
     "half_time": {
-      "games": 7,
-      "odds": 21,
-      "complete_lines": 7,
+      "games": 12,
+      "odds": 36,
+      "complete_lines": 12,
       "incomplete_lines": 0,
       "median_overround_pct": 4.0
     },
     "match_odds": {
-      "games": 7,
-      "odds": 21,
-      "complete_lines": 7,
+      "games": 12,
+      "odds": 36,
+      "complete_lines": 12,
       "incomplete_lines": 0,
-      "median_overround_pct": 3.2
+      "median_overround_pct": 3.25
     },
     "team_goals": {
-      "games": 7,
-      "odds": 92,
-      "complete_lines": 46,
+      "games": 12,
+      "odds": 160,
+      "complete_lines": 80,
       "incomplete_lines": 0,
-      "median_overround_pct": 5.24
+      "median_overround_pct": 5.23
     },
     "total_goals": {
-      "games": 7,
-      "odds": 222,
-      "complete_lines": 111,
+      "games": 12,
+      "odds": 382,
+      "complete_lines": 191,
       "incomplete_lines": 0,
-      "median_overround_pct": 4.67
+      "median_overround_pct": 4.51
     }
   },
   "examples": [
     {
-      "fixture": "Rayo Vallecano x Atletico Madrid",
+      "fixture": "Liverpool x Coventry City",
       "market_family": "match_odds",
       "raw_market_key": "s;0;m",
       "line_from_market_key": "s;0;m",
-      "observed_at": "2026-12-31T23:41:55.028710+00:00",
+      "observed_at": "2027-01-01T07:07:56.345780+00:00",
       "selections": {
-        "home": 4.98,
-        "away": 1.6944,
-        "draw": 4.12
+        "home": 1.2488,
+        "away": 10.72,
+        "draw": 6.81
       },
-      "overround_pct": 3.37
+      "overround_pct": 4.09
     },
     {
-      "fixture": "Rayo Vallecano x Atletico Madrid",
+      "fixture": "Liverpool x Coventry City",
       "market_family": "asian_handicap",
-      "raw_market_key": "s;0;s;0.75",
-      "line_from_market_key": "s;0;s;0.75",
-      "observed_at": "2026-12-31T23:41:55.028710+00:00",
+      "raw_market_key": "s;0;s;-1.75",
+      "line_from_market_key": "s;0;s;-1.75",
+      "observed_at": "2027-01-01T07:07:56.345780+00:00",
       "selections": {
-        "home": 2.01,
-        "away": 1.8929
+        "home": 1.8333,
+        "away": 2.06
       },
-      "overround_pct": 2.58
+      "overround_pct": 3.09
     },
     {
-      "fixture": "Rayo Vallecano x Atletico Madrid",
+      "fixture": "Liverpool x Coventry City",
       "market_family": "asian_handicap",
-      "raw_market_key": "s;0;s;-0.25",
-      "line_from_market_key": "s;0;s;-0.25",
-      "observed_at": "2026-12-31T23:41:55.028710+00:00",
+      "raw_market_key": "s;0;s;-2.75",
+      "line_from_market_key": "s;0;s;-2.75",
+      "observed_at": "2027-01-01T07:07:56.345780+00:00",
       "selections": {
-        "home": 4.36,
-        "away": 1.2415
+        "home": 3.1,
+        "away": 1.3922
       },
-      "overround_pct": 3.48
+      "overround_pct": 4.09
     },
     {
-      "fixture": "Rayo Vallecano x Atletico Madrid",
+      "fixture": "Liverpool x Coventry City",
       "market_family": "asian_handicap",
-      "raw_market_key": "s;0;s;0.0",
-      "line_from_market_key": "s;0;s;0.0",
-      "observed_at": "2026-12-31T23:41:55.028710+00:00",
+      "raw_market_key": "s;0;s;-2.5",
+      "line_from_market_key": "s;0;s;-2.5",
+      "observed_at": "2027-01-01T07:07:56.345780+00:00",
       "selections": {
-        "home": 3.81,
-        "away": 1.2933
+        "home": 2.61,
+        "away": 1.5181
       },
-      "overround_pct": 3.57
+      "overround_pct": 4.19
     },
     {
-      "fixture": "Rayo Vallecano x Atletico Madrid",
+      "fixture": "Liverpool x Coventry City",
       "market_family": "asian_handicap",
-      "raw_market_key": "s;0;s;0.25",
-      "line_from_market_key": "s;0;s;0.25",
-      "observed_at": "2026-12-31T23:41:55.028710+00:00",
+      "raw_market_key": "s;0;s;-2.25",
+      "line_from_market_key": "s;0;s;-2.25",
+      "observed_at": "2027-01-01T07:07:56.345780+00:00",
       "selections": {
-        "home": 2.77,
-        "away": 1.4926
+        "home": 2.35,
+        "away": 1.6369
       },
-      "overround_pct": 3.1
+      "overround_pct": 3.64
     }
   ],
   "limits": "Sem mercados de cartões/escanteios comprovados, sem volume de bolsa negociado em BRL, sem margem positiva garantida e sem execução."
