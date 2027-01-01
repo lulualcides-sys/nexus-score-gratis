@@ -1,35 +1,26 @@
 {
   "schema": 1,
-  "checked_at": "2027-01-01T08:52:18.393338+00:00",
+  "checked_at": "2027-01-01T16:58:25.253921+00:00",
   "horizon_hours": 48,
-  "important_games": 27,
-  "verified_bookmaker_games": 11,
+  "important_games": 38,
+  "verified_bookmaker_games": 12,
   "indicative_only_games": 0,
-  "missing_bookmaker_price_games": 16,
+  "missing_bookmaker_price_games": 26,
   "games_with_corners_stats": 0,
   "games_with_yellow_cards_stats": 0,
   "games_with_shots_on_target_stats": 0,
   "tipsaudit": {
     "status": "checked",
-    "matched": 5,
+    "matched": 10,
     "indicative": 0,
     "new_priority": 4
   },
   "pinnacle_guest": {
-    "status": "checked",
-    "matched": 11,
-    "new_verified_game": 10,
-    "offers": 1418,
-    "market_families": {
-      "match_odds": 60,
-      "team_goals": 172,
-      "asian_handicap": 362,
-      "total_goals": 398,
-      "half_time": 33,
-      "first_half_team_goals": 44,
-      "first_half_handicap": 176,
-      "first_half_goals": 174
-    }
+    "status": "stale",
+    "matched": 0,
+    "new_verified_game": 0,
+    "offers": 0,
+    "market_families": {}
   },
   "official_corners_cards": {
     "status": "no_observed_prices",
@@ -40,76 +31,10 @@
     "liquidity_verified": false
   },
   "book_quality": {
-    "status": "fresh",
-    "bookmaker_snapshot_at": "2027-01-01T07:07:56.345780+00:00",
-    "complete_market_lines": 638,
-    "incomplete_market_lines": 0,
-    "odds_eligible_for_quality": 1300,
-    "invalid_quote_records": 0,
-    "families": {
-      "asian_handicap": {
-        "games": 12,
-        "odds": 298,
-        "complete_lines": 149,
-        "incomplete_lines": 0,
-        "median_overround_pct": 3.58
-      },
-      "first_half_goals": {
-        "games": 12,
-        "odds": 190,
-        "complete_lines": 95,
-        "incomplete_lines": 0,
-        "median_overround_pct": 5.09
-      },
-      "first_half_handicap": {
-        "games": 12,
-        "odds": 150,
-        "complete_lines": 75,
-        "incomplete_lines": 0,
-        "median_overround_pct": 4.06
-      },
-      "first_half_team_goals": {
-        "games": 12,
-        "odds": 48,
-        "complete_lines": 24,
-        "incomplete_lines": 0,
-        "median_overround_pct": 5.28
-      },
-      "half_time": {
-        "games": 12,
-        "odds": 36,
-        "complete_lines": 12,
-        "incomplete_lines": 0,
-        "median_overround_pct": 4.0
-      },
-      "match_odds": {
-        "games": 12,
-        "odds": 36,
-        "complete_lines": 12,
-        "incomplete_lines": 0,
-        "median_overround_pct": 3.25
-      },
-      "team_goals": {
-        "games": 12,
-        "odds": 160,
-        "complete_lines": 80,
-        "incomplete_lines": 0,
-        "median_overround_pct": 5.23
-      },
-      "total_goals": {
-        "games": 12,
-        "odds": 382,
-        "complete_lines": 191,
-        "incomplete_lines": 0,
-        "median_overround_pct": 4.51
-      }
-    }
+    "status": "stale"
   },
   "price_movements": {
-    "status": "fresh",
-    "selections_with_changes": 0,
-    "historical_snapshots": 12,
-    "top_changes": []
+    "status": "stale"
   },
   "priority_fixtures": [
     {
@@ -120,10 +45,9 @@
       "kickoff_unix": 1798833600.0,
       "phase": "scheduled",
       "data_sources": [
-        "ESPN",
-        "Pinnacle guest"
+        "ESPN"
       ],
-      "verified_quotes": 147,
+      "verified_quotes": 19,
       "observed_corner_counts": false,
       "observed_card_counts": false,
       "observed_shots_on_counts": false,
@@ -133,7 +57,6 @@
       "tipsaudit_source_url": null,
       "tipsaudit_id": null,
       "source_confirmed": "NEXUS or ESPN",
-      "pinnacle_guest_quotes": 135,
       "coverage": "verified_price"
     },
     {
@@ -146,7 +69,7 @@
       "data_sources": [
         "ESPN"
       ],
-      "verified_quotes": 0,
+      "verified_quotes": 4,
       "observed_corner_counts": false,
       "observed_card_counts": false,
       "observed_shots_on_counts": false,
@@ -156,7 +79,7 @@
       "tipsaudit_source_url": null,
       "tipsaudit_id": null,
       "source_confirmed": "NEXUS or ESPN",
-      "coverage": "no_bookmaker_price"
+      "coverage": "verified_price"
     },
     {
       "home": "Arsenal",
@@ -166,10 +89,9 @@
       "kickoff_unix": 1798902000.0,
       "phase": "scheduled",
       "data_sources": [
-        "ESPN",
-        "Pinnacle guest"
+        "ESPN"
       ],
-      "verified_quotes": 133,
+      "verified_quotes": 4,
       "observed_corner_counts": false,
       "observed_card_counts": false,
       "observed_shots_on_counts": false,
@@ -179,7 +101,6 @@
       "tipsaudit_source_url": null,
       "tipsaudit_id": null,
       "source_confirmed": "NEXUS or ESPN",
-      "pinnacle_guest_quotes": 133,
       "coverage": "verified_price"
     },
     {
@@ -190,10 +111,9 @@
       "kickoff_unix": 1798902000.0,
       "phase": "scheduled",
       "data_sources": [
-        "ESPN",
-        "Pinnacle guest"
+        "ESPN"
       ],
-      "verified_quotes": 133,
+      "verified_quotes": 4,
       "observed_corner_counts": false,
       "observed_card_counts": false,
       "observed_shots_on_counts": false,
@@ -203,7 +123,6 @@
       "tipsaudit_source_url": null,
       "tipsaudit_id": null,
       "source_confirmed": "NEXUS or ESPN",
-      "pinnacle_guest_quotes": 133,
       "coverage": "verified_price"
     },
     {
@@ -214,10 +133,9 @@
       "kickoff_unix": 1798902000.0,
       "phase": "scheduled",
       "data_sources": [
-        "ESPN",
-        "Pinnacle guest"
+        "ESPN"
       ],
-      "verified_quotes": 135,
+      "verified_quotes": 4,
       "observed_corner_counts": false,
       "observed_card_counts": false,
       "observed_shots_on_counts": false,
@@ -227,7 +145,6 @@
       "tipsaudit_source_url": null,
       "tipsaudit_id": null,
       "source_confirmed": "NEXUS or ESPN",
-      "pinnacle_guest_quotes": 135,
       "coverage": "verified_price"
     },
     {
@@ -238,10 +155,9 @@
       "kickoff_unix": 1798902000.0,
       "phase": "scheduled",
       "data_sources": [
-        "ESPN",
-        "Pinnacle guest"
+        "ESPN"
       ],
-      "verified_quotes": 133,
+      "verified_quotes": 4,
       "observed_corner_counts": false,
       "observed_card_counts": false,
       "observed_shots_on_counts": false,
@@ -251,7 +167,6 @@
       "tipsaudit_source_url": null,
       "tipsaudit_id": null,
       "source_confirmed": "NEXUS or ESPN",
-      "pinnacle_guest_quotes": 133,
       "coverage": "verified_price"
     },
     {
@@ -262,10 +177,9 @@
       "kickoff_unix": 1798902000.0,
       "phase": "scheduled",
       "data_sources": [
-        "ESPN",
-        "Pinnacle guest"
+        "ESPN"
       ],
-      "verified_quotes": 133,
+      "verified_quotes": 3,
       "observed_corner_counts": false,
       "observed_card_counts": false,
       "observed_shots_on_counts": false,
@@ -275,7 +189,6 @@
       "tipsaudit_source_url": null,
       "tipsaudit_id": null,
       "source_confirmed": "NEXUS or ESPN",
-      "pinnacle_guest_quotes": 133,
       "coverage": "verified_price"
     },
     {
@@ -301,6 +214,50 @@
       "coverage": "no_bookmaker_price"
     },
     {
+      "home": "Chelsea",
+      "away": "Newcastle United",
+      "league": "eng.1",
+      "league_code": "eng.1",
+      "kickoff_unix": 1798984800.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "ESPN"
+      ],
+      "verified_quotes": 0,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
+      "indicative_bookmaker_quotes": [],
+      "fair_odds_modelled": null,
+      "tipsaudit_source_url": null,
+      "tipsaudit_id": null,
+      "source_confirmed": "NEXUS or ESPN",
+      "coverage": "no_bookmaker_price"
+    },
+    {
+      "home": "Manchester City",
+      "away": "Tottenham Hotspur",
+      "league": "eng.1",
+      "league_code": "eng.1",
+      "kickoff_unix": 1798993800.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "ESPN"
+      ],
+      "verified_quotes": 0,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
+      "indicative_bookmaker_quotes": [],
+      "fair_odds_modelled": null,
+      "tipsaudit_source_url": null,
+      "tipsaudit_id": null,
+      "source_confirmed": "NEXUS or ESPN",
+      "coverage": "no_bookmaker_price"
+    },
+    {
       "home": "Rayo Vallecano",
       "away": "Atlético Madrid",
       "league": "esp.1",
@@ -308,10 +265,9 @@
       "kickoff_unix": 1798894800.0,
       "phase": "scheduled",
       "data_sources": [
-        "ESPN",
-        "Pinnacle guest"
+        "ESPN"
       ],
-      "verified_quotes": 110,
+      "verified_quotes": 4,
       "observed_corner_counts": false,
       "observed_card_counts": false,
       "observed_shots_on_counts": false,
@@ -325,7 +281,6 @@
       "tipsaudit_source_url": "https://tipsaudit.com/match/27481/rayo-vallecano-vs-atletico-madrid-2027-01-02",
       "tipsaudit_id": "27481",
       "source_confirmed": "NEXUS or ESPN",
-      "pinnacle_guest_quotes": 110,
       "coverage": "verified_price"
     },
     {
@@ -336,24 +291,22 @@
       "kickoff_unix": 1798902900.0,
       "phase": "scheduled",
       "data_sources": [
-        "ESPN",
-        "Pinnacle guest"
+        "ESPN"
       ],
-      "verified_quotes": 110,
+      "verified_quotes": 3,
       "observed_corner_counts": false,
       "observed_card_counts": false,
       "observed_shots_on_counts": false,
       "boxscore_stats_source": "",
       "indicative_bookmaker_quotes": [],
       "fair_odds_modelled": {
-        "home": 2.78,
+        "home": 2.8,
         "draw": 3.39,
-        "away": 2.89
+        "away": 2.88
       },
       "tipsaudit_source_url": "https://tipsaudit.com/match/27487/levante-vs-valencia-2027-01-02",
       "tipsaudit_id": "27487",
       "source_confirmed": "NEXUS or ESPN",
-      "pinnacle_guest_quotes": 110,
       "coverage": "verified_price"
     },
     {
@@ -373,9 +326,9 @@
       "boxscore_stats_source": "",
       "indicative_bookmaker_quotes": [],
       "fair_odds_modelled": {
-        "home": 1.63,
-        "draw": 4.77,
-        "away": 5.68
+        "home": 1.69,
+        "draw": 4.58,
+        "away": 5.24
       },
       "tipsaudit_source_url": "https://tipsaudit.com/match/27490/real-sociedad-vs-osasuna-2027-01-02",
       "tipsaudit_id": "27490",
@@ -409,6 +362,58 @@
       "coverage": "no_bookmaker_price"
     },
     {
+      "home": "Villarreal",
+      "away": "Sevilla",
+      "league": "esp.1",
+      "league_code": "esp.1",
+      "kickoff_unix": 1798981200.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "ESPN"
+      ],
+      "verified_quotes": 0,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
+      "indicative_bookmaker_quotes": [],
+      "fair_odds_modelled": {
+        "home": 1.94,
+        "draw": 4.21,
+        "away": 4.06
+      },
+      "tipsaudit_source_url": "https://tipsaudit.com/match/27656/villarreal-vs-sevilla-2027-01-03",
+      "tipsaudit_id": "27656",
+      "source_confirmed": "NEXUS or ESPN",
+      "coverage": "no_bookmaker_price"
+    },
+    {
+      "home": "Real Madrid",
+      "away": "Getafe",
+      "league": "esp.1",
+      "league_code": "esp.1",
+      "kickoff_unix": 1798989300.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "ESPN"
+      ],
+      "verified_quotes": 0,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
+      "indicative_bookmaker_quotes": [],
+      "fair_odds_modelled": {
+        "home": 1.1,
+        "draw": 16.73,
+        "away": 34.5
+      },
+      "tipsaudit_source_url": "https://tipsaudit.com/match/27661/real-madrid-vs-getafe-2027-01-03",
+      "tipsaudit_id": "27661",
+      "source_confirmed": "NEXUS or ESPN",
+      "coverage": "no_bookmaker_price"
+    },
+    {
       "home": "Cagliari",
       "away": "Genoa",
       "league": "ita.1",
@@ -416,10 +421,9 @@
       "kickoff_unix": 1798889400.0,
       "phase": "scheduled",
       "data_sources": [
-        "ESPN",
-        "Pinnacle guest"
+        "ESPN"
       ],
-      "verified_quotes": 130,
+      "verified_quotes": 3,
       "observed_corner_counts": false,
       "observed_card_counts": false,
       "observed_shots_on_counts": false,
@@ -429,7 +433,6 @@
       "tipsaudit_source_url": null,
       "tipsaudit_id": null,
       "source_confirmed": "NEXUS or ESPN",
-      "pinnacle_guest_quotes": 130,
       "coverage": "verified_price"
     },
     {
@@ -440,10 +443,9 @@
       "kickoff_unix": 1798898400.0,
       "phase": "scheduled",
       "data_sources": [
-        "ESPN",
-        "Pinnacle guest"
+        "ESPN"
       ],
-      "verified_quotes": 133,
+      "verified_quotes": 4,
       "observed_corner_counts": false,
       "observed_card_counts": false,
       "observed_shots_on_counts": false,
@@ -453,7 +455,6 @@
       "tipsaudit_source_url": null,
       "tipsaudit_id": null,
       "source_confirmed": "NEXUS or ESPN",
-      "pinnacle_guest_quotes": 133,
       "coverage": "verified_price"
     },
     {
@@ -464,10 +465,9 @@
       "kickoff_unix": 1798898400.0,
       "phase": "scheduled",
       "data_sources": [
-        "ESPN",
-        "Pinnacle guest"
+        "ESPN"
       ],
-      "verified_quotes": 133,
+      "verified_quotes": 3,
       "observed_corner_counts": false,
       "observed_card_counts": false,
       "observed_shots_on_counts": false,
@@ -477,7 +477,6 @@
       "tipsaudit_source_url": null,
       "tipsaudit_id": null,
       "source_confirmed": "NEXUS or ESPN",
-      "pinnacle_guest_quotes": 133,
       "coverage": "verified_price"
     },
     {
@@ -508,6 +507,72 @@
       "league": "ita.1",
       "league_code": "ita.1",
       "kickoff_unix": 1798919100.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "ESPN"
+      ],
+      "verified_quotes": 0,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
+      "indicative_bookmaker_quotes": [],
+      "fair_odds_modelled": null,
+      "tipsaudit_source_url": null,
+      "tipsaudit_id": null,
+      "source_confirmed": "NEXUS or ESPN",
+      "coverage": "no_bookmaker_price"
+    },
+    {
+      "home": "Internazionale",
+      "away": "Sassuolo",
+      "league": "ita.1",
+      "league_code": "ita.1",
+      "kickoff_unix": 1798975800.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "ESPN"
+      ],
+      "verified_quotes": 0,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
+      "indicative_bookmaker_quotes": [],
+      "fair_odds_modelled": null,
+      "tipsaudit_source_url": null,
+      "tipsaudit_id": null,
+      "source_confirmed": "NEXUS or ESPN",
+      "coverage": "no_bookmaker_price"
+    },
+    {
+      "home": "Como",
+      "away": "Lecce",
+      "league": "ita.1",
+      "league_code": "ita.1",
+      "kickoff_unix": 1798984800.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "ESPN"
+      ],
+      "verified_quotes": 0,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
+      "indicative_bookmaker_quotes": [],
+      "fair_odds_modelled": null,
+      "tipsaudit_source_url": null,
+      "tipsaudit_id": null,
+      "source_confirmed": "NEXUS or ESPN",
+      "coverage": "no_bookmaker_price"
+    },
+    {
+      "home": "Udinese",
+      "away": "Atalanta",
+      "league": "ita.1",
+      "league_code": "ita.1",
+      "kickoff_unix": 1798984800.0,
       "phase": "scheduled",
       "data_sources": [
         "ESPN"
@@ -556,9 +621,9 @@
       "verified_quotes": 0,
       "indicative_bookmaker_quotes": [],
       "fair_odds_modelled": {
-        "home": 2.88,
-        "draw": 3.8,
-        "away": 2.56
+        "home": 2.87,
+        "draw": 3.81,
+        "away": 2.57
       },
       "tipsaudit_source_url": "https://tipsaudit.com/match/27488/stade-brestois-29-vs-marseille-2027-01-02",
       "tipsaudit_id": "27488",
@@ -644,9 +709,9 @@
       "verified_quotes": 0,
       "indicative_bookmaker_quotes": [],
       "fair_odds_modelled": {
-        "home": 1.75,
-        "draw": 3.97,
-        "away": 5.64
+        "home": 1.66,
+        "draw": 4.21,
+        "away": 6.27
       },
       "tipsaudit_source_url": "https://tipsaudit.com/match/27499/lorient-vs-auxerre-2027-01-02",
       "tipsaudit_id": "27499",
@@ -666,9 +731,9 @@
       "verified_quotes": 0,
       "indicative_bookmaker_quotes": [],
       "fair_odds_modelled": {
-        "home": 2.0,
-        "draw": 3.97,
-        "away": 4.02
+        "home": 1.99,
+        "draw": 3.99,
+        "away": 4.04
       },
       "tipsaudit_source_url": "https://tipsaudit.com/match/27500/monaco-vs-nice-2027-01-02",
       "tipsaudit_id": "27500",
@@ -695,9 +760,9 @@
       "boxscore_stats_source": "",
       "indicative_bookmaker_quotes": [],
       "fair_odds_modelled": {
-        "home": 1.52,
-        "draw": 5.0,
-        "away": 6.95
+        "home": 1.53,
+        "draw": 4.93,
+        "away": 6.9
       },
       "tipsaudit_source_url": "https://tipsaudit.com/match/27501/toulouse-vs-angers-2027-01-02",
       "tipsaudit_id": "27501",
@@ -727,6 +792,84 @@
       "coverage": "no_bookmaker_price"
     },
     {
+      "home": "Le Mans",
+      "away": "Lyon",
+      "league": "fra.1",
+      "league_code": "fra.1",
+      "kickoff_unix": 1798984800.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "ESPN"
+      ],
+      "verified_quotes": 0,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
+      "indicative_bookmaker_quotes": [],
+      "fair_odds_modelled": {
+        "home": 3.98,
+        "draw": 3.79,
+        "away": 2.06
+      },
+      "tipsaudit_source_url": "https://tipsaudit.com/match/27659/le-mans-vs-lyon-2027-01-03",
+      "tipsaudit_id": "27659",
+      "source_confirmed": "NEXUS or ESPN",
+      "coverage": "no_bookmaker_price"
+    },
+    {
+      "home": "Lille",
+      "away": "Strasbourg",
+      "league": "fra.1",
+      "league_code": "fra.1",
+      "kickoff_unix": 1798992900.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "ESPN"
+      ],
+      "verified_quotes": 0,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
+      "indicative_bookmaker_quotes": [],
+      "fair_odds_modelled": {
+        "home": 1.93,
+        "draw": 3.88,
+        "away": 4.45
+      },
+      "tipsaudit_source_url": "https://tipsaudit.com/match/27674/lille-vs-strasbourg-2027-01-03",
+      "tipsaudit_id": "27674",
+      "source_confirmed": "NEXUS or ESPN",
+      "coverage": "no_bookmaker_price"
+    },
+    {
+      "home": "Paris FC",
+      "away": "Le Havre AC",
+      "league": "fra.1",
+      "league_code": "fra.1",
+      "kickoff_unix": 1798992900.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "ESPN"
+      ],
+      "verified_quotes": 0,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
+      "indicative_bookmaker_quotes": [],
+      "fair_odds_modelled": {
+        "home": 1.36,
+        "draw": 6.07,
+        "away": 10.0
+      },
+      "tipsaudit_source_url": "https://tipsaudit.com/match/27675/paris-fc-vs-le-havre-2027-01-03",
+      "tipsaudit_id": "27675",
+      "source_confirmed": "NEXUS or ESPN",
+      "coverage": "no_bookmaker_price"
+    },
+    {
       "home": "Sporting CP",
       "away": "Santa Clara",
       "league": "por.1",
@@ -747,15 +890,37 @@
       "tipsaudit_id": null,
       "source_confirmed": "NEXUS or ESPN",
       "coverage": "no_bookmaker_price"
+    },
+    {
+      "home": "Moreirense",
+      "away": "Académico de Viseu",
+      "league": "por.1",
+      "league_code": "por.1",
+      "kickoff_unix": 1798990200.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "ESPN"
+      ],
+      "verified_quotes": 0,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
+      "indicative_bookmaker_quotes": [],
+      "fair_odds_modelled": null,
+      "tipsaudit_source_url": null,
+      "tipsaudit_id": null,
+      "source_confirmed": "NEXUS or ESPN",
+      "coverage": "no_bookmaker_price"
     }
   ],
   "top_missing": [
     {
-      "home": "Brighton & Hove Albion",
-      "away": "Manchester United",
+      "home": "AFC Bournemouth",
+      "away": "Aston Villa",
       "league": "eng.1",
       "league_code": "eng.1",
-      "kickoff_unix": 1798893000.0,
+      "kickoff_unix": 1798911000.0,
       "phase": "scheduled",
       "data_sources": [
         "ESPN"
@@ -772,11 +937,32 @@
       "coverage": "no_bookmaker_price"
     },
     {
-      "home": "AFC Bournemouth",
-      "away": "Aston Villa",
+      "home": "Chelsea",
+      "away": "Newcastle United",
       "league": "eng.1",
       "league_code": "eng.1",
-      "kickoff_unix": 1798911000.0,
+      "kickoff_unix": 1798984800.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "ESPN"
+      ],
+      "verified_quotes": 0,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
+      "indicative_bookmaker_quotes": [],
+      "tipsaudit_source_url": null,
+      "tipsaudit_id": null,
+      "source_confirmed": "NEXUS or ESPN",
+      "coverage": "no_bookmaker_price"
+    },
+    {
+      "home": "Manchester City",
+      "away": "Tottenham Hotspur",
+      "league": "eng.1",
+      "league_code": "eng.1",
+      "kickoff_unix": 1798993800.0,
       "phase": "scheduled",
       "data_sources": [
         "ESPN"
@@ -835,6 +1021,48 @@
       "coverage": "no_bookmaker_price"
     },
     {
+      "home": "Villarreal",
+      "away": "Sevilla",
+      "league": "esp.1",
+      "league_code": "esp.1",
+      "kickoff_unix": 1798981200.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "ESPN"
+      ],
+      "verified_quotes": 0,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
+      "indicative_bookmaker_quotes": [],
+      "tipsaudit_source_url": "https://tipsaudit.com/match/27656/villarreal-vs-sevilla-2027-01-03",
+      "tipsaudit_id": "27656",
+      "source_confirmed": "NEXUS or ESPN",
+      "coverage": "no_bookmaker_price"
+    },
+    {
+      "home": "Real Madrid",
+      "away": "Getafe",
+      "league": "esp.1",
+      "league_code": "esp.1",
+      "kickoff_unix": 1798989300.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "ESPN"
+      ],
+      "verified_quotes": 0,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
+      "indicative_bookmaker_quotes": [],
+      "tipsaudit_source_url": "https://tipsaudit.com/match/27661/real-madrid-vs-getafe-2027-01-03",
+      "tipsaudit_id": "27661",
+      "source_confirmed": "NEXUS or ESPN",
+      "coverage": "no_bookmaker_price"
+    },
+    {
       "home": "AS Roma",
       "away": "Frosinone",
       "league": "ita.1",
@@ -861,6 +1089,69 @@
       "league": "ita.1",
       "league_code": "ita.1",
       "kickoff_unix": 1798919100.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "ESPN"
+      ],
+      "verified_quotes": 0,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
+      "indicative_bookmaker_quotes": [],
+      "tipsaudit_source_url": null,
+      "tipsaudit_id": null,
+      "source_confirmed": "NEXUS or ESPN",
+      "coverage": "no_bookmaker_price"
+    },
+    {
+      "home": "Internazionale",
+      "away": "Sassuolo",
+      "league": "ita.1",
+      "league_code": "ita.1",
+      "kickoff_unix": 1798975800.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "ESPN"
+      ],
+      "verified_quotes": 0,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
+      "indicative_bookmaker_quotes": [],
+      "tipsaudit_source_url": null,
+      "tipsaudit_id": null,
+      "source_confirmed": "NEXUS or ESPN",
+      "coverage": "no_bookmaker_price"
+    },
+    {
+      "home": "Como",
+      "away": "Lecce",
+      "league": "ita.1",
+      "league_code": "ita.1",
+      "kickoff_unix": 1798984800.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "ESPN"
+      ],
+      "verified_quotes": 0,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
+      "indicative_bookmaker_quotes": [],
+      "tipsaudit_source_url": null,
+      "tipsaudit_id": null,
+      "source_confirmed": "NEXUS or ESPN",
+      "coverage": "no_bookmaker_price"
+    },
+    {
+      "home": "Udinese",
+      "away": "Atalanta",
+      "league": "ita.1",
+      "league_code": "ita.1",
+      "kickoff_unix": 1798984800.0,
       "phase": "scheduled",
       "data_sources": [
         "ESPN"
@@ -1050,11 +1341,95 @@
       "coverage": "no_bookmaker_price"
     },
     {
+      "home": "Le Mans",
+      "away": "Lyon",
+      "league": "fra.1",
+      "league_code": "fra.1",
+      "kickoff_unix": 1798984800.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "ESPN"
+      ],
+      "verified_quotes": 0,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
+      "indicative_bookmaker_quotes": [],
+      "tipsaudit_source_url": "https://tipsaudit.com/match/27659/le-mans-vs-lyon-2027-01-03",
+      "tipsaudit_id": "27659",
+      "source_confirmed": "NEXUS or ESPN",
+      "coverage": "no_bookmaker_price"
+    },
+    {
+      "home": "Lille",
+      "away": "Strasbourg",
+      "league": "fra.1",
+      "league_code": "fra.1",
+      "kickoff_unix": 1798992900.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "ESPN"
+      ],
+      "verified_quotes": 0,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
+      "indicative_bookmaker_quotes": [],
+      "tipsaudit_source_url": "https://tipsaudit.com/match/27674/lille-vs-strasbourg-2027-01-03",
+      "tipsaudit_id": "27674",
+      "source_confirmed": "NEXUS or ESPN",
+      "coverage": "no_bookmaker_price"
+    },
+    {
+      "home": "Paris FC",
+      "away": "Le Havre AC",
+      "league": "fra.1",
+      "league_code": "fra.1",
+      "kickoff_unix": 1798992900.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "ESPN"
+      ],
+      "verified_quotes": 0,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
+      "indicative_bookmaker_quotes": [],
+      "tipsaudit_source_url": "https://tipsaudit.com/match/27675/paris-fc-vs-le-havre-2027-01-03",
+      "tipsaudit_id": "27675",
+      "source_confirmed": "NEXUS or ESPN",
+      "coverage": "no_bookmaker_price"
+    },
+    {
       "home": "Sporting CP",
       "away": "Santa Clara",
       "league": "por.1",
       "league_code": "por.1",
       "kickoff_unix": 1798921800.0,
+      "phase": "scheduled",
+      "data_sources": [
+        "ESPN"
+      ],
+      "verified_quotes": 0,
+      "observed_corner_counts": false,
+      "observed_card_counts": false,
+      "observed_shots_on_counts": false,
+      "boxscore_stats_source": "",
+      "indicative_bookmaker_quotes": [],
+      "tipsaudit_source_url": null,
+      "tipsaudit_id": null,
+      "source_confirmed": "NEXUS or ESPN",
+      "coverage": "no_bookmaker_price"
+    },
+    {
+      "home": "Moreirense",
+      "away": "Académico de Viseu",
+      "league": "por.1",
+      "league_code": "por.1",
+      "kickoff_unix": 1798990200.0,
       "phase": "scheduled",
       "data_sources": [
         "ESPN"

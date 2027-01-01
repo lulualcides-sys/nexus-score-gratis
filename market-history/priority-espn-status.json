@@ -1,33 +1,15 @@
 {
   "schema": 1,
-  "checked_at": "2027-01-01T08:52:15.836128+00:00",
+  "checked_at": "2027-01-01T16:58:22.726260+00:00",
   "boards_requested": 10,
   "boards_ok": 10,
-  "priority_fixtures_seen": 18,
+  "priority_fixtures_seen": 23,
   "created_games": 0,
-  "new_quotes": 0,
-  "summary_checks": 0,
-  "summary_with_prices": 0,
+  "new_quotes": 3,
+  "summary_checks": 1,
+  "summary_with_prices": 1,
   "errors": [],
   "missing_quote_fixtures": [
-    {
-      "fixture": "Cagliari x Genoa",
-      "league": "ita.1",
-      "kickoff": 1798889400,
-      "reason": "no_verified_public_1x2"
-    },
-    {
-      "fixture": "Fiorentina x Lazio",
-      "league": "ita.1",
-      "kickoff": 1798898400,
-      "reason": "no_verified_public_1x2"
-    },
-    {
-      "fixture": "Torino x Venezia",
-      "league": "ita.1",
-      "kickoff": 1798898400,
-      "reason": "no_verified_public_1x2"
-    },
     {
       "fixture": "AS Roma x Frosinone",
       "league": "ita.1",
@@ -41,45 +23,21 @@
       "reason": "no_verified_public_1x2"
     },
     {
-      "fixture": "Brighton & Hove Albion x Manchester United",
-      "league": "eng.1",
-      "kickoff": 1798893000,
-      "reason": "no_verified_public_1x2"
-    },
-    {
-      "fixture": "Arsenal x Ipswich Town",
-      "league": "eng.1",
-      "kickoff": 1798902000,
-      "reason": "no_verified_public_1x2"
-    },
-    {
-      "fixture": "Brentford x Crystal Palace",
-      "league": "eng.1",
-      "kickoff": 1798902000,
-      "reason": "no_verified_public_1x2"
-    },
-    {
-      "fixture": "Liverpool x Coventry City",
-      "league": "eng.1",
-      "kickoff": 1798902000,
-      "reason": "no_verified_public_1x2"
-    },
-    {
-      "fixture": "Nottingham Forest x Fulham",
-      "league": "eng.1",
-      "kickoff": 1798902000,
-      "reason": "no_verified_public_1x2"
-    },
-    {
-      "fixture": "Sunderland x Hull City",
-      "league": "eng.1",
-      "kickoff": 1798902000,
-      "reason": "no_verified_public_1x2"
-    },
-    {
       "fixture": "AFC Bournemouth x Aston Villa",
       "league": "eng.1",
       "kickoff": 1798911000,
+      "reason": "no_verified_public_1x2"
+    },
+    {
+      "fixture": "Real Sociedad x Osasuna",
+      "league": "esp.1",
+      "kickoff": 1798911000,
+      "reason": "no_verified_public_1x2"
+    },
+    {
+      "fixture": "Espanyol x Barcelona",
+      "league": "esp.1",
+      "kickoff": 1798920000,
       "reason": "no_verified_public_1x2"
     },
     {
@@ -110,6 +68,12 @@
       "fixture": "Troyes x Stade Rennais",
       "league": "fra.1",
       "kickoff": 1798920000,
+      "reason": "no_verified_public_1x2"
+    },
+    {
+      "fixture": "Sporting CP x Santa Clara",
+      "league": "por.1",
+      "kickoff": 1798921800,
       "reason": "no_verified_public_1x2"
     }
   ],
