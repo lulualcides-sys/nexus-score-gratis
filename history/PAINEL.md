@@ -2,7 +2,7 @@
 
 **CONFIDENCIAL:** este painel inclui dados financeiros. Mantenha o repositório GitHub privado.
 
-Atualizado pelo GitHub Actions. Último status da coleta: **2027-01-01T22:43:56.978069+00:00**.
+Atualizado pelo GitHub Actions. Último status da coleta: **2027-01-02T03:27:44.043479+00:00**.
 
 Fontes da última execução: **ESPN**. Jogos ao vivo encontrados: **0**.
 
@@ -10,6 +10,13 @@ Fontes da última execução: **ESPN**. Jogos ao vivo encontrados: **0**.
 
 | Dia | Partida | Placar | Pressão (minutos) | Scouts/mercados observáveis |
 |---|---|---|---:|---|
+| 2027-01-04 | Real Betis × Alavés | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2027-01-04 | Eldense × Ceuta | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2027-01-04 | Leganés × RC Celta Fortuna | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2027-01-04 | Stade de Reims × Stade Laval | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2027-01-04 | Metz × AS Nancy Lorraine | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2027-01-04 | Annecy × Saint-Étienne | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2027-01-04 | Estoril × Maritimo | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2027-01-03 | Manchester City × Tottenham Hotspur | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2027-01-03 | Chelsea × Newcastle United | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2027-01-03 | Villarreal × Sevilla | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
@@ -94,8 +101,8 @@ Fontes da última execução: **ESPN**. Jogos ao vivo encontrados: **0**.
 | 2027-01-01 | West Bromwich Albion × Stoke City | 1-0 | 0 | Chutes no alvo: 4.0×4.0; Match Odds 1X2: Casa 2,25, Empate 3,40, Fora 3,20 |
 | 2027-01-01 | Wrexham × Bolton Wanderers | 1-2 | 0 | Chutes no alvo: 6.0×5.0; Match Odds 1X2: Casa 1,95, Empate 3,55, Fora 3,90 |
 | 2027-01-01 | Wycombe Wanderers × Leicester City | 0-2 | 0 | Chutes no alvo: 1.0×9.0; Match Odds 1X2: Casa 2,95, Empate 3,65, Fora 2,25 |
-| 2027-01-01 | Wigan Athletic × Bradford City | 1-1 | 0 | Chutes no alvo: 4.0×5.0; Match Odds 1X2: Casa 3,25, Empate 3,25, Fora 2,30 |
-| 2027-01-01 | Sheffield Wednesday × Huddersfield Town | 1-1 | 0 | Chutes no alvo: 1.0×2.0; Match Odds 1X2: Casa 3,15, Empate 3,60, Fora 2,15 |
+| 2027-01-01 | Wigan Athletic × Bradford City | 1-1 | 0 | Chutes no alvo: 5.0×9.0; Match Odds 1X2: Casa 3,25, Empate 3,25, Fora 2,30 |
+| 2027-01-01 | Sheffield Wednesday × Huddersfield Town | 1-1 | 0 | Chutes no alvo: 2.0×2.0; Match Odds 1X2: Casa 3,15, Empate 3,60, Fora 2,15 |
 | 2027-01-01 | Reading × Milton Keynes Dons | 0-1 | 0 | Chutes no alvo: 5.0×3.0; Match Odds 1X2: Casa 1,83, Empate 3,80, Fora 3,90 |
 | 2027-01-01 | Leyton Orient × Oxford United | 1-0 | 0 | Chutes no alvo: 5.0×2.0; Match Odds 1X2: Casa 2,95, Empate 3,50, Fora 2,30 |
 | 2027-01-01 | Bromley × Stevenage | 1-2 | 0 | Chutes no alvo: 5.0×3.0; Match Odds 1X2: Casa 3,05, Empate 3,40, Fora 2,30 |
@@ -115,9 +122,6 @@ Fontes da última execução: **ESPN**. Jogos ao vivo encontrados: **0**.
 | 2027-01-01 | Neom SC × Al Ahli | 2-2 | 0 | Match Odds 1X2: Casa 3,15, Empate 3,80, Fora 2,05 |
 | 2027-01-01 | Al Nassr × Al Hilal | 0-1 | 0 | Chutes no alvo: 2.0×4.0; Match Odds 1X2: Casa 3,55, Empate 3,80, Fora 1,91 |
 | 2027-01-01 | Abha × Al Fateh | 2-0 | 0 | Match Odds 1X2: Casa 2,40, Empate 3,40, Fora 2,70 |
-| 2026-12-31 | Al Kholood × Al Hazem | 1-3 | 0 | Chutes no alvo: 6.0×7.0; Match Odds 1X2: Casa 2,05, Empate 3,70, Fora 3,20 |
-| 2026-12-31 | Al Ittihad × Al Taawoun | 2-2 | 0 | Chutes no alvo: 4.0×4.0; Match Odds 1X2: Casa 1,51, Empate 4,40, Fora 5,25 |
-| 2026-12-31 | Al Ettifaq × Al Fayha | 2-1 | 0 | Chutes no alvo: 8.0×4.0; Match Odds 1X2: Casa 1,91, Empate 3,85, Fora 3,65 |
 
 ## P/L real por mercado — Bolsa de Aposta
 
@@ -240,7 +244,7 @@ Taxa descritiva de observações; sinais dentro da mesma partida podem ser corre
 
 ## Alertas automáticos do NEXUS Original 5.29 — execução na nuvem
 
-**Registros:** 12109 | **Jogos monitorados:** 93 | **Ao vivo:** 0 | **Termômetros recentes:** 0.
+**Registros:** 12109 | **Jogos monitorados:** 97 | **Ao vivo:** 0 | **Termômetros recentes:** 0.
 
 Regra proveniente do motor 5.29; scouts acumulados são fotografias, não o minuto real de um lance. Nenhuma odd ao vivo ou EV+ é deduzida de pressão. Registro com PC desligado: GitHub Actions.
 
@@ -349,7 +353,7 @@ Regra proveniente do motor 5.29; scouts acumulados são fotografias, não o minu
 
 ## Odds verificadas e EV+ experimental
 
-Jogos com odds registradas nos ultimos dias: **82**.
+Jogos com odds registradas nos ultimos dias: **79**.
 Novas cotacoes capturadas na ultima execucao: **0**.
 Sinais pendentes: **0**. Sinais liquidados: **0**. Acertos entre liquidados: **0**.
 Um EV+ estimado nao garante lucro; sem odds e probabilidade validas nenhum sinal e fabricado.
