@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "checked_at": "2027-01-02T02:58:04.400325+00:00",
+  "checked_at": "2027-01-02T10:16:29.467919+00:00",
   "horizon_hours": 48,
   "important_games": 45,
-  "verified_bookmaker_games": 27,
+  "verified_bookmaker_games": 33,
   "indicative_only_games": 0,
-  "missing_bookmaker_price_games": 18,
+  "missing_bookmaker_price_games": 12,
   "games_with_corners_stats": 0,
   "games_with_yellow_cards_stats": 0,
   "games_with_shots_on_target_stats": 0,
@@ -17,18 +17,18 @@
   },
   "pinnacle_guest": {
     "status": "checked",
-    "matched": 5,
-    "new_verified_game": 5,
-    "offers": 598,
+    "matched": 9,
+    "new_verified_game": 3,
+    "offers": 1063,
     "market_families": {
-      "match_odds": 21,
-      "team_goals": 70,
-      "asian_handicap": 152,
-      "total_goals": 160,
-      "half_time": 15,
-      "first_half_team_goals": 20,
-      "first_half_handicap": 80,
-      "first_half_goals": 80
+      "match_odds": 36,
+      "team_goals": 124,
+      "asian_handicap": 270,
+      "total_goals": 282,
+      "half_time": 27,
+      "first_half_team_goals": 36,
+      "first_half_handicap": 144,
+      "first_half_goals": 144
     }
   },
   "official_corners_cards": {
@@ -41,106 +41,75 @@
   },
   "book_quality": {
     "status": "fresh",
-    "bookmaker_snapshot_at": "2027-01-01T23:48:50.539321+00:00",
-    "complete_market_lines": 259,
+    "bookmaker_snapshot_at": "2027-01-02T06:39:22.409484+00:00",
+    "complete_market_lines": 519,
     "incomplete_market_lines": 0,
-    "odds_eligible_for_quality": 528,
+    "odds_eligible_for_quality": 1058,
     "invalid_quote_records": 0,
     "families": {
       "asian_handicap": {
-        "games": 5,
-        "odds": 114,
-        "complete_lines": 57,
+        "games": 10,
+        "odds": 234,
+        "complete_lines": 117,
         "incomplete_lines": 0,
-        "median_overround_pct": 3.58
+        "median_overround_pct": 3.64
       },
       "first_half_goals": {
-        "games": 5,
-        "odds": 80,
-        "complete_lines": 40,
+        "games": 10,
+        "odds": 160,
+        "complete_lines": 80,
         "incomplete_lines": 0,
-        "median_overround_pct": 5.11
+        "median_overround_pct": 5.41
       },
       "first_half_handicap": {
-        "games": 5,
-        "odds": 64,
-        "complete_lines": 32,
+        "games": 10,
+        "odds": 128,
+        "complete_lines": 64,
         "incomplete_lines": 0,
-        "median_overround_pct": 4.03
+        "median_overround_pct": 4.09
       },
       "first_half_team_goals": {
-        "games": 5,
-        "odds": 20,
-        "complete_lines": 10,
+        "games": 10,
+        "odds": 40,
+        "complete_lines": 20,
         "incomplete_lines": 0,
-        "median_overround_pct": 5.31
+        "median_overround_pct": 5.3
       },
       "half_time": {
-        "games": 5,
-        "odds": 15,
-        "complete_lines": 5,
+        "games": 10,
+        "odds": 30,
+        "complete_lines": 10,
         "incomplete_lines": 0,
         "median_overround_pct": 3.98
       },
       "match_odds": {
-        "games": 5,
-        "odds": 15,
-        "complete_lines": 5,
+        "games": 10,
+        "odds": 30,
+        "complete_lines": 10,
         "incomplete_lines": 0,
-        "median_overround_pct": 3.25
+        "median_overround_pct": 3.37
       },
       "team_goals": {
-        "games": 5,
-        "odds": 66,
-        "complete_lines": 33,
+        "games": 10,
+        "odds": 132,
+        "complete_lines": 66,
         "incomplete_lines": 0,
         "median_overround_pct": 5.22
       },
       "total_goals": {
-        "games": 5,
-        "odds": 154,
-        "complete_lines": 77,
+        "games": 10,
+        "odds": 304,
+        "complete_lines": 152,
         "incomplete_lines": 0,
-        "median_overround_pct": 4.38
+        "median_overround_pct": 4.69
       }
     }
   },
   "price_movements": {
     "status": "fresh",
-    "selections_with_changes": 873,
-    "historical_snapshots": 33,
-    "top_changes": [
-      {
-        "home": "Lorient",
-        "away": "Auxerre",
-        "market_family": "asian_handicap",
-        "raw_market_key": "s;0;s;0.0",
-        "selection": "away",
-        "first_odds": 4.45,
-        "last_odds": 1.3125,
-        "implied_probability_change_pp": 53.719
-      },
-      {
-        "home": "Lorient",
-        "away": "Auxerre",
-        "market_family": "asian_handicap",
-        "raw_market_key": "s;0;s;0.0",
-        "selection": "home",
-        "first_odds": 1.2342,
-        "last_odds": 3.12,
-        "implied_probability_change_pp": -48.973
-      },
-      {
-        "home": "Rayo Vallecano",
-        "away": "Atletico Madrid",
-        "market_family": "total_goals",
-        "raw_market_key": "s;0;ou;3.5",
-        "selection": "over",
-        "first_odds": 2.88,
-        "last_odds": 1.3817,
-        "implied_probability_change_pp": 37.652
-      }
-    ]
+    "selections_with_changes": 0,
+    "historical_snapshots": 10,
+    "top_changes": []
   },
   "priority_fixtures": [
     {
@@ -153,7 +122,7 @@
       "data_sources": [
         "ESPN"
       ],
-      "verified_quotes": 12,
+      "verified_quotes": 52,
       "observed_corner_counts": false,
       "observed_card_counts": false,
       "observed_shots_on_counts": false,
@@ -175,7 +144,7 @@
       "data_sources": [
         "ESPN"
       ],
-      "verified_quotes": 12,
+      "verified_quotes": 22,
       "observed_corner_counts": false,
       "observed_card_counts": false,
       "observed_shots_on_counts": false,
@@ -197,7 +166,7 @@
       "data_sources": [
         "ESPN"
       ],
-      "verified_quotes": 12,
+      "verified_quotes": 22,
       "observed_corner_counts": false,
       "observed_card_counts": false,
       "observed_shots_on_counts": false,
@@ -219,7 +188,7 @@
       "data_sources": [
         "ESPN"
       ],
-      "verified_quotes": 12,
+      "verified_quotes": 22,
       "observed_corner_counts": false,
       "observed_card_counts": false,
       "observed_shots_on_counts": false,
@@ -241,7 +210,7 @@
       "data_sources": [
         "ESPN"
       ],
-      "verified_quotes": 12,
+      "verified_quotes": 22,
       "observed_corner_counts": false,
       "observed_card_counts": false,
       "observed_shots_on_counts": false,
@@ -263,7 +232,7 @@
       "data_sources": [
         "ESPN"
       ],
-      "verified_quotes": 9,
+      "verified_quotes": 18,
       "observed_corner_counts": false,
       "observed_card_counts": false,
       "observed_shots_on_counts": false,
@@ -285,7 +254,7 @@
       "data_sources": [
         "ESPN"
       ],
-      "verified_quotes": 6,
+      "verified_quotes": 12,
       "observed_corner_counts": false,
       "observed_card_counts": false,
       "observed_shots_on_counts": false,
@@ -305,9 +274,10 @@
       "kickoff_unix": 1798984800.0,
       "phase": "scheduled",
       "data_sources": [
-        "ESPN"
+        "ESPN",
+        "Pinnacle guest"
       ],
-      "verified_quotes": 0,
+      "verified_quotes": 137,
       "observed_corner_counts": false,
       "observed_card_counts": false,
       "observed_shots_on_counts": false,
@@ -317,7 +287,8 @@
       "tipsaudit_source_url": null,
       "tipsaudit_id": null,
       "source_confirmed": "NEXUS or ESPN",
-      "coverage": "no_bookmaker_price"
+      "pinnacle_guest_quotes": 133,
+      "coverage": "verified_price"
     },
     {
       "home": "Manchester City",
@@ -351,16 +322,16 @@
       "data_sources": [
         "ESPN"
       ],
-      "verified_quotes": 12,
+      "verified_quotes": 22,
       "observed_corner_counts": false,
       "observed_card_counts": false,
       "observed_shots_on_counts": false,
       "boxscore_stats_source": "",
       "indicative_bookmaker_quotes": [],
       "fair_odds_modelled": {
-        "home": 5.34,
-        "draw": 4.32,
-        "away": 1.72
+        "home": 5.44,
+        "draw": 4.34,
+        "away": 1.71
       },
       "tipsaudit_source_url": "https://tipsaudit.com/match/27481/rayo-vallecano-vs-atletico-madrid-2027-01-02",
       "tipsaudit_id": "27481",
@@ -377,16 +348,16 @@
       "data_sources": [
         "ESPN"
       ],
-      "verified_quotes": 9,
+      "verified_quotes": 18,
       "observed_corner_counts": false,
       "observed_card_counts": false,
       "observed_shots_on_counts": false,
       "boxscore_stats_source": "",
       "indicative_bookmaker_quotes": [],
       "fair_odds_modelled": {
-        "home": 2.75,
-        "draw": 3.38,
-        "away": 2.94
+        "home": 2.93,
+        "draw": 3.33,
+        "away": 2.79
       },
       "tipsaudit_source_url": "https://tipsaudit.com/match/27487/levante-vs-valencia-2027-01-02",
       "tipsaudit_id": "27487",
@@ -403,15 +374,15 @@
       "data_sources": [
         "ESPN"
       ],
-      "verified_quotes": 8,
+      "verified_quotes": 15,
       "observed_corner_counts": false,
       "observed_card_counts": false,
       "observed_shots_on_counts": false,
       "boxscore_stats_source": "",
       "indicative_bookmaker_quotes": [],
       "fair_odds_modelled": {
-        "home": 1.68,
-        "draw": 4.6,
+        "home": 1.7,
+        "draw": 4.46,
         "away": 5.35
       },
       "tipsaudit_source_url": "https://tipsaudit.com/match/27490/real-sociedad-vs-osasuna-2027-01-02",
@@ -427,22 +398,24 @@
       "kickoff_unix": 1798920000.0,
       "phase": "scheduled",
       "data_sources": [
-        "ESPN"
+        "ESPN",
+        "Pinnacle guest"
       ],
-      "verified_quotes": 8,
+      "verified_quotes": 148,
       "observed_corner_counts": false,
       "observed_card_counts": false,
       "observed_shots_on_counts": false,
       "boxscore_stats_source": "",
       "indicative_bookmaker_quotes": [],
       "fair_odds_modelled": {
-        "home": 18.9,
-        "draw": 9.77,
-        "away": 1.18
+        "home": 15.81,
+        "draw": 9.45,
+        "away": 1.2
       },
       "tipsaudit_source_url": "https://tipsaudit.com/match/27503/espanyol-vs-barcelona-2027-01-02",
       "tipsaudit_id": "27503",
       "source_confirmed": "NEXUS or ESPN",
+      "pinnacle_guest_quotes": 133,
       "coverage": "verified_price"
     },
     {
@@ -456,16 +429,16 @@
         "ESPN",
         "Pinnacle guest"
       ],
-      "verified_quotes": 110,
+      "verified_quotes": 114,
       "observed_corner_counts": false,
       "observed_card_counts": false,
       "observed_shots_on_counts": false,
       "boxscore_stats_source": "",
       "indicative_bookmaker_quotes": [],
       "fair_odds_modelled": {
-        "home": 1.94,
-        "draw": 4.19,
-        "away": 4.06
+        "home": 1.95,
+        "draw": 4.21,
+        "away": 4.01
       },
       "tipsaudit_source_url": "https://tipsaudit.com/match/27656/villarreal-vs-sevilla-2027-01-03",
       "tipsaudit_id": "27656",
@@ -483,7 +456,7 @@
       "data_sources": [
         "ESPN"
       ],
-      "verified_quotes": 0,
+      "verified_quotes": 4,
       "observed_corner_counts": false,
       "observed_card_counts": false,
       "observed_shots_on_counts": false,
@@ -491,13 +464,13 @@
       "indicative_bookmaker_quotes": [],
       "fair_odds_modelled": {
         "home": 1.09,
-        "draw": 18.07,
-        "away": 38.13
+        "draw": 18.08,
+        "away": 38.11
       },
       "tipsaudit_source_url": "https://tipsaudit.com/match/27661/real-madrid-vs-getafe-2027-01-03",
       "tipsaudit_id": "27661",
       "source_confirmed": "NEXUS or ESPN",
-      "coverage": "no_bookmaker_price"
+      "coverage": "verified_price"
     },
     {
       "home": "Málaga",
@@ -516,9 +489,9 @@
       "boxscore_stats_source": "",
       "indicative_bookmaker_quotes": [],
       "fair_odds_modelled": {
-        "home": 2.6,
-        "draw": 3.73,
-        "away": 2.88
+        "home": 2.59,
+        "draw": 3.79,
+        "away": 2.86
       },
       "tipsaudit_source_url": "https://tipsaudit.com/match/27677/malaga-vs-elche-2027-01-03",
       "tipsaudit_id": "27677",
@@ -583,9 +556,9 @@
       "verified_quotes": 0,
       "indicative_bookmaker_quotes": [],
       "fair_odds_modelled": {
-        "home": 1.99,
-        "draw": 3.73,
-        "away": 4.34
+        "home": 1.96,
+        "draw": 3.76,
+        "away": 4.47
       },
       "tipsaudit_source_url": "https://tipsaudit.com/match/27681/celta-vigo-vs-deportivo-la-coruna-2027-01-03",
       "tipsaudit_id": "27681",
@@ -605,7 +578,7 @@
       "data_sources": [
         "ESPN"
       ],
-      "verified_quotes": 9,
+      "verified_quotes": 21,
       "observed_corner_counts": false,
       "observed_card_counts": false,
       "observed_shots_on_counts": false,
@@ -627,7 +600,7 @@
       "data_sources": [
         "ESPN"
       ],
-      "verified_quotes": 10,
+      "verified_quotes": 23,
       "observed_corner_counts": false,
       "observed_card_counts": false,
       "observed_shots_on_counts": false,
@@ -649,7 +622,7 @@
       "data_sources": [
         "ESPN"
       ],
-      "verified_quotes": 9,
+      "verified_quotes": 21,
       "observed_corner_counts": false,
       "observed_card_counts": false,
       "observed_shots_on_counts": false,
@@ -671,7 +644,7 @@
       "data_sources": [
         "ESPN"
       ],
-      "verified_quotes": 8,
+      "verified_quotes": 15,
       "observed_corner_counts": false,
       "observed_card_counts": false,
       "observed_shots_on_counts": false,
@@ -693,7 +666,7 @@
       "data_sources": [
         "ESPN"
       ],
-      "verified_quotes": 6,
+      "verified_quotes": 13,
       "observed_corner_counts": false,
       "observed_card_counts": false,
       "observed_shots_on_counts": false,
@@ -716,7 +689,7 @@
         "ESPN",
         "Pinnacle guest"
       ],
-      "verified_quotes": 112,
+      "verified_quotes": 116,
       "observed_corner_counts": false,
       "observed_card_counts": false,
       "observed_shots_on_counts": false,
@@ -737,9 +710,10 @@
       "kickoff_unix": 1798984800.0,
       "phase": "scheduled",
       "data_sources": [
-        "ESPN"
+        "ESPN",
+        "Pinnacle guest"
       ],
-      "verified_quotes": 0,
+      "verified_quotes": 114,
       "observed_corner_counts": false,
       "observed_card_counts": false,
       "observed_shots_on_counts": false,
@@ -749,7 +723,8 @@
       "tipsaudit_source_url": null,
       "tipsaudit_id": null,
       "source_confirmed": "NEXUS or ESPN",
-      "coverage": "no_bookmaker_price"
+      "pinnacle_guest_quotes": 110,
+      "coverage": "verified_price"
     },
     {
       "home": "Udinese",
@@ -759,9 +734,10 @@
       "kickoff_unix": 1798984800.0,
       "phase": "scheduled",
       "data_sources": [
-        "ESPN"
+        "ESPN",
+        "Pinnacle guest"
       ],
-      "verified_quotes": 0,
+      "verified_quotes": 113,
       "observed_corner_counts": false,
       "observed_card_counts": false,
       "observed_shots_on_counts": false,
@@ -771,7 +747,8 @@
       "tipsaudit_source_url": null,
       "tipsaudit_id": null,
       "source_confirmed": "NEXUS or ESPN",
-      "coverage": "no_bookmaker_price"
+      "pinnacle_guest_quotes": 110,
+      "coverage": "verified_price"
     },
     {
       "home": "Parma",
@@ -827,7 +804,7 @@
       "data_sources": [
         "ESPN"
       ],
-      "verified_quotes": 6,
+      "verified_quotes": 12,
       "observed_corner_counts": false,
       "observed_card_counts": false,
       "observed_shots_on_counts": false,
@@ -849,9 +826,9 @@
       "verified_quotes": 0,
       "indicative_bookmaker_quotes": [],
       "fair_odds_modelled": {
-        "home": 2.84,
-        "draw": 3.82,
-        "away": 2.59
+        "home": 2.98,
+        "draw": 3.78,
+        "away": 2.5
       },
       "tipsaudit_source_url": "https://tipsaudit.com/match/27488/stade-brestois-29-vs-marseille-2027-01-02",
       "tipsaudit_id": "27488",
@@ -871,7 +848,7 @@
       "data_sources": [
         "ESPN"
       ],
-      "verified_quotes": 8,
+      "verified_quotes": 14,
       "observed_corner_counts": false,
       "observed_card_counts": false,
       "observed_shots_on_counts": false,
@@ -893,9 +870,9 @@
       "verified_quotes": 0,
       "indicative_bookmaker_quotes": [],
       "fair_odds_modelled": {
-        "home": 3.74,
-        "draw": 4.12,
-        "away": 2.04
+        "home": 3.81,
+        "draw": 4.19,
+        "away": 2.01
       },
       "tipsaudit_source_url": "https://tipsaudit.com/match/27502/estac-troyes-vs-rennes-2027-01-02",
       "tipsaudit_id": "27502",
@@ -915,7 +892,7 @@
       "data_sources": [
         "ESPN"
       ],
-      "verified_quotes": 7,
+      "verified_quotes": 14,
       "observed_corner_counts": false,
       "observed_card_counts": false,
       "observed_shots_on_counts": false,
@@ -934,22 +911,20 @@
       "league": "Ligue 1",
       "league_code": "fra.1",
       "phase": "unknown",
-      "verified_quotes": 131,
+      "verified_quotes": 0,
       "indicative_bookmaker_quotes": [],
       "fair_odds_modelled": {
-        "home": 1.63,
-        "draw": 4.31,
-        "away": 6.49
+        "home": 1.69,
+        "draw": 4.07,
+        "away": 6.18
       },
       "tipsaudit_source_url": "https://tipsaudit.com/match/27499/lorient-vs-auxerre-2027-01-02",
       "tipsaudit_id": "27499",
       "source_confirmed": "TipsAudit schedule only",
       "data_sources": [
-        "TipsAudit",
-        "Pinnacle guest"
+        "TipsAudit"
       ],
-      "pinnacle_guest_quotes": 131,
-      "coverage": "verified_price"
+      "coverage": "no_bookmaker_price"
     },
     {
       "home": "Monaco",
@@ -961,9 +936,9 @@
       "verified_quotes": 133,
       "indicative_bookmaker_quotes": [],
       "fair_odds_modelled": {
-        "home": 1.97,
-        "draw": 4.01,
-        "away": 4.12
+        "home": 2.1,
+        "draw": 3.79,
+        "away": 3.85
       },
       "tipsaudit_source_url": "https://tipsaudit.com/match/27500/monaco-vs-nice-2027-01-02",
       "tipsaudit_id": "27500",
@@ -985,7 +960,7 @@
       "data_sources": [
         "ESPN"
       ],
-      "verified_quotes": 6,
+      "verified_quotes": 12,
       "observed_corner_counts": false,
       "observed_card_counts": false,
       "observed_shots_on_counts": false,
@@ -993,8 +968,8 @@
       "indicative_bookmaker_quotes": [],
       "fair_odds_modelled": {
         "home": 1.53,
-        "draw": 4.93,
-        "away": 6.9
+        "draw": 4.95,
+        "away": 6.89
       },
       "tipsaudit_source_url": "https://tipsaudit.com/match/27501/toulouse-vs-angers-2027-01-02",
       "tipsaudit_id": "27501",
@@ -1011,7 +986,7 @@
       "data_sources": [
         "ESPN"
       ],
-      "verified_quotes": 7,
+      "verified_quotes": 14,
       "observed_corner_counts": false,
       "observed_card_counts": false,
       "observed_shots_on_counts": false,
@@ -1031,24 +1006,22 @@
       "kickoff_unix": 1798984800.0,
       "phase": "scheduled",
       "data_sources": [
-        "ESPN",
-        "Pinnacle guest"
+        "ESPN"
       ],
-      "verified_quotes": 112,
+      "verified_quotes": 3,
       "observed_corner_counts": false,
       "observed_card_counts": false,
       "observed_shots_on_counts": false,
       "boxscore_stats_source": "",
       "indicative_bookmaker_quotes": [],
       "fair_odds_modelled": {
-        "home": 3.98,
+        "home": 4.02,
         "draw": 3.79,
-        "away": 2.06
+        "away": 2.05
       },
       "tipsaudit_source_url": "https://tipsaudit.com/match/27659/le-mans-vs-lyon-2027-01-03",
       "tipsaudit_id": "27659",
       "source_confirmed": "NEXUS or ESPN",
-      "pinnacle_guest_quotes": 112,
       "coverage": "verified_price"
     },
     {
@@ -1059,9 +1032,10 @@
       "kickoff_unix": 1798992900.0,
       "phase": "scheduled",
       "data_sources": [
-        "ESPN"
+        "ESPN",
+        "Pinnacle guest"
       ],
-      "verified_quotes": 0,
+      "verified_quotes": 110,
       "observed_corner_counts": false,
       "observed_card_counts": false,
       "observed_shots_on_counts": false,
@@ -1075,7 +1049,8 @@
       "tipsaudit_source_url": "https://tipsaudit.com/match/27674/lille-vs-strasbourg-2027-01-03",
       "tipsaudit_id": "27674",
       "source_confirmed": "NEXUS or ESPN",
-      "coverage": "no_bookmaker_price"
+      "pinnacle_guest_quotes": 110,
+      "coverage": "verified_price"
     },
     {
       "home": "Paris FC",
@@ -1085,9 +1060,10 @@
       "kickoff_unix": 1798992900.0,
       "phase": "scheduled",
       "data_sources": [
-        "ESPN"
+        "ESPN",
+        "Pinnacle guest"
       ],
-      "verified_quotes": 0,
+      "verified_quotes": 112,
       "observed_corner_counts": false,
       "observed_card_counts": false,
       "observed_shots_on_counts": false,
@@ -1101,7 +1077,8 @@
       "tipsaudit_source_url": "https://tipsaudit.com/match/27675/paris-fc-vs-le-havre-2027-01-03",
       "tipsaudit_id": "27675",
       "source_confirmed": "NEXUS or ESPN",
-      "coverage": "no_bookmaker_price"
+      "pinnacle_guest_quotes": 112,
+      "coverage": "verified_price"
     },
     {
       "home": "Lens",
@@ -1121,7 +1098,7 @@
       "indicative_bookmaker_quotes": [],
       "fair_odds_modelled": {
         "home": 5.39,
-        "draw": 4.99,
+        "draw": 5.0,
         "away": 1.63
       },
       "tipsaudit_source_url": "https://tipsaudit.com/match/27680/lens-vs-paris-saint-germain-2027-01-03",
@@ -1139,7 +1116,7 @@
       "data_sources": [
         "ESPN"
       ],
-      "verified_quotes": 7,
+      "verified_quotes": 14,
       "observed_corner_counts": false,
       "observed_card_counts": false,
       "observed_shots_on_counts": false,
@@ -1161,7 +1138,7 @@
       "data_sources": [
         "ESPN"
       ],
-      "verified_quotes": 0,
+      "verified_quotes": 3,
       "observed_corner_counts": false,
       "observed_card_counts": false,
       "observed_shots_on_counts": false,
@@ -1171,7 +1148,7 @@
       "tipsaudit_source_url": null,
       "tipsaudit_id": null,
       "source_confirmed": "NEXUS or ESPN",
-      "coverage": "no_bookmaker_price"
+      "coverage": "verified_price"
     },
     {
       "home": "Vitória de Guimaraes",
@@ -1198,27 +1175,6 @@
   ],
   "top_missing": [
     {
-      "home": "Chelsea",
-      "away": "Newcastle United",
-      "league": "eng.1",
-      "league_code": "eng.1",
-      "kickoff_unix": 1798984800.0,
-      "phase": "scheduled",
-      "data_sources": [
-        "ESPN"
-      ],
-      "verified_quotes": 0,
-      "observed_corner_counts": false,
-      "observed_card_counts": false,
-      "observed_shots_on_counts": false,
-      "boxscore_stats_source": "",
-      "indicative_bookmaker_quotes": [],
-      "tipsaudit_source_url": null,
-      "tipsaudit_id": null,
-      "source_confirmed": "NEXUS or ESPN",
-      "coverage": "no_bookmaker_price"
-    },
-    {
       "home": "Manchester City",
       "away": "Tottenham Hotspur",
       "league": "eng.1",
@@ -1236,27 +1192,6 @@
       "indicative_bookmaker_quotes": [],
       "tipsaudit_source_url": null,
       "tipsaudit_id": null,
-      "source_confirmed": "NEXUS or ESPN",
-      "coverage": "no_bookmaker_price"
-    },
-    {
-      "home": "Real Madrid",
-      "away": "Getafe",
-      "league": "esp.1",
-      "league_code": "esp.1",
-      "kickoff_unix": 1798989300.0,
-      "phase": "scheduled",
-      "data_sources": [
-        "ESPN"
-      ],
-      "verified_quotes": 0,
-      "observed_corner_counts": false,
-      "observed_card_counts": false,
-      "observed_shots_on_counts": false,
-      "boxscore_stats_source": "",
-      "indicative_bookmaker_quotes": [],
-      "tipsaudit_source_url": "https://tipsaudit.com/match/27661/real-madrid-vs-getafe-2027-01-03",
-      "tipsaudit_id": "27661",
       "source_confirmed": "NEXUS or ESPN",
       "coverage": "no_bookmaker_price"
     },
@@ -1341,48 +1276,6 @@
       "coverage": "no_bookmaker_price"
     },
     {
-      "home": "Como",
-      "away": "Lecce",
-      "league": "ita.1",
-      "league_code": "ita.1",
-      "kickoff_unix": 1798984800.0,
-      "phase": "scheduled",
-      "data_sources": [
-        "ESPN"
-      ],
-      "verified_quotes": 0,
-      "observed_corner_counts": false,
-      "observed_card_counts": false,
-      "observed_shots_on_counts": false,
-      "boxscore_stats_source": "",
-      "indicative_bookmaker_quotes": [],
-      "tipsaudit_source_url": null,
-      "tipsaudit_id": null,
-      "source_confirmed": "NEXUS or ESPN",
-      "coverage": "no_bookmaker_price"
-    },
-    {
-      "home": "Udinese",
-      "away": "Atalanta",
-      "league": "ita.1",
-      "league_code": "ita.1",
-      "kickoff_unix": 1798984800.0,
-      "phase": "scheduled",
-      "data_sources": [
-        "ESPN"
-      ],
-      "verified_quotes": 0,
-      "observed_corner_counts": false,
-      "observed_card_counts": false,
-      "observed_shots_on_counts": false,
-      "boxscore_stats_source": "",
-      "indicative_bookmaker_quotes": [],
-      "tipsaudit_source_url": null,
-      "tipsaudit_id": null,
-      "source_confirmed": "NEXUS or ESPN",
-      "coverage": "no_bookmaker_price"
-    },
-    {
       "home": "Parma",
       "away": "Napoli",
       "league": "ita.1",
@@ -1459,45 +1352,20 @@
       "coverage": "no_bookmaker_price"
     },
     {
-      "home": "Lille",
-      "away": "Strasbourg",
-      "league": "fra.1",
+      "home": "Lorient",
+      "away": "Auxerre",
+      "kickoff_unix": 1798920000.0,
+      "league": "Ligue 1",
       "league_code": "fra.1",
-      "kickoff_unix": 1798992900.0,
-      "phase": "scheduled",
-      "data_sources": [
-        "ESPN"
-      ],
+      "phase": "unknown",
       "verified_quotes": 0,
-      "observed_corner_counts": false,
-      "observed_card_counts": false,
-      "observed_shots_on_counts": false,
-      "boxscore_stats_source": "",
       "indicative_bookmaker_quotes": [],
-      "tipsaudit_source_url": "https://tipsaudit.com/match/27674/lille-vs-strasbourg-2027-01-03",
-      "tipsaudit_id": "27674",
-      "source_confirmed": "NEXUS or ESPN",
-      "coverage": "no_bookmaker_price"
-    },
-    {
-      "home": "Paris FC",
-      "away": "Le Havre AC",
-      "league": "fra.1",
-      "league_code": "fra.1",
-      "kickoff_unix": 1798992900.0,
-      "phase": "scheduled",
+      "tipsaudit_source_url": "https://tipsaudit.com/match/27499/lorient-vs-auxerre-2027-01-02",
+      "tipsaudit_id": "27499",
+      "source_confirmed": "TipsAudit schedule only",
       "data_sources": [
-        "ESPN"
+        "TipsAudit"
       ],
-      "verified_quotes": 0,
-      "observed_corner_counts": false,
-      "observed_card_counts": false,
-      "observed_shots_on_counts": false,
-      "boxscore_stats_source": "",
-      "indicative_bookmaker_quotes": [],
-      "tipsaudit_source_url": "https://tipsaudit.com/match/27675/paris-fc-vs-le-havre-2027-01-03",
-      "tipsaudit_id": "27675",
-      "source_confirmed": "NEXUS or ESPN",
       "coverage": "no_bookmaker_price"
     },
     {
@@ -1518,27 +1386,6 @@
       "indicative_bookmaker_quotes": [],
       "tipsaudit_source_url": "https://tipsaudit.com/match/27680/lens-vs-paris-saint-germain-2027-01-03",
       "tipsaudit_id": "27680",
-      "source_confirmed": "NEXUS or ESPN",
-      "coverage": "no_bookmaker_price"
-    },
-    {
-      "home": "Moreirense",
-      "away": "Académico de Viseu",
-      "league": "por.1",
-      "league_code": "por.1",
-      "kickoff_unix": 1798990200.0,
-      "phase": "scheduled",
-      "data_sources": [
-        "ESPN"
-      ],
-      "verified_quotes": 0,
-      "observed_corner_counts": false,
-      "observed_card_counts": false,
-      "observed_shots_on_counts": false,
-      "boxscore_stats_source": "",
-      "indicative_bookmaker_quotes": [],
-      "tipsaudit_source_url": null,
-      "tipsaudit_id": null,
       "source_confirmed": "NEXUS or ESPN",
       "coverage": "no_bookmaker_price"
     },
