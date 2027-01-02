@@ -1,0 +1,62 @@
+{
+  "schema": 2,
+  "day": "2027-01-01",
+  "generated_at": "2027-01-02T10:23:54+00:00",
+  "games": 35,
+  "finished": 35,
+  "live": 0,
+  "scheduled": 0,
+  "quotes_verified": 604,
+  "games_with_verified_odds": 35,
+  "liquidity_minimum_brl": 3000,
+  "liquidity_qualified_games": 0,
+  "liquidity_below_games": 0,
+  "liquidity_unknown_games": 35,
+  "qualified_game_quotes_verified": 0,
+  "market_families_catalogued": 27,
+  "market_families_with_verified_prices": 4,
+  "market_families_quoted": {
+    "match_odds": 526,
+    "asian_handicap": 38,
+    "total_goals": 30,
+    "both_teams_to_score": 10
+  },
+  "market_names_quoted": {
+    "1x2": 526,
+    "over_under_25": 12,
+    "ah_0": 12,
+    "over_under_35": 10,
+    "btts": 10,
+    "ah_m1": 10,
+    "over_under_15": 8,
+    "ah_m05": 8,
+    "ah_p05": 8
+  },
+  "bookmakers": {
+    "DraftKings": 472,
+    "Pinnacle": 54,
+    "Bet365": 45,
+    "PMU (FR)": 9,
+    "Unibet (NL)": 9,
+    "Unibet (FR)": 6,
+    "Betclic (FR)": 6,
+    "Unibet (SE)": 3
+  },
+  "sports_sources": {
+    "ESPN": 35
+  },
+  "results": {
+    "1x2_home": 15,
+    "over_2_5_no": 17,
+    "btts_no": 16,
+    "1x2_draw": 7,
+    "over_2_5_yes": 18,
+    "btts_yes": 19,
+    "cards_4_5_yes": 8,
+    "sot_7_5_yes": 22,
+    "1x2_away": 13,
+    "cards_4_5_no": 24,
+    "sot_7_5_no": 10
+  },
+  "note": "Resultados esportivos e odds observadas; sem operação, ROI ou P/L validado."
+}
