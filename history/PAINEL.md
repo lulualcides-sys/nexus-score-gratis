@@ -2,7 +2,7 @@
 
 **CONFIDENCIAL:** este painel inclui dados financeiros. Mantenha o repositório GitHub privado.
 
-Atualizado pelo GitHub Actions. Último status da coleta: **2027-01-02T03:27:44.043479+00:00**.
+Atualizado pelo GitHub Actions. Último status da coleta: **2027-01-02T11:27:33.698627+00:00**.
 
 Fontes da última execução: **ESPN**. Jogos ao vivo encontrados: **0**.
 
@@ -18,30 +18,30 @@ Fontes da última execução: **ESPN**. Jogos ao vivo encontrados: **0**.
 | 2027-01-04 | Annecy × Saint-Étienne | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2027-01-04 | Estoril × Maritimo | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2027-01-03 | Manchester City × Tottenham Hotspur | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2027-01-03 | Chelsea × Newcastle United | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2027-01-03 | Villarreal × Sevilla | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2027-01-03 | Real Madrid × Getafe | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2027-01-03 | Chelsea × Newcastle United | 0-0 | 0 | Match Odds 1X2: Casa 1,77, Empate 4,10, Fora 4,20 |
+| 2027-01-03 | Villarreal × Sevilla | 0-0 | 0 | Match Odds 1X2: Casa 1,91, Empate 3,95, Fora 3,75 |
+| 2027-01-03 | Real Madrid × Getafe | 0-0 | 0 | Match Odds 1X2: Casa 1,08, Empate 12,00, Fora 23,00 |
 | 2027-01-03 | Racing Santander × Athletic Club | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2027-01-03 | Málaga × Elche | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2027-01-03 | Celta Vigo × Deportivo | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2027-01-03 | Real Oviedo × Castellón | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2027-01-03 | Mallorca × Sporting Gijón | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2027-01-03 | Las Palmas × Tenerife | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2027-01-03 | Córdoba × FC Andorra | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2027-01-03 | Cádiz × Albacete | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2027-01-03 | Córdoba × FC Andorra | 0-0 | 0 | Match Odds 1X2: Casa 1,87, Empate 3,95, Fora 3,55 |
+| 2027-01-03 | Cádiz × Albacete | 0-0 | 0 | Match Odds 1X2: Casa 2,55, Empate 3,30, Fora 2,65 |
 | 2027-01-03 | Lens × Paris Saint-Germain | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2027-01-03 | Paris FC × Le Havre AC | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2027-01-03 | Lille × Strasbourg | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2027-01-03 | Le Mans × Lyon | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2027-01-03 | Udinese × Atalanta | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2027-01-03 | Internazionale × Sassuolo | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2027-01-03 | Como × Lecce | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2027-01-03 | Le Mans × Lyon | 0-0 | 0 | Match Odds 1X2: Casa 3,80, Empate 3,55, Fora 2,00 |
+| 2027-01-03 | Udinese × Atalanta | 0-0 | 0 | Match Odds 1X2: Casa 3,25, Empate 3,55, Fora 2,05 |
+| 2027-01-03 | Internazionale × Sassuolo | 0-0 | 0 | Match Odds 1X2: Casa 1,22, Empate 6,50, Fora 9,00 |
+| 2027-01-03 | Como × Lecce | 0-0 | 0 | Match Odds 1X2: Casa 1,24, Empate 6,00, Fora 9,50 |
 | 2027-01-03 | Bologna × Juventus | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2027-01-03 | Parma × Napoli | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
 | 2027-01-03 | Vitória de Guimaraes × Rio Ave | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2027-01-03 | Moreirense × Académico de Viseu | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2027-01-03 | St Mirren × Aberdeen | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
-| 2027-01-03 | Rangers × Celtic | 0-0 | 0 | Somente placar (Over/Under, BTTS e Lay CS sem odds) |
+| 2027-01-03 | Moreirense × Académico de Viseu | 0-0 | 0 | Match Odds 1X2: Casa 2,55, Empate 3,25, Fora 2,70 |
+| 2027-01-03 | St Mirren × Aberdeen | 0-0 | 0 | Match Odds 1X2: Casa 2,40, Empate 3,40, Fora 2,80 |
+| 2027-01-03 | Rangers × Celtic | 0-0 | 0 | Match Odds 1X2: Casa 1,77, Empate 3,80, Fora 4,20 |
 | 2027-01-02 | Brighton & Hove Albion × Manchester United | 0-0 | 0 | Match Odds 1X2: Casa 1,83, Empate 4,00, Fora 3,95 |
 | 2027-01-02 | AFC Bournemouth × Aston Villa | 0-0 | 0 | Match Odds 1X2: Casa 2,20, Empate 3,65, Fora 3,10 |
 | 2027-01-02 | Sunderland × Hull City | 0-0 | 0 | Match Odds 1X2: Casa 2,05, Empate 3,30, Fora 3,95 |
@@ -353,7 +353,7 @@ Regra proveniente do motor 5.29; scouts acumulados são fotografias, não o minu
 
 ## Odds verificadas e EV+ experimental
 
-Jogos com odds registradas nos ultimos dias: **79**.
+Jogos com odds registradas nos ultimos dias: **91**.
 Novas cotacoes capturadas na ultima execucao: **0**.
 Sinais pendentes: **0**. Sinais liquidados: **0**. Acertos entre liquidados: **0**.
 Um EV+ estimado nao garante lucro; sem odds e probabilidade validas nenhum sinal e fabricado.
